@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1" name="viewport">
+<title>Labor Econ Watch · 劳动经济学新论文追踪</title>
+<style>
+:root{
+  --bg:#f7f5f0; --card:#fffefa; --ink:#1d2730; --muted:#6b7680; --line:#e2ded5;
+  --accent:#1b5e7a; --accent-soft:#e8f1f5; --warm:#c96a2b; --warm-soft:#fdf0e6;
+  --green:#2b7a5b; --green-soft:#e8f4ee; --shadow:0 1px 2px rgba(29,39,48,.05),0 6px 20px rgba(29,39,48,.04);
+  --sans:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  --serif:Georgia,"Noto Serif SC","Songti SC",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;font-size:14px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+button,input,select{font:inherit;color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:20;background:rgba(247,245,240,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.hdr{display:flex;align-items:center;gap:20px;min-height:66px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:36px;height:36px;border-radius:9px;background:var(--accent);color:#fff;display:grid;place-items:center;font-family:var(--serif);font-weight:700;font-size:18px}
+.brand h1{margin:0;font-family:var(--serif);font-size:18px;letter-spacing:-.01em;line-height:1.15}
+.brand small{display:block;font-size:11px;color:var(--muted);letter-spacing:.04em}
+.nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+.nav button{border:0;background:transparent;padding:8px 13px;border-radius:7px;cursor:pointer;color:var(--muted);font-size:13px;font-weight:500}
+.nav button:hover{background:var(--accent-soft);color:var(--accent)}
+.nav button.on{background:var(--accent);color:#fff}
+.status{font-size:11px;color:var(--muted);white-space:nowrap;display:flex;align-items:center;gap:6px}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--green);display:inline-block}
+.hero{padding:34px 0 20px;border-bottom:1px solid var(--line)}
+.hero-top{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.hero h2{margin:0 0 6px;font-family:var(--serif);font-size:30px;line-height:1.2;letter-spacing:-.02em}
+.hero p{margin:0;color:var(--muted);max-width:680px;font-size:13.5px}
+.stats{display:flex;gap:10px;flex-wrap:wrap}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:9px 15px;min-width:96px;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:20px;font-family:var(--serif);line-height:1.1;color:var(--accent)}
+.stat span{font-size:11px;color:var(--muted)}
+section.page{display:none;padding:22px 0 60px}
+section.page.on{display:block}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;box-shadow:var(--shadow)}
+.filters{display:grid;grid-template-columns:2fr repeat(4,1fr);gap:10px;margin-bottom:12px}
+@media(max-width:900px){.filters{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.filters{grid-template-columns:1fr}}
+.field label{display:block;font-size:11px;color:var(--muted);margin-bottom:4px;font-weight:600}
+.field input,.field select{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:7px;background:var(--bg);font-size:13px}
+.field input:focus,.field select:focus{outline:2px solid var(--accent-soft);border-color:var(--accent)}
+.toolbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.chiprow{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:5px 11px;font-size:12px;cursor:pointer;color:var(--muted);transition:.15s}
+.chip:hover{border-color:var(--accent);color:var(--accent)}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.chip.warm.on{background:var(--warm);border-color:var(--warm)}
+.chip.green.on{background:var(--green);border-color:var(--green)}
+.spacer{flex:1}
+.mini{border:1px solid var(--line);background:var(--card);border-radius:7px;padding:6px 10px;font-size:12px;cursor:pointer;color:var(--muted)}
+.mini:hover,.mini.on{color:var(--accent);border-color:var(--accent);background:var(--accent-soft)}
+.result-line{font-size:12px;color:var(--muted);margin:0 0 12px}
+.result-line b{color:var(--ink)}
+.papers{display:flex;flex-direction:column;gap:11px}
+.paper{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:15px 17px;box-shadow:var(--shadow);transition:border-color .15s}
+.paper:hover{border-color:#c9d8df}
+.paper.pick{border-left:3px solid var(--warm)}
+.p-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:11px;color:var(--muted);margin-bottom:6px}
+.badge{padding:2px 8px;border-radius:5px;font-weight:600;font-size:11px}
+.badge.src{background:var(--accent-soft);color:var(--accent)}
+.badge.pick{background:var(--warm-soft);color:var(--warm)}
+.badge.rep{background:var(--green-soft);color:var(--green)}
+.badge.jel{background:var(--bg);border:1px solid var(--line);font-family:ui-monospace,monospace}
+.p-title{margin:0 0 4px;font-size:15.5px;font-weight:650;line-height:1.4}
+.p-title a{color:var(--ink)}
+.p-title a:hover{color:var(--accent)}
+.p-authors{font-size:12px;color:var(--muted);margin-bottom:8px}
+.p-note{font-size:12.5px;background:var(--bg);padding:6px 10px;border-radius:6px;margin:0 0 8px;border-left:2px solid var(--line)}
+.p-abs{font-size:12px;color:var(--muted);margin:0 0 9px;line-height:1.55}
+.p-reason{font-size:12px;color:var(--warm);background:var(--warm-soft);padding:7px 10px;border-radius:6px;margin:0 0 9px}
+.tags{display:flex;gap:5px;flex-wrap:wrap;margin-bottom:10px}
+.tag{font-size:11px;padding:2px 8px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--muted);cursor:pointer}
+.tag:hover{border-color:var(--accent);color:var(--accent)}
+.tag.topic{background:var(--accent-soft);border-color:transparent;color:var(--accent)}
+.tag.method{background:#f2effa;border-color:transparent;color:#634a94}
+.tag.data{background:var(--green-soft);border-color:transparent;color:var(--green)}
+.p-actions{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+.btn{border:1px solid var(--line);background:var(--card);border-radius:6px;padding:5px 10px;font-size:11.5px;cursor:pointer;color:var(--muted)}
+.btn:hover{color:var(--accent);border-color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn.primary:hover{opacity:.9;color:#fff;text-decoration:none}
+.btn.active{background:var(--warm-soft);border-color:var(--warm);color:var(--warm)}
+table.list{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+table.list th,table.list td{padding:9px 11px;text-align:left;border-bottom:1px solid var(--line);font-size:12px;vertical-align:top}
+table.list th{background:var(--bg);color:var(--muted);font-size:11px;font-weight:600}
+table.list tr:last-child td{border-bottom:0}
+table.list td a{font-weight:600}
+.empty{text-align:center;padding:50px 20px;color:var(--muted)}
+.grid2{display:grid;grid-template-columns:1.2fr 1fr;gap:16px}
+@media(max-width:850px){.grid2{grid-template-columns:1fr}}
+.bar-row{display:grid;grid-template-columns:130px 1fr 36px;gap:9px;align-items:center;margin:7px 0;font-size:12px}
+.bar-row span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;cursor:pointer}
+.bar-row span:first-child:hover{color:var(--accent);text-decoration:underline}
+.bar-row em{font-style:normal;color:var(--muted);text-align:right;font-size:11px}
+.bar{height:8px;background:var(--bg);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);border-radius:99px}
+.bar.warm i{background:var(--warm)}
+.bar.green i{background:var(--green)}
+h3.sec{margin:0 0 4px;font-family:var(--serif);font-size:17px}
+p.hint{margin:0 0 14px;font-size:12px;color:var(--muted)}
+.pick-card{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--warm);border-radius:10px;padding:14px 16px;margin-bottom:10px;box-shadow:var(--shadow)}
+.pick-card h4{margin:0 0 5px;font-size:14.5px}
+.pick-card .why{font-size:12.5px;color:var(--warm);margin:6px 0 9px}
+.pick-meta{font-size:11px;color:var(--muted);margin-bottom:4px}
+.callout{background:var(--accent-soft);border-radius:9px;padding:12px 15px;font-size:12.5px;margin-bottom:16px;color:#20495a}
+.about h3{margin:22px 0 8px;font-size:16px;font-family:var(--serif)}
+.about h3:first-child{margin-top:0}
+.about p,.about li{font-size:13px;color:#33414b}
+.about ul{padding-left:20px;margin:6px 0}
+table.info{width:100%;border-collapse:collapse;font-size:12.5px;margin:8px 0}
+table.info th,table.info td{padding:8px 10px;border:1px solid var(--line);text-align:left}
+table.info th{background:var(--bg);font-weight:600}
+code{background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:1px 5px;font-size:11.5px;font-family:ui-monospace,monospace}
+pre{background:#1d2730;color:#e8eef1;border-radius:9px;padding:14px 16px;overflow:auto;font-size:12px;line-height:1.55}
+footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:11.5px}
+.toast{position:fixed;bottom:22px;right:22px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:8px;font-size:12px;opacity:0;pointer-events:none;transition:.25s;z-index:50}
+.toast.show{opacity:1}
+.paper.is-read{opacity:.6;border-left:3px solid var(--green)}
+.paper.is-read:hover{opacity:1}
+.badge.unread{background:#fdeceb;color:#b4412f}
+.badge.read{background:var(--green-soft);color:var(--green)}
+.week-day{margin:20px 0 8px;font-family:var(--serif);font-size:16px;display:flex;align-items:center;gap:9px}
+.week-day small{font-family:var(--sans);font-size:11px;color:var(--muted);font-weight:400}
+.week-day .line{flex:1;height:1px;background:var(--line)}
+.btn.readbtn{border-color:var(--green);color:var(--green);font-weight:600}
+.btn.readbtn:hover{background:var(--green-soft);color:var(--green)}
+.btn.readbtn.done{background:var(--green);color:#fff}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hdr">
+    <div class="brand">
+      <div class="logo">L</div>
+      <div><h1>Labor Econ Watch</h1><small>劳动经济学新论文追踪 · 课程小组项目</small></div>
+    </div>
+    <nav class="nav" id="nav">
+      <button class="on" data-page="week">最新 7 天</button>
+      <button data-page="latest">全部论文</button>
+      <button data-page="topics">主题地图</button>
+      <button data-page="picks">本周精选</button>
+      <button data-page="replicate">复现候选</button>
+      <button data-page="about">数据源与说明</button>
+    </nav>
+    <div class="status"><i class="dot"></i><span id="statusText">同步中…</span></div>
+  </div>
+</header>
+
+<div class="wrap hero">
+  <div class="hero-top">
+    <div>
+      <h2>让劳动经济学的最新研究，变得可检索、可分类、可追溯</h2>
+      <p>按 <b>主题 × 方法 × 数据 × JEL 码</b> 四层关键词体系整理 <b>NBER、IZA、arXiv</b> 等来源的最新论文，每周自动同步。每条记录均可直达原文，并标注「推荐汇报」与「可复现候选」，供小组三人共用。</p>
+    </div>
+    <div class="stats" id="stats"></div>
+  </div>
+</div>
+
+<div class="wrap">
+<section class="page on" id="page-week">
+  <div class="callout" id="weekHead">加载中…</div>
+  <div class="panel" style="margin-bottom:14px">
+    <div class="toolbar" style="margin:0">
+      <div class="chiprow">
+        <button class="chip on" id="wAll">全部</button>
+        <button class="chip" id="wUnread">● 未读</button>
+        <button class="chip" id="wRead">✓ 已读</button>
+      </div>
+      <span class="spacer"></span>
+      <button class="mini" id="wMarkAllRead">✓ 当前列表全部标为已读</button>
+      <button class="mini" id="wMarkAllUnread">↺ 当前列表全部标为未读</button>
+    </div>
+  </div>
+  <p class="result-line" id="weekResult"></p>
+  <div class="papers" id="weekList" style="display:flex"></div>
+  <div id="weekIzaBlock" style="margin-top:26px">
+    <h3 class="sec">IZA 本月目录中的劳动经济学论文</h3>
+    <p class="hint">IZA 目录只标注到月份、没有逐篇发布日期，无法精确判断是否落在最近 7 天内，因此单独列在这里；同样带已读 / 未读标记。</p>
+    <p class="result-line" id="weekIzaResult"></p>
+    <div class="papers" id="weekIzaList" style="display:flex"></div>
+  </div>
+</section>
+
+<section class="page" id="page-latest">
+  <div class="panel" style="margin-bottom:14px">
+    <div class="filters">
+      <div class="field"><label>全文检索（标题 / 作者 / 摘要 / 关键词）</label><input id="q" placeholder="例如：minimum wage、ChatGPT、DID、性别…"></div>
+      <div class="field"><label>主题词</label><select id="fTopic"></select></div>
+      <div class="field"><label>研究方法</label><select id="fMethod"></select></div>
+      <div class="field"><label>JEL 分类码</label><select id="fJel"></select></div>
+      <div class="field"><label>数据来源</label><select id="fSource"></select></div>
+    </div>
+    <div class="toolbar">
+      <div class="chiprow">
+        <button class="chip" id="cPick">⭐ 推荐汇报</button>
+        <button class="chip green" id="cRep">🧪 可复现</button>
+        <button class="chip" id="cFav">☆ 我的收藏</button>
+        <button class="chip" id="cUnread">仅看未读</button>
+        <button class="chip green" id="cWeek">🆕 近 7 天新增</button>
+        <button class="chip" id="cNber">NBER 最新</button>
+      </div>
+      <span class="spacer"></span>
+      <label style="font-size:12px; color:var(--muted)">排序
+        <select id="sort" style="border:1px solid var(--line); border-radius:6px; padding:4px 7px; background:var(--bg); font-size:12px">
+          <option value="default">精选优先 / 最新日期</option>
+          <option value="date">发表日期优先</option>
+          <option value="title">标题 A–Z</option>
+        </select>
+      </label>
+      <button class="mini" id="viewCard">卡片</button>
+      <button class="mini" id="viewTable">表格</button>
+      <button class="mini" id="reset">重置筛选</button>
+    </div>
+  </div>
+  <p class="result-line" id="resultLine"></p>
+  <div class="papers" id="paperList"></div>
+  <div id="tableView" style="display:none"></div>
+  <div class="toolbar" style="margin-top:16px">
+    <button class="mini" id="showMore">加载更多</button>
+    <span class="spacer"></span>
+    <button class="mini" id="exportCsv">导出当前筛选 CSV</button>
+    <button class="mini" id="exportBib">导出当前筛选 BibTeX</button>
+  </div>
+</section>
+
+<section class="page" id="page-topics">
+  <div class="callout">点击任意关键词或条形，即可跳回「最新论文」并自动套用该筛选条件。标签由关键词规则初筛 + 人工复核生成。</div>
+  <div class="grid2">
+    <div class="panel"><h3 class="sec">主题词分布</h3><p class="hint">研究「什么」——对应劳动经济学子领域</p><div id="topicBars"></div></div>
+    <div class="panel"><h3 class="sec">研究方法分布</h3><p class="hint">「怎么」研究——对应实证与理论工具</p><div id="methodBars"></div></div>
+    <div class="panel"><h3 class="sec">数据来源构成</h3><p class="hint">当前已接入并核验的真实来源</p><div id="sourceBars"></div></div>
+    <div class="panel"><h3 class="sec">JEL 分类速查（劳动经济学 J 类）</h3><p class="hint">点击可筛选对应 JEL 码</p>
+      <div class="tags" id="jelBox"></div>
+      <p class="hint" style="margin-top:14px">提示：J1 人口与移民 · J2 劳动力需求与工资 · J3 劳动力供给与人力资本 · J4 养老金与退休 · J5 劳动法与工会 · J6 流动性与弹性 · J7 歧视与不平等 · J8 劳动政策</p>
+    </div>
+  </div>
+</section>
+
+<section class="page" id="page-picks">
+  <div class="callout"><b>给论文汇报同学的清单</b>：以下 <b id="pickCount">7</b> 篇由人工从当期真实新论文中挑选，附推荐理由。点击「去看原文」直达出版社 / 预印本页面。</div>
+  <div id="picksList"></div>
+</section>
+
+<section class="page" id="page-replicate">
+  <div class="callout"><b>给 code 复现同学的清单</b>：以下 <b id="repCount">5</b> 篇论文主题与识别策略较清晰，适合优先核查数据与代码可得性。注意：数据/代码是否公开需以原文页面为准，本清单不代为承诺。</div>
+  <div id="repList"></div>
+</section>
+
+<section class="page about" id="page-about">
+  <div class="panel">
+    <h3>1. 这个项目做什么</h3>
+    <p>这是一个面向《劳动经济学》课程小组的<b>文献追踪网站</b>：遍历 NBER、IZA 的完整最新目录并筛选出其中<b>全部劳动经济学领域论文</b>，再用统一的四层关键词体系结构化，提供检索、筛选、主题统计、导出，以及独立的「<b>最新 7 天</b>」页面和已读 / 未读标记。小组三人分别负责论文汇报、本网站、code 复现，本网站的「本周精选」和「复现候选」直接为另外两位同学提供选题入口。</p>
+    <h3>2. 四层关键词体系（核心设计）</h3>
+    <table class="info">
+      <tr><th>层级</th><th>回答的问题</th><th>示例</th></tr>
+      <tr><td><b>主题词</b></td><td>研究什么</td><td>AI 与就业、最低工资、移民与流动、教育与技能、性别与歧视、家庭与生育、养老金与退休……</td></tr>
+      <tr><td><b>方法词</b></td><td>怎么研究</td><td>DID / 事件研究、工具变量 IV、断点回归 RDD、随机实验 RCT、结构模型、面板固定效应……</td></tr>
+      <tr><td><b>数据词</b></td><td>用什么样本</td><td>美国 CPS / PSID、行政数据、中国数据、欧洲数据、调查数据</td></tr>
+      <tr><td><b>JEL 码</b></td><td>学术标准分类</td><td>J13、J16、J23、J24、J26、J30、J38、J49、J50、J61、J64、I38</td></tr>
+    </table>
+    <h3>3. 数据源清单与更新机制</h3>
+    <table class="info" id="sourceTable"></table>
+    <p>当前版本数据抓取于 <b id="genTime"></b>，共收录 <b id="aboutTotal"></b> 篇劳动经济学论文：<b id="countNber"></b> 篇 NBER Working Papers、<b id="countIza"></b> 篇 IZA Discussion Papers（最新编号 <span id="maxDp"></span> 起）与 <b id="countArxiv"></b> 篇 arXiv 相关预印本。<span id="lastUpdate"></span></p>
+    <p><b>收录规则（劳动经济学领域如何判定）</b>：对 NBER 与 IZA 的完整最新目录逐篇读取 RePEc 原文元数据，凡<b>原文 JEL 含 J 类（J00–J88）</b>，或标题 / 摘要命中劳动经济学强关键词（labor market、wage、employment、human capital、migration、pension、gender gap 等）的论文全部收录；主题明显无关的（如国际债务、选区划分）不收录。arXiv 仅作补充源，按关键词筛选劳动相关预印本。每篇的判定依据保存在数据中，可在说明中复查。</p>
+    <p><b>日期与 JEL 规则</b>：NBER 读取官方论文页 <code>citation_publication_date</code> 取得精确发布日期；arXiv 保留官方提交日期；IZA 目录只标注月份、未给逐篇日期，因此显示「YYYY-MM · DP 编号」，不编造具体日期。JEL 码与摘要优先取自 RePEc 原文元数据；原文未给 JEL 的（主要是 arXiv）按主题词映射推定并标注 <code>jelSource</code>，原文结论与分类请以论文页面为准。</p>
+    <p><b>每周自动更新机制</b>：设定每周一 09:00（北京时间）运行采集脚本 <code>update.py</code> → 抓取 NBER / IZA / arXiv 最新论文 → 按 ID 去重并合并进 <code>data.js</code> → 应用人工复核标签 → 自动升级 <code>data.js</code> 版本号以绕过浏览器缓存 → 重新发布到本网址。顶部导航「<b>最新 7 天</b>」是独立页面：按日期分组展示最近 7 天有精确发布日期的 NBER / arXiv 论文，下方单列 IZA 本月目录；每张卡片都有醒目的「✓ 未读 / ● 已读」状态标识与一键已读按钮，并可只看未读或只看已读（状态保存在本浏览器）。</p>
+    <p>若要迁移到独立托管，标准做法是把脚本放进 GitHub 仓库，用 GitHub Actions 每周定时运行并自动提交 <code>data.js</code>，再由 GitHub Pages 发布，全程免费：</p>
+    <pre>name: Weekly Labor Econ Update
+on:
+  schedule:
+    - cron: "0 1 * * 1"   # 每周一 UTC 01:00 = 北京时间 09:00
+  workflow_dispatch:      # 支持手动触发
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: python update.py   # 抓取 NBER/IZA/arXiv 并生成 data.js
+      - run: |
+          git config user.name "bot"
+          git add data.js index.html &amp;&amp; git commit -m "weekly update" || true
+          git push</pre>
+    <h3>4. AI 使用边界（课堂诚信说明）</h3>
+    <ul>
+      <li><b>AI 辅助</b>：采集与解析脚本编写、四层关键词规则的代码实现、页面与图表开发、按标题生成的中文主题提示。</li>
+      <li><b>人工完成</b>：确定关键词体系与分类规则、核查来源权威性与标签准确性、逐篇复核 NBER 最新一期 6 篇论文的标签、挑选 7 篇推荐论文并撰写推荐理由、标注复现候选、判断小组联动结构。</li>
+      <li>中文主题提示<b>仅依据论文标题概括研究议题</b>，不代表论文实证结论；英文摘要片段直接来自原文，未做改写。所有论文结论请以原文为准。</li>
+    </ul>
+    <h3>5. 怎么在课堂上演示</h3>
+    <ol>
+      <li>打开首页「最新 7 天」，说明最近一周新论文与已读 / 未读标记（可现场点「✓ 标为已读」演示）；</li>
+      <li>切到「全部论文」，说明完整目录与四层关键词体系；</li>
+      <li>现场演示组合筛选，例如主题「AI 与就业」+ 方法「DID / 事件研究」，展示从 <span id="demoTotal">131</span> 篇快速定位相关论文；</li>
+      <li>切到「本周精选」说明与汇报同学的对接，切到「复现候选」说明与 code 同学的对接；</li>
+      <li>切到「数据源与说明」展示来源可信度、更新机制与 AI 使用边界。</li>
+    </ol>
+  </div>
+</section>
+</div>
+
+<footer><div class="wrap">Labor Econ Watch · 劳动经济学课程小组文献追踪网站 · 数据来自 NBER、IZA/RePEc 与 arXiv 公开页面，仅供课程学习使用</div></footer>
+<div class="toast" id="toast"></div>
+<script src="data.js?v=202612251611"></script>
+<script>
+const D = window.WATCH_DATA, P = D.papers, T = D.taxonomy;
+const state = {q:'', topic:'', method:'', jel:'', source:'', pick:false, rep:false, fav:false, unread:false, week:false, weekTab:'all', sort:'default', view:'card', limit:18};
+const store = {
+  fav: JSON.parse(localStorage.getItem('lew_fav') || '[]'),
+  read: JSON.parse(localStorage.getItem('lew_read') || '[]')
+};
+const $ = id => document.getElementById(id);
+const esc = s => String(s||'').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function toast(msg){ const t=$('toast'); t.textContent=msg; t.classList.add('show'); clearTimeout(t._t); t._t=setTimeout(()=>t.classList.remove('show'),2000); }
+function save(){ localStorage.setItem('lew_fav',JSON.stringify(store.fav)); localStorage.setItem('lew_read',JSON.stringify(store.read)); }
+function fillSelect(el, items, label){ el.innerHTML='<option value="">'+label+'</option>'+items.map(x=>'<option value="'+esc(x)+'">'+esc(x)+'</option>').join(''); }
+
+$('statusText').textContent = '已同步 ' + D.meta.updated;
+$('genTime').textContent = D.meta.generatedAt;
+const izaPapers = P.filter(p=>p.source==='IZA Discussion Papers');
+const arxivCount = P.filter(p=>p.source.startsWith('arXiv')).length;
+$('pickCount').textContent = P.filter(p=>p.recommended).length;
+$('repCount').textContent = P.filter(p=>p.replicable).length;
+$('countIza').textContent = izaPapers.length;
+$('countArxiv').textContent = arxivCount;
+$('aboutTotal').textContent = P.length;
+$('countNber').textContent = P.filter(p=>p.source==='NBER Working Papers').length;
+$('maxDp').textContent = izaPapers.length ? Math.max(...izaPapers.map(p=>p.sortKey)) : '—';
+$('demoTotal').textContent = P.length;
+if(D.meta.lastUpdate){
+  $('lastUpdate').textContent = '本次更新新增 ' + D.meta.lastUpdate.added + ' 篇、刷新 ' + D.meta.lastUpdate.updated + ' 篇。';
+}
+const weekCutoff = (()=>{ const d=new Date(D.meta.updated+'T00:00:00'); d.setDate(d.getDate()-6);
+  return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); })();
+$('stats').innerHTML = [
+  [D.meta.total,'收录论文'], [Object.keys(T.sourceCounts).length,'活跃来源'],
+  [D.meta.week7Count || P.filter(p=>p.date>=weekCutoff).length,'近 7 天新增'],
+  [T.topics.length,'主题关键词'], [T.methods.length,'方法标签']
+].map(([v,k])=>'<div class="stat"><b>'+v+'</b><span>'+k+'</span></div>').join('');
+
+fillSelect($('fTopic'), T.topics, '全部主题');
+fillSelect($('fMethod'), T.methods, '全部方法');
+fillSelect($('fJel'), T.jel, '全部 JEL 码');
+fillSelect($('fSource'), Object.keys(T.sourceCounts), '全部来源');
+$('sourceTable').innerHTML = '<tr><th>来源</th><th>获取方式</th><th>说明</th><th>当前收录</th></tr>' +
+  D.meta.sources.map(s=>'<tr><td><a href="'+s.url+'" target="_blank" rel="noopener">'+esc(s.name)+'</a></td><td>'+esc(s.via)+'</td><td>'+esc(s.type)+'</td><td>'+(T.sourceCounts[s.name]||'待接入')+'</td></tr>').join('');
+
+function filtered(){
+  const q = state.q.trim().toLowerCase();
+  let arr = P.filter(p=>{
+    if(state.topic && !p.topics.includes(state.topic)) return false;
+    if(state.method && !p.methods.includes(state.method)) return false;
+    if(state.jel && !p.jel.includes(state.jel)) return false;
+    if(state.source && p.source !== state.source) return false;
+    if(state.pick && !p.recommended) return false;
+    if(state.rep && !p.replicable) return false;
+    if(state.fav && !store.fav.includes(p.id)) return false;
+    if(state.unread && store.read.includes(p.id)) return false;
+    if(state.week && !(p.date && p.date.length===10 && p.date>=weekCutoff)) return false;
+    if(q){
+      const blob = [p.title,p.authors.join(' '),p.abstract,p.note,p.pickReason,...p.topics,...p.methods,...p.data,...p.jel,p.source].join(' ').toLowerCase();
+      if(!blob.includes(q)) return false;
+    }
+    return true;
+  });
+  if(state.sort==='title') arr.sort((a,b)=>a.title.localeCompare(b.title));
+  else if(state.sort==='date') arr.sort((a,b)=>b.date.localeCompare(a.date));
+  return arr;
+}
+function tagClick(type, val){
+  ['topic','method','jel','source'].forEach(k=>{ if(k===type) state[k]=val; });
+  go('latest'); renderAll();
+}
+function card(p){
+  const fav = store.fav.includes(p.id), read = store.read.includes(p.id);
+  const tags = [
+    ...p.topics.map(t=>'<span class="tag topic" data-k="topic" data-v="'+esc(t)+'">'+esc(t)+'</span>'),
+    ...p.methods.map(m=>'<span class="tag method" data-k="method" data-v="'+esc(m)+'">'+esc(m)+'</span>'),
+    ...p.data.map(d=>'<span class="tag data" data-k="none" data-v="">'+esc(d)+'</span>'),
+    ...p.jel.map(j=>'<span class="tag" data-k="jel" data-v="'+esc(j)+'">'+esc(j)+'</span>')
+  ].join('');
+  return '<article class="paper'+(p.recommended?' pick':'')+(read?' is-read':'')+'" data-id="'+p.id+'">'
+    +'<div class="p-meta"><span class="badge '+(read?'read':'unread')+'">'+(read?'✓ 已读':'● 未读')+'</span>'
+    +'<span class="badge src">'+esc(p.source)+'</span><span>'+esc(p.date)+' · '+esc(p.dateNote)+'</span>'
+    +p.jel.map(j=>'<span class="badge jel">'+esc(j)+'</span>').join('')
+    +(p.recommended?'<span class="badge pick">⭐ 推荐汇报</span>':'')
+    +(p.replicable?'<span class="badge rep">🧪 可复现候选</span>':'')+'</div>'
+    +'<h4 class="p-title"><a href="'+p.url+'" target="_blank" rel="noopener">'+esc(p.title)+'</a></h4>'
+    +'<div class="p-authors">'+esc(p.authors.join(', '))+'</div>'
+    +'<p class="p-note">中文议题提示：'+esc(p.note)+'</p>'
+    +(p.abstract?'<p class="p-abs"><b>原文摘要节选：</b>'+esc(p.abstract)+(p.abstract.length>=420?'…':'')+'</p>':'<p class="p-abs">摘要与全文见原文页面（IZA 目录仅提供书目信息）。</p>')
+    +(p.pickReason?'<p class="p-reason"><b>推荐理由：</b>'+esc(p.pickReason)+'</p>':'')
+    +'<div class="tags">'+tags+'</div>'
+    +'<div class="p-actions"><a class="btn primary" href="'+p.url+'" target="_blank" rel="noopener">原文 ↗</a>'
+    +(p.pdf?'<a class="btn" href="'+p.pdf+'" target="_blank" rel="noopener">PDF ↗</a>':'')
+    +'<button class="btn readbtn act-read'+(read?' done':'')+'" data-id="'+p.id+'">'+(read?'✓ 已读 · 点击标回未读':'✓ 标为已读')+'</button>'
+    +'<button class="btn act-cite" data-id="'+p.id+'">复制引用</button>'
+    +'<button class="btn act-fav'+(fav?' active':'')+'" data-id="'+p.id+'">'+(fav?'★ 已收藏':'☆ 收藏')+'</button></div></article>';
+}
+function table(arr){
+  return '<table class="list"><thead><tr><th style="width:38%">标题 / 作者</th><th>来源</th><th>主题关键词</th><th>方法</th><th>JEL</th><th>链接</th></tr></thead><tbody>'
+    +arr.map(p=>'<tr><td><a href="'+p.url+'" target="_blank" rel="noopener">'+esc(p.title)+'</a><br><span style="color:var(--muted)">'+esc(p.authors.slice(0,4).join(', '))+(p.authors.length>4?' 等':'')+'</span></td>'
+      +'<td>'+esc(p.source)+'<br><span style="color:var(--muted)">'+esc(p.date)+'</span></td>'
+      +'<td>'+p.topics.map(esc).join(' · ')+'</td><td>'+p.methods.map(esc).join(' · ')+'</td><td>'+p.jel.join(', ')+'</td>'
+      +'<td><a href="'+p.url+'" target="_blank">原文 ↗</a></td></tr>').join('')+'</tbody></table>';
+}
+function renderAll(){
+  const arr = filtered();
+  $('resultLine').innerHTML = '共找到 <b>'+arr.length+'</b> 篇论文（全库 '+P.length+' 篇）'
+    + (state.fav?' · 仅我的收藏':'') + (state.pick?' · 仅推荐汇报':'') + (state.rep?' · 仅可复现':'') + (state.week?' · 仅近 7 天新增':'');
+  const slice = arr.slice(0, state.limit);
+  if(state.view==='card'){ $('paperList').style.display='flex'; $('paperList').innerHTML=slice.map(card).join('') || '<div class="empty">没有匹配的论文，试试放宽筛选条件</div>'; $('tableView').style.display='none'; }
+  else { $('paperList').style.display='none'; $('tableView').style.display='block'; $('tableView').innerHTML=arr.length?table(arr):'<div class="empty">没有匹配的论文</div>'; }
+  $('showMore').style.display = (state.view==='card' && arr.length>state.limit)?'inline-block':'none';
+  $('showMore').textContent = '加载更多（剩余 '+(arr.length-state.limit)+' 篇）';
+  ['cPick','cRep','cFav','cUnread','cWeek'].forEach((id,i)=>$(id).classList.toggle('on',[state.pick,state.rep,state.fav,state.unread,state.week][i]));
+  $('cNber').classList.toggle('on', state.source==='NBER Working Papers');
+}
+function weekPapers(){
+  return P.filter(p=>p.date && p.date.length===10 && p.date>=weekCutoff).slice().sort((a,b)=>b.date.localeCompare(a.date));
+}
+function izaMonthPapers(){
+  const ym = D.meta.updated.slice(0,7);
+  return P.filter(p=>p.source==='IZA Discussion Papers' && p.date && p.date.startsWith(ym)).slice().sort((a,b)=>(b.sortKey||0)-(a.sortKey||0));
+}
+function byWeekTab(arr){
+  if(state.weekTab==='unread') return arr.filter(p=>!store.read.includes(p.id));
+  if(state.weekTab==='read') return arr.filter(p=>store.read.includes(p.id));
+  return arr;
+}
+function renderWeek(){
+  const wp = weekPapers(), ip = izaMonthPapers();
+  const total = wp.length, read = wp.filter(p=>store.read.includes(p.id)).length;
+  $('weekHead').innerHTML = '<b>最近 7 天（'+D.meta.week7Start+' 至 '+D.meta.updated+'）</b>：NBER 与 arXiv 共发布 <b>'+total+'</b> 篇有精确发布日期的新论文 · 已读 <b>'+read+'</b> · 未读 <b>'+(total-read)+'</b>。下方另有 IZA 本月目录 '+ip.length+' 篇（原文只标到月份）。已读状态保存在当前浏览器，换设备不同步。';
+  const show = byWeekTab(wp);
+  const groups = {};
+  show.forEach(p=>{ (groups[p.date]=groups[p.date]||[]).push(p); });
+  const days = Object.keys(groups).sort().reverse();
+  $('weekList').innerHTML = days.length ? days.map(d=>{
+    const items = groups[d];
+    const dayRead = items.filter(p=>store.read.includes(p.id)).length;
+    return '<div style="width:100%"><div class="week-day">'+d+' <small>'+items.length+' 篇 · 已读 '+dayRead+'</small><span class="line"></span></div><div class="papers">'+items.map(card).join('')+'</div></div>';
+  }).join('') : '<div class="empty">当前筛选下没有论文</div>';
+  const ishow = byWeekTab(ip);
+  const iread = ip.filter(p=>store.read.includes(p.id)).length;
+  $('weekIzaResult').innerHTML = 'IZA '+D.meta.updated.slice(0,7)+' 目录：共 <b>'+ip.length+'</b> 篇 · 已读 <b>'+iread+'</b> · 未读 <b>'+(ip.length-iread)+'</b>（当前显示 '+ishow.length+' 篇）';
+  $('weekIzaList').innerHTML = ishow.length ? ishow.map(card).join('') : '<div class="empty">当前筛选下没有论文</div>';
+  $('wAll').classList.toggle('on', state.weekTab==='all');
+  $('wUnread').classList.toggle('on', state.weekTab==='unread');
+  $('wRead').classList.toggle('on', state.weekTab==='read');
+}
+function bars(el, obj, color, type){
+  const items = Object.entries(obj).sort((a,b)=>b[1]-a[1]).slice(0,14), max = items[0]?items[0][1]:1;
+  el.innerHTML = items.map(([k,v])=>'<div class="bar-row"><span data-k="'+type+'" data-v="'+esc(k)+'">'+esc(k)+'</span><div class="bar '+color+'"><i style="width:'+Math.round(v/max*100)+'%"></i></div><em>'+v+'</em></div>').join('');
+}
+bars($('topicBars'), T.topicCounts, '', 'topic');
+bars($('methodBars'), T.methodCounts, 'warm', 'method');
+bars($('sourceBars'), T.sourceCounts, 'green', 'source');
+$('jelBox').innerHTML = T.jel.map(j=>'<span class="tag" data-k="jel" data-v="'+j+'">'+j+'</span>').join('');
+$('picksList').innerHTML = P.filter(p=>p.recommended).map(p=>'<div class="pick-card"><div class="pick-meta"><span class="badge src">'+esc(p.source)+'</span> '+esc(p.date)+' · '+p.jel.join(' · ')+' · '+p.topics.join(' / ')+'</div><h4>'+esc(p.title)+'</h4><div class="p-authors">'+esc(p.authors.join(', '))+'</div><p class="why"><b>为什么推荐：</b>'+esc(p.pickReason)+'</p><div class="p-actions"><a class="btn primary" href="'+p.url+'" target="_blank" rel="noopener">去看原文 ↗</a>'+(p.pdf?'<a class="btn" href="'+p.pdf+'" target="_blank" rel="noopener">PDF ↗</a>':'')+'<button class="btn act-fav'+(store.fav.includes(p.id)?' active':'')+'" data-id="'+p.id+'">'+(store.fav.includes(p.id)?'★ 已收藏':'☆ 收藏')+'</button></div></div>').join('');
+$('repList').innerHTML = P.filter(p=>p.replicable).map((p,i)=>'<div class="pick-card" style="border-left-color:var(--green)"><div class="pick-meta"><span class="badge rep">候选 '+(i+1)+'</span> '+esc(p.source)+' · '+esc(p.dateNote)+' · '+p.methods.join(' / ')+'</div><h4>'+esc(p.title)+'</h4><div class="p-authors">'+esc(p.authors.join(', '))+'</div><p class="p-note">复现核查清单：① 原文是否公开数据/代码链接；② 数据与识别策略是否可在课程时间内实现；③ 变量构造与样本期是否清晰。标签：'+p.data.join('、')+'。</p><div class="p-actions"><a class="btn primary" href="'+p.url+'" target="_blank" rel="noopener">查看原文 ↗</a>'+(p.pdf?'<a class="btn" href="'+p.pdf+'" target="_blank" rel="noopener">PDF ↗</a>':'')+'</div></div>').join('');
+
+function go(page){
+  document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('on',b.dataset.page===page));
+  document.querySelectorAll('section.page').forEach(s=>s.classList.toggle('on',s.id==='page-'+page));
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+$('nav').addEventListener('click',e=>{ if(e.target.dataset.page) go(e.target.dataset.page); });
+$('q').addEventListener('input',e=>{ state.q=e.target.value; state.limit=18; renderAll(); });
+$('fTopic').onchange=e=>{state.topic=e.target.value;state.limit=18;renderAll()};
+$('fMethod').onchange=e=>{state.method=e.target.value;state.limit=18;renderAll()};
+$('fJel').onchange=e=>{state.jel=e.target.value;state.limit=18;renderAll()};
+$('fSource').onchange=e=>{state.source=e.target.value;state.limit=18;renderAll()};
+$('sort').onchange=e=>{state.sort=e.target.value;renderAll()};
+[['cPick','pick'],['cRep','rep'],['cFav','fav'],['cUnread','unread'],['cWeek','week']].forEach(([id,k])=>$(id).onclick=()=>{state[k]=!state[k];state.limit=18;renderAll()});
+$('cNber').onclick=()=>{state.source = state.source==='NBER Working Papers' ? '' : 'NBER Working Papers'; $('fSource').value=state.source; state.limit=18; renderAll();};
+[['wAll','all'],['wUnread','unread'],['wRead','read']].forEach(([id,k])=>$(id).onclick=()=>{state.weekTab=k;renderWeek();});
+$('wMarkAllRead').onclick=()=>{ const ids=[...new Set([...byWeekTab(weekPapers()), ...byWeekTab(izaMonthPapers())].map(p=>p.id))]; store.read=[...new Set([...store.read,...ids])]; save(); renderWeek(); renderAll(); toast('已把当前列表 '+ids.length+' 篇标为已读'); };
+$('wMarkAllUnread').onclick=()=>{ const ids=new Set([...weekPapers(), ...izaMonthPapers()].map(p=>p.id)); store.read=store.read.filter(x=>!ids.has(x)); save(); renderWeek(); renderAll(); toast('已把本周及 IZA 本月目录标为未读'); };
+$('reset').onclick=()=>{Object.assign(state,{q:'',topic:'',method:'',jel:'',source:'',pick:false,rep:false,fav:false,unread:false,week:false,sort:'default',limit:18});['q','fTopic','fMethod','fJel','fSource','sort'].forEach(id=>$(id).value='');renderAll()};
+$('viewCard').onclick=()=>{state.view='card';$('viewCard').classList.add('on');$('viewTable').classList.remove('on');renderAll()};
+$('viewTable').onclick=()=>{state.view='table';$('viewTable').classList.add('on');$('viewCard').classList.remove('on');renderAll()};
+$('showMore').onclick=()=>{state.limit+=24;renderAll()};
+document.addEventListener('click',e=>{
+  const t=e.target.closest('[data-k]');
+  if(t && t.dataset.k!=='none'){ tagClick(t.dataset.k,t.dataset.v); return; }
+  const f=e.target.closest('.act-fav');
+  if(f){ const id=f.dataset.id; store.fav=store.fav.includes(id)?store.fav.filter(x=>x!==id):[...store.fav,id]; save(); renderAll(); renderWeek(); toast(store.fav.includes(id)?'已加入收藏':'已取消收藏'); return; }
+  const r=e.target.closest('.act-read');
+  if(r){ const id=r.dataset.id; store.read=store.read.includes(id)?store.read.filter(x=>x!==id):[...store.read,id]; save(); renderAll(); renderWeek(); toast(store.read.includes(id)?'已标记为已读':'已标记为未读'); return; }
+  const c=e.target.closest('.act-cite');
+  if(c){ const p=P.find(x=>x.id===c.dataset.id); const cite=p.authors.join(', ')+' ('+p.date+'). '+p.title+'. '+p.source+'. '+p.url; navigator.clipboard.writeText(cite).then(()=>toast('引用已复制到剪贴板')); return; }
+});
+function download(name, content, type){ const a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([content],{type})); a.download=name; a.click(); URL.revokeObjectURL(a.href); }
+$('exportCsv').onclick=()=>{
+  const arr=filtered(), head=['标题','作者','来源','日期','JEL','主题','方法','数据','链接'];
+  const csv='\ufeff'+[head,...arr.map(p=>[p.title,p.authors.join('; '),p.source,p.date,p.jel.join('; '),p.topics.join('; '),p.methods.join('; '),p.data.join('; '),p.url])].map(r=>r.map(x=>'"'+String(x).replace(/"/g,'""')+'"').join(',')).join('\n');
+  download('labor_econ_papers.csv',csv,'text/csv;charset=utf-8'); toast('已导出 '+arr.length+' 条 CSV');
+};
+$('exportBib').onclick=()=>{
+  const arr=filtered();
+  const bib=arr.map((p,i)=>'@misc{lew'+i+',\n  title={'+p.title+'},\n  author={'+p.authors.join(' and ').replace(/&/g,'\\&')+'},\n  year={'+p.date.slice(0,4)+'},\n  note={'+p.source+'},\n  url={'+p.url+'}\n}').join('\n\n');
+  download('labor_econ_papers.bib',bib,'text/plain;charset=utf-8'); toast('已导出 '+arr.length+' 条 BibTeX');
+};
+renderAll();
+renderWeek();
+</script>
+</body>
+</html>

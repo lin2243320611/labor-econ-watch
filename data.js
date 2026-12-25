@@ -1,0 +1,11763 @@
+window.WATCH_DATA = {
+ "meta": {
+  "updated": "2026-12-25",
+  "generatedAt": "2026-12-25 16:11",
+  "total": 304,
+  "sources": [
+   {
+    "name": "NBER Working Papers",
+    "via": "RePEc 完整目录 + 官方 RSS + 官方发布日期",
+    "url": "https://www.nber.org/papers",
+    "type": "完整目录中全部劳动经济学论文"
+   },
+   {
+    "name": "IZA Discussion Papers",
+    "via": "IDEAS/RePEc 完整目录",
+    "url": "https://ideas.repec.org/s/iza/izadps.html",
+    "type": "完整目录中全部劳动经济学论文"
+   },
+   {
+    "name": "arXiv econ.GN",
+    "via": "arXiv Atom API",
+    "url": "https://export.arxiv.org/",
+    "type": "劳动相关预印本（补充源）"
+   },
+   {
+    "name": "arXiv econ.EM",
+    "via": "arXiv Atom API",
+    "url": "https://export.arxiv.org/",
+    "type": "劳动相关预印本（补充源）"
+   },
+   {
+    "name": "NEP-LAB (RePEc)",
+    "via": "劳动经济学邮件订阅",
+    "url": "https://nep.repec.org/",
+    "type": "按 JEL J 类每日推送（可按需补充）"
+   },
+   {
+    "name": "JoLE / JHR / ILR Review",
+    "via": "期刊目录",
+    "url": "https://ideas.repec.org/",
+    "type": "劳动经济学核心期刊（人工补充）"
+   }
+  ],
+  "lastUpdate": {
+   "added": 68,
+   "updated": 176,
+   "previousTotal": 281,
+   "bySource": {
+    "IZA": {
+     "catalog": 199,
+     "labor_econ": 154,
+     "new": 0,
+     "skipped": 45
+    },
+    "NBER": {
+     "catalog": 199,
+     "labor_econ": 68,
+     "new": 68,
+     "skipped": 131
+    },
+    "arXiv econ.GN": 0,
+    "arXiv econ.EM": 0
+   }
+  },
+  "weeklyNew": 73,
+  "updateCycle": "每周一 09:00（北京时间）自动更新",
+  "week7Count": 46,
+  "week7Start": "2026-12-19",
+  "izaMonthCount": 47
+ },
+ "taxonomy": {
+  "topics": [
+   "企业与雇佣",
+   "工资与收入",
+   "教育与技能",
+   "家庭与生育",
+   "失业与搜寻",
+   "健康与劳动",
+   "政治与公共政策",
+   "性别与歧视",
+   "AI 与就业",
+   "贫困与社保",
+   "移民与流动",
+   "养老金与退休",
+   "平台与零工",
+   "劳动市场综合",
+   "工会与制度",
+   "环境与气候",
+   "科技与创新",
+   "宏观经济",
+   "犯罪与司法",
+   "最低工资"
+  ],
+  "methods": [
+   "实证分析",
+   "理论模型",
+   "随机实验 RCT",
+   "面板 / 固定效应",
+   "预测 / 机器学习",
+   "DID / 事件研究",
+   "结构模型",
+   "工具变量 IV",
+   "合成控制",
+   "断点回归 RDD"
+  ],
+  "jel": [
+   "J00",
+   "J13",
+   "J16",
+   "J22",
+   "J23",
+   "J24",
+   "J26",
+   "J30",
+   "J38",
+   "J49",
+   "J50",
+   "J61",
+   "J64",
+   "I14",
+   "I38",
+   "R21"
+  ],
+  "topicCounts": {
+   "AI 与就业": 42,
+   "失业与搜寻": 55,
+   "平台与零工": 19,
+   "企业与雇佣": 85,
+   "犯罪与司法": 4,
+   "工资与收入": 82,
+   "贫困与社保": 34,
+   "政治与公共政策": 51,
+   "教育与技能": 71,
+   "工会与制度": 13,
+   "健康与劳动": 55,
+   "环境与气候": 11,
+   "家庭与生育": 71,
+   "性别与歧视": 47,
+   "养老金与退休": 23,
+   "移民与流动": 33,
+   "劳动市场综合": 17,
+   "科技与创新": 11,
+   "最低工资": 4,
+   "宏观经济": 5
+  },
+  "methodCounts": {
+   "实证分析": 162,
+   "结构模型": 13,
+   "预测 / 机器学习": 14,
+   "理论模型": 47,
+   "DID / 事件研究": 14,
+   "面板 / 固定效应": 26,
+   "随机实验 RCT": 43,
+   "工具变量 IV": 10,
+   "合成控制": 2,
+   "断点回归 RDD": 2
+  },
+  "sourceCounts": {
+   "arXiv econ.GN": 48,
+   "IZA Discussion Papers": 154,
+   "arXiv econ.EM": 28,
+   "NBER Working Papers": 74
+  }
+ },
+ "papers": [
+  {
+   "id": "arxiv2612.39375",
+   "title": "The Missing First Rung: Young Workers in AI-Exposed Occupations Before and After ChatGPT",
+   "authors": [
+    "Leonardo Camacho Peláez"
+   ],
+   "date": "2026-12-23",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261223",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.39375v1",
+   "pdf": "https://arxiv.org/pdf/2612.39375v1",
+   "jel": [
+    "J23",
+    "J49",
+    "J64"
+   ],
+   "topics": [
+    "AI 与就业",
+    "失业与搜寻",
+    "平台与零工"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "abstract": "In the occupations where AI is now used most, the number of workers aged 20-24 for every worker aged 35-44 is a fifth lower than it was in 2014-19. In occupations with no measured AI use, it is 6% lower. Using public data on 294 occupations from 2014 to 2025, I ask who fell behind, and when. Only one age group shows a clear loss. Employment of workers aged 20-24 fell further where AI exposure is higher; at ages 25-34",
+   "note": "聚焦ChatGPT等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": true,
+   "pickReason": "ChatGPT 前后青年就业门槛变化，与\"技能溢价 / 入门岗位\"议题高度契合，数据清晰。",
+   "replicable": true,
+   "dateBasis": "arXiv 官方提交日期",
+   "matchReason": "标题关键词: worker/workers",
+   "jelSource": "按主题映射推定"
+  },
+  {
+   "id": "iza19206",
+   "title": "The Misallocation of Ethical Workers",
+   "authors": [
+    "Dur, Robert",
+    "Vlassopoulos, Michael"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19206",
+   "sortKey": 19206,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19206.html",
+   "pdf": "https://docs.iza.org/dp19206.pdf",
+   "jel": [
+    "D86",
+    "J31",
+    "J41",
+    "K42"
+   ],
+   "topics": [
+    "企业与雇佣"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "abstract": "Do markets allocate ethical workers efficiently? We study a labor market in which a worker’s moral type affects both job preferences and the externality generated by production. In beneficial firms, workers’ effort generates positive externalities for society. In harmful firms, workers either engage in production and create negative externalities or engage in mitigation and create positive externalities. Externalitie",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": true,
+   "pickReason": "劳动动机与岗位错配，切入行为劳动经济学，课堂讨论延展性强。",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J31/J41",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19201",
+   "title": "Does Management Matter? Evidence from Indigent Defense in Texas",
+   "authors": [
+    "Fenstemacher, Kory",
+    "Freedman, Matthew",
+    "Owens, Emily",
+    "Yee, Winnie"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19201",
+   "sortKey": 19201,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19201.html",
+   "pdf": "https://docs.iza.org/dp19201.pdf",
+   "jel": [
+    "H4",
+    "H7",
+    "J3",
+    "J4"
+   ],
+   "topics": [
+    "平台与零工",
+    "企业与雇佣",
+    "犯罪与司法"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "行政数据"
+   ],
+   "abstract": "The majority of felony defendants in the United States rely on publicly financed attorneys, many of them independent contractors. We study managed indigent defense offices (MIDs), which add a layer of oversight and accountability, often by employing attorneys directly. Combining the staggered roll-out of MIDs across Texas counties with rich administrative data, we show that management concentrates cases among fewer l",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": true,
+   "pickReason": "管理实践与公共部门劳动生产率，识别策略干净，适合作为政策评估范例。",
+   "replicable": true,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J3/J4",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19198",
+   "title": "Temporary Assistance, Lasting Gains: TANF Receipt and Labor Market Outcomes",
+   "authors": [
+    "Cook, Jason",
+    "East, Chloe",
+    "Freedman, Matthew",
+    "Rajan, Aastha"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19198",
+   "sortKey": 19198,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19198.html",
+   "pdf": "https://docs.iza.org/dp19198.pdf",
+   "jel": [
+    "I38",
+    "J22",
+    "H53"
+   ],
+   "topics": [
+    "工资与收入",
+    "失业与搜寻",
+    "贫困与社保",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "abstract": "Temporary Assistance for Needy Families (TANF) is the largest source of non-tax-based cash assistance for low-income U.S. families. Linking applications to unemployment insurance earnings records, we show families apply after sharp earnings drops. Comparing approved applicants with applicants more likely denied for procedural reasons, we find TANF receipt raises employment by 3.1 percentage points (32%) and quarterly",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": true,
+   "pickReason": "社会救助与劳动力供给的经典政策评估，适合讲福利制度与劳动参与激励。",
+   "replicable": true,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J22",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19197",
+   "title": "Learning by Working: Early-Career Contracts and Lifetime Outcomes",
+   "authors": [
+    "Francesconi, Marco",
+    "Mantovan, Noemi",
+    "Sauer, Robert",
+    "Sonedda, Daniela"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19197",
+   "sortKey": 19197,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19197.html",
+   "pdf": "https://docs.iza.org/dp19197.pdf",
+   "jel": [
+    "J24",
+    "J31",
+    "J41",
+    "D83"
+   ],
+   "topics": [
+    "工资与收入",
+    "失业与搜寻",
+    "教育与技能",
+    "工会与制度"
+   ],
+   "methods": [
+    "结构模型"
+   ],
+   "data": [
+    "欧洲数据"
+   ],
+   "abstract": "Early-career training contracts promote human-capital accumulation but also influence how quickly workers learn about their productivity. By affecting the precision of productivity signals, different employment contracts shape the speed of learning and its consequences for wages and labor-market opportunities. Exploiting Italy's 2012 Fornero reform, which changed the regulation of temporary and training contracts for",
+   "note": "聚焦职业生涯、合同等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": true,
+   "pickReason": "早期合同与终身收入的因果关系，含结构模型与生命周期视角，适合与人力资本理论对照讲解。",
+   "replicable": true,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J24/J31/J41",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19193",
+   "title": "Light Pollution: Effects on Sleep, Work, and Mental Health",
+   "authors": [
+    "Costa-Font, Joan",
+    "Currie, Janet",
+    "Saberian, Soodeh"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19193",
+   "sortKey": 19193,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19193.html",
+   "pdf": "https://docs.iza.org/dp19193.pdf",
+   "jel": [
+    "I13",
+    "J28",
+    "J22"
+   ],
+   "topics": [
+    "健康与劳动",
+    "环境与气候"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "欧洲数据",
+    "调查数据"
+   ],
+   "abstract": "This study examines the impact of artificial streetlights on sleep, as well as downstream effects on mental health, absenteeism, and physical activity. We exploit variation resulting from the replacement of traditional sodium streetlights with light-emitting diode (LED) lights in Burnaby, British Columbia, Canada. Using data from the Canadian Community Health Survey, we examine discontinuities in difficulty sleeping ",
+   "note": "聚焦健康、污染等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": true,
+   "pickReason": "环境与劳动健康交叉话题，角度新颖，容易做出有讨论度的汇报。",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J28/J22",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19192",
+   "title": "Generative AI and Unemployment",
+   "authors": [
+    "Dorn, David",
+    "Etingin-Frati, Giulian",
+    "Klaeui, Jeremias",
+    "Mueller, Andreas",
+    "Siegenthaler, Michael"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19192",
+   "sortKey": 19192,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19192.html",
+   "pdf": "https://docs.iza.org/dp19192.pdf",
+   "jel": [
+    "J64",
+    "J63",
+    "J24",
+    "O33"
+   ],
+   "topics": [
+    "AI 与就业",
+    "失业与搜寻",
+    "贫困与社保"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "欧洲数据"
+   ],
+   "abstract": "This paper studies the effect of GenAI on unemployment in Switzerland, where workplace AI use is among the highest in Europe and employment protection is weak. Using unemployment insurance records on unemployment stocks and flows by detailed occupation and industry, we compare occupations with different GenAI exposure within the same industry in an event-study design. Between ChatGPT's release in November 2022 and Oc",
+   "note": "聚焦生成式 AI、失业等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": true,
+   "pickReason": "生成式 AI 对失业的影响，紧扣当下最热议题，适合作为课堂汇报主线；可用于讨论任务重构与劳动力市场冲击。",
+   "replicable": true,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J64/J63/J24",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "arxiv2612.40729",
+   "title": "Financing Social Value: Private, Philanthropic, and State Capital",
+   "authors": [
+    "Christian Jaag"
+   ],
+   "date": "2026-12-24",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261224",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.40729v1",
+   "pdf": "https://arxiv.org/pdf/2612.40729v1",
+   "abstract": "Which capital provider should finance a socially valuable project: a private investor, an endowed foundation, or government? We compare their financing authority when an implementing organization invests before later funds may be reallocated. Private and public providers choose costly protection; the foundation's existing purpose restricts eligible alternatives. The main result links private contract adjustment to th",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "I38",
+    "J13",
+    "J49"
+   ],
+   "topics": [
+    "家庭与生育",
+    "工会与制度",
+    "平台与零工",
+    "贫困与社保"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。"
+  },
+  {
+   "id": "arxiv2612.40114",
+   "title": "Youth Employment Shares and Prime-Age Educational Upgrading in AI-Exposed Occupations in Korea",
+   "authors": [
+    "Jiseon Heo",
+    "Myeonghyeon Jang"
+   ],
+   "date": "2026-12-24",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261224",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.40114v1",
+   "pdf": "https://arxiv.org/pdf/2612.40114v1",
+   "abstract": "In 2016, Korean wage earners aged 35-54 were less likely to hold a tertiary degree than those aged 20-29 (52.5% versus 59.6%). By 2026, the ranking had reversed (71.0% versus 63.4%). We use 20 semiannual waves of Korea's Local Area Labor Force Survey (2016H2-2026H1) to examine what this change means for interpreting youth employment shares in occupations exposed to artificial intelligence (AI). Comparing 2021-2022 wi",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J23",
+    "J24",
+    "J30"
+   ],
+   "topics": [
+    "AI 与就业",
+    "工资与收入",
+    "失业与搜寻",
+    "教育与技能"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "调查数据"
+   ],
+   "note": "聚焦教育等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "arXiv 官方提交日期",
+   "matchReason": "标题关键词: employment/education",
+   "jelSource": "按主题映射推定"
+  },
+  {
+   "id": "arxiv2612.40644",
+   "title": "Sequential ABCs to Estimate Nonlinear DSGEs",
+   "authors": [
+    "Marko Mlikota",
+    "Simon Scheidegger",
+    "Frank Schorfheide"
+   ],
+   "date": "2026-12-24",
+   "dateNote": "arXiv econ.EM",
+   "sortKey": "20261224",
+   "source": "arXiv econ.EM",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.40644v1",
+   "pdf": "https://arxiv.org/pdf/2612.40644v1",
+   "abstract": "The estimation of nonlinear dynamic stochastic general equilibrium (DSGE) models poses two computational challenges: the model has to be solved for many parameter values, and the likelihood function has to be approximated with a nonlinear filter. Each challenge has been circumvented individually, and we combine the two ideas in a Bayesian procedure. We embed approximate Bayesian computation (ABC), which only requires",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J23"
+   ],
+   "topics": [
+    "AI 与就业"
+   ],
+   "methods": [
+    "结构模型"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。"
+  },
+  {
+   "id": "arxiv2612.40219",
+   "title": "Maximum-Likelihood Value: A Currency-Independent Standard of Value from Relative Market Prices",
+   "authors": [
+    "Tomonori Kanno"
+   ],
+   "date": "2026-12-24",
+   "dateNote": "arXiv econ.EM",
+   "sortKey": "20261224",
+   "source": "arXiv econ.EM",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.40219v1",
+   "pdf": "https://arxiv.org/pdf/2612.40219v1",
+   "abstract": "We propose a neutral measure of value derived from market prices as a candidate financial anchor for international valuation. Market prices reveal exchange ratios but leave open how to compare values across dates. We model changes in exchange value and select the most likely changes consistent with observed prices. Starting from geometric normalization, we derive Maximum-Likelihood Value (MLV) by successively incorpo",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "H55",
+    "J23"
+   ],
+   "topics": [
+    "AI 与就业",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "预测 / 机器学习",
+    "理论模型"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。"
+  },
+  {
+   "id": "arxiv2612.38850",
+   "title": "Taking It to Heart: Calibration, Predictive Validity, and the Revision of Survival Expectations after a Cardiovascular Event",
+   "authors": [
+    "Nadja van 't Hoff",
+    "Seetha Menon"
+   ],
+   "date": "2026-12-23",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261223",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.38850v1",
+   "pdf": "https://arxiv.org/pdf/2612.38850v1",
+   "jel": [
+    "I14",
+    "J16",
+    "J26"
+   ],
+   "topics": [
+    "性别与歧视",
+    "健康与劳动",
+    "养老金与退休"
+   ],
+   "methods": [
+    "DID / 事件研究",
+    "面板 / 固定效应"
+   ],
+   "data": [
+    "欧洲数据",
+    "调查数据"
+   ],
+   "abstract": "Women outlive men in every European country, yet at older ages they report worse health. We show that this health-survival paradox extends to survival beliefs. The Survey of Health, Ageing and Retirement in Europe (28 countries, 2004-2022) asks respondents the chance, from 0 to 100, of living to a target age. Life tables put women's chances of reaching these ages nine percentage points above men's, yet men state 63% ",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.38665",
+   "title": "Generative AI in diplomacy: Evidence from the United Nations",
+   "authors": [
+    "Magnus Lundgren",
+    "Julian Walterskirchen"
+   ],
+   "date": "2026-12-23",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261223",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.38665v1",
+   "pdf": "https://arxiv.org/pdf/2612.38665v1",
+   "jel": [
+    "J23",
+    "J30"
+   ],
+   "topics": [
+    "AI 与就业",
+    "工资与收入"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "abstract": "We examine the extent to which generative AI is used in diplomatic statements at the United Nations. We score more than 11,000 national statements from 2022 to 2026 with two commercial AI detectors, Pangram and GPTZero, and report three key findings. First, whereas the detectors flag no statements before the release of ChatGPT, in 2026 they identify between 43 and 53 percent of statements as incorporating at least so",
+   "note": "聚焦生成式 AI等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.38607",
+   "title": "Adversarial Hiring",
+   "authors": [
+    "Arjun Ramani",
+    "Whitney Zhang"
+   ],
+   "date": "2026-12-23",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261223",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.38607v1",
+   "pdf": "https://arxiv.org/pdf/2612.38607v1",
+   "jel": [
+    "I38",
+    "J23",
+    "J64"
+   ],
+   "topics": [
+    "AI 与就业",
+    "失业与搜寻",
+    "企业与雇佣",
+    "贫困与社保"
+   ],
+   "methods": [
+    "面板 / 固定效应",
+    "预测 / 机器学习"
+   ],
+   "data": [],
+   "abstract": "We study the labor market consequences of technologies that affect signals in hiring across two contrasting settings: applicant use of generative AI since 2023 and firm adoption of automated assessments in the 2010s. We model screening as a game in which technology choices alter the information environment and firms endogenously set screening policies. The model distinguishes signal-enhancing from signal-eroding tech",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "arXiv 官方提交日期",
+   "matchReason": "标题关键词: hiring",
+   "jelSource": "按主题映射推定"
+  },
+  {
+   "id": "arxiv2612.39330",
+   "title": "Mobility indices for Markov processes with continuous state space",
+   "authors": [
+    "Davide Fiaschi",
+    "Paul A. Johnson"
+   ],
+   "date": "2026-12-23",
+   "dateNote": "arXiv econ.EM",
+   "sortKey": "20261223",
+   "source": "arXiv econ.EM",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.39330v1",
+   "pdf": "https://arxiv.org/pdf/2612.39330v1",
+   "jel": [
+    "J61"
+   ],
+   "topics": [
+    "移民与流动"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "abstract": "We propose mobility indices for data observed in discrete time and generated by a Markov transition operator on a continuous state space, such as the cross-country distribution of GDP per worker. The indices are related through their spectral representations. While estimation of the transition operator is required to compute one of the indices, the others can be calculated directly from observed transition pairs. Lar",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.38496",
+   "title": "Point Estimation for Sensitivity Families",
+   "authors": [
+    "Vira Semenova"
+   ],
+   "date": "2026-12-23",
+   "dateNote": "arXiv econ.EM",
+   "sortKey": "20261223",
+   "source": "arXiv econ.EM",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.38496v1",
+   "pdf": "https://arxiv.org/pdf/2612.38496v1",
+   "jel": [
+    "J13"
+   ],
+   "topics": [
+    "家庭与生育"
+   ],
+   "methods": [
+    "理论模型"
+   ],
+   "data": [],
+   "abstract": "A sensitivity family records the identified interval for a scalar parameter at each permitted departure from an identifying assumption. We study point reports from such families, allowing the benchmark to be point-identified or partially identified. For squared-error point reporting, we propose population minimax regret relative to an oracle who knows the sensitivity budget but still faces the uncertainty within its ",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "arXiv 官方提交日期",
+   "matchReason": "摘要关键词: fertility/labor supply",
+   "jelSource": "按主题映射推定"
+  },
+  {
+   "id": "arxiv2612.38350",
+   "title": "Efficient Estimation of Sharp Bounds in a Class of Potential Outcomes Models",
+   "authors": [
+    "Vira Semenova",
+    "Gevorg Khandamiryan",
+    "Yaroslav Korobka"
+   ],
+   "date": "2026-12-23",
+   "dateNote": "arXiv econ.EM",
+   "sortKey": "20261223",
+   "source": "arXiv econ.EM",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.38350v1",
+   "pdf": "https://arxiv.org/pdf/2612.38350v1",
+   "jel": [
+    "H55",
+    "J13",
+    "J30"
+   ],
+   "topics": [
+    "工资与收入",
+    "家庭与生育",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [],
+   "abstract": "We study average potential outcomes and average treatment effects within principal strata whose population shares are partially identified. In the sample selection model without monotonicity, the unknown conditional shares determine both the amount of trimming and the aggregation weights. We characterize the sharp lower bound as the unique fixed point of the map from a candidate treatment effect to the average treatm",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.39990",
+   "title": "Kritik der Neuronalen Vernunft - Pathologies and Remedies in Deep Learning for Dynamic Economic Models",
+   "authors": [
+    "Simon Scheidegger",
+    "Oliver Surbek"
+   ],
+   "date": "2026-12-23",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261223",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.39990v1",
+   "pdf": "https://arxiv.org/pdf/2612.39990v1",
+   "abstract": "We show how to check and repair solutions of simulation-based, unsupervised deep learning solvers for dynamic economic models beyond the reach of conventional methods. Because policies are defined only implicitly by equilibrium conditions, small errors in them serve as the primary evidence of accuracy; we ask how small they should be for economic conclusions to be reliable. Standard training on a model's first-order ",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "H55",
+    "J24"
+   ],
+   "topics": [
+    "教育与技能",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。"
+  },
+  {
+   "id": "arxiv2612.39940",
+   "title": "What Prevents Health Insurance Take-up? Quantifying Frictions and Policy Responses",
+   "authors": [
+    "Soheil Ghili",
+    "Igal Hendel",
+    "Michael R. Sullivan",
+    "Michael D. Whinston"
+   ],
+   "date": "2026-12-23",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261223",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.39940v1",
+   "pdf": "https://arxiv.org/pdf/2612.39940v1",
+   "abstract": "Participation in the Affordable Care Act health insurance exchanges is low despite generous subsidies. Using MEPS data, we estimate an equilibrium model to evaluate three impediments to take-up: uncompensated care, adverse selection, and myopia. We find that the uninsured pay for only 29.5% of their care. Eliminating uncompensated care would raise participation more than eliminating either other impediment, from 32.5",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "H55",
+    "I14",
+    "I38"
+   ],
+   "topics": [
+    "健康与劳动",
+    "贫困与社保",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦健康等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "arxiv2612.39980",
+   "title": "AKM When Mobility May Be Endogenous",
+   "authors": [
+    "Soonwoo Kwon",
+    "Matthew Pecenco"
+   ],
+   "date": "2026-12-23",
+   "dateNote": "arXiv econ.EM",
+   "sortKey": "20261223",
+   "source": "arXiv econ.EM",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.39980v1",
+   "pdf": "https://arxiv.org/pdf/2612.39980v1",
+   "abstract": "A common concern in AKM models is that mobility may not be exogenous. Researchers often use mover event studies and related diagnostics to assess this concern. Without restrictions on selection, however, no test of AKM's fit to movers' mean wage changes can establish whether the estimates are biased. We show how a shared-sign assumption on selection, which nests both exogenous mobility and common alternatives such as",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "H55",
+    "J23",
+    "J30"
+   ],
+   "topics": [
+    "工资与收入",
+    "移民与流动",
+    "企业与雇佣",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。"
+  },
+  {
+   "id": "arxiv2612.38066",
+   "title": "Zero-sum or free lunch? Framing the green transition in Brazil",
+   "authors": [
+    "Adam Aboobaker",
+    "Lilian N. Rolim",
+    "Gilberto T. Lima",
+    "Marwil J. Davila-Fernandez"
+   ],
+   "date": "2026-12-22",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261222",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.38066v1",
+   "pdf": "https://arxiv.org/pdf/2612.38066v1",
+   "jel": [
+    "H55",
+    "J23",
+    "J79"
+   ],
+   "topics": [
+    "企业与雇佣",
+    "环境与气候",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [
+    "行政数据"
+   ],
+   "abstract": "How climate policies are communicated matters for public support. Communicators can frame the transition as a `free lunch' of shared benefits or as `zero-sum', with winners and losers. We test which works better in a pre-registered experiment using face-to-face street interviews during COP30 in Brazil. We randomly and evenly assigned 840 adults in São Paulo City, where climate acceptance is known to be high, to eithe",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.37828",
+   "title": "A Tell Is Not a Cartel: When Informative Prices Look Like Algorithmic Collusion",
+   "authors": [
+    "Rohan Pandey",
+    "Shree Murthy"
+   ],
+   "date": "2026-12-22",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261222",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.37828v1",
+   "pdf": "https://arxiv.org/pdf/2612.37828v1",
+   "jel": [
+    "J16",
+    "J23"
+   ],
+   "topics": [
+    "AI 与就业",
+    "性别与歧视",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "abstract": "When one pricing algorithm knows more about demand than its rival, its prices can reveal what it knows. It is tempting to conclude that the algorithms coordinate by signalling: the rival's price becomes informative about demand, and profits fall when the signal is scrambled. We test this account with deep reinforcement learners in a continuous-time logit duopoly. We first prove that competitive prices pass through at",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.37567",
+   "title": "Measuring Disruptive Innovation with Semantic Links",
+   "authors": [
+    "Christian Rutzer",
+    "Vlad Voicu",
+    "Dragan Filimonovic"
+   ],
+   "date": "2026-12-22",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261222",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.37567v1",
+   "pdf": "https://arxiv.org/pdf/2612.37567v1",
+   "jel": [
+    "J23"
+   ],
+   "topics": [
+    "企业与雇佣"
+   ],
+   "methods": [
+    "理论模型"
+   ],
+   "data": [],
+   "abstract": "Influential studies find that small and co-located research teams produce more disruptive inventions. This evidence rests on the Consolidation-Disruption (CD) index, which is calculated from citations. Citations, however, also reflect practices unrelated to the invention, and these practices can bias the index. For example, we find that patents have a lower citation-based CD when their examiner tends to add more cita",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.37550",
+   "title": "Who Controls Global Production? Production and Ownership Networks in the Electronics Sector",
+   "authors": [
+    "Tommaso Ferraresi",
+    "Elisa Grugni",
+    "Filippo Gusella",
+    "Giorgio Ricchiuti"
+   ],
+   "date": "2026-12-22",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261222",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.37550v1",
+   "pdf": "https://arxiv.org/pdf/2612.37550v1",
+   "jel": [
+    "J00"
+   ],
+   "topics": [
+    "劳动市场综合"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "abstract": "Recent geopolitical shocks have exposed the fragility of global production systems and a conceptual limitation in how economists represent them: input--output reconstructions of global value chains map where production takes place but do not reveal where control over production resides. We construct two country-level networks of production requirements activated by final demand for electronics, using the OECD Analyti",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.37441",
+   "title": "Beyond the Price at the Pump: Energy News and Inflation Expectations",
+   "authors": [
+    "Pascal Frank"
+   ],
+   "date": "2026-12-22",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261222",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.37441v1",
+   "pdf": "https://arxiv.org/pdf/2612.37441v1",
+   "jel": [
+    "J13",
+    "J23"
+   ],
+   "topics": [
+    "家庭与生育",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "abstract": "How does news coverage of energy markets shape household and firm expectations? Drawing on a corpus of more than 100,000 newspaper articles spanning nearly five decades, I construct an energy inflation signal that captures the direction and strength of reported price pressures. When energy news indicates stronger upward price pressures, both energy and core inflation increase subsequently. Household inflation expecta",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.37594",
+   "title": "Nonparametric Test for the Equality of Conditional Distributions in Selection Models",
+   "authors": [
+    "Vitória Wendt",
+    "Cristine Campos de Xavier Pinto",
+    "Luis Alvarez"
+   ],
+   "date": "2026-12-22",
+   "dateNote": "arXiv econ.EM",
+   "sortKey": "20261222",
+   "source": "arXiv econ.EM",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.37594v1",
+   "pdf": "https://arxiv.org/pdf/2612.37594v1",
+   "jel": [
+    "H55",
+    "J23"
+   ],
+   "topics": [
+    "企业与雇佣",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "预测 / 机器学习",
+    "理论模型"
+   ],
+   "data": [],
+   "abstract": "Selection models are very popular in economics. In many settings, selection is visible through an irregularity or discontinuity in the support of some random variable. In this sense, we can detect selection by testing equality of distributions across different points (or regions) of the variable's support. With this in mind, this paper develops a nonparametric framework for testing equality of conditional distributio",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.34878",
+   "title": "Accounting for the cesarean section surge in Uruguay (2002-2024): decomposition evidence from a national birth registry",
+   "authors": [
+    "José-Ignacio Antón",
+    "Zuleika Ferre",
+    "Patricia Triunfo"
+   ],
+   "date": "2026-12-21",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261221",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.34878v1",
+   "pdf": "https://arxiv.org/pdf/2612.34878v1",
+   "jel": [
+    "H55",
+    "I14",
+    "J13"
+   ],
+   "topics": [
+    "教育与技能",
+    "性别与歧视",
+    "家庭与生育",
+    "健康与劳动"
+   ],
+   "methods": [
+    "理论模型"
+   ],
+   "data": [
+    "行政数据"
+   ],
+   "abstract": "This study analyzes the determinants of the rising cesarean section rate in Uruguay over the period 2002-2024, during which this mode of delivery increased from 26.5% to 52.7% of all births, well above World Health Organization recommendations. We use administrative data from a national hospital birth registry and apply the decomposition techniques proposed by Kitagawa and Oaxaca-Blinder, which separate the role of c",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.34847",
+   "title": "Estimating the Economic Complexity of Services through the Organization of Work",
+   "authors": [
+    "Viktor Stojkoski",
+    "Petar Jolakoski",
+    "César A. Hidalgo"
+   ],
+   "date": "2026-12-21",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261221",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.34847v1",
+   "pdf": "https://arxiv.org/pdf/2612.34847v1",
+   "jel": [
+    "J30",
+    "O30"
+   ],
+   "topics": [
+    "工资与收入",
+    "科技与创新"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "abstract": "Services account for nearly two thirds of world output, yet economic complexity measures used in international comparisons rely mainly on physical product exports, patents, research, and software. Here, we use a novel International Labour Organization dataset on the number of workers in each industry-occupation pair, which we call a job, to estimate a job-based index of economic complexity for nearly 60 countries cov",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "arXiv 官方提交日期",
+   "matchReason": "摘要关键词: occupation/worker/workers",
+   "jelSource": "按主题映射推定"
+  },
+  {
+   "id": "arxiv2612.37404",
+   "title": "Sorting Out the Weakest Link: Demand Sorting and the Market Value of Jagged AI Capabilities",
+   "authors": [
+    "Yukun Zhang",
+    "Qiqi Xu"
+   ],
+   "date": "2026-12-21",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261221",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.37404v1",
+   "pdf": "https://arxiv.org/pdf/2612.37404v1",
+   "jel": [
+    "H55",
+    "J23",
+    "J24"
+   ],
+   "topics": [
+    "AI 与就业",
+    "教育与技能",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "欧洲数据"
+   ],
+   "abstract": "When attributes are complements in production, do markets penalise uneven products? AI models offer a natural test: their capabilities are jagged, agentic work is widely argued to be O-ring in component skills, and the industry ranks models by leaderboard averages. We show that when demand is matched to models task by task, through routing or specialised buyers, market valuation need not inherit the complementarity o",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "arXiv 官方提交日期",
+   "matchReason": "摘要关键词: skill/skills",
+   "jelSource": "按主题映射推定"
+  },
+  {
+   "id": "arxiv2612.33965",
+   "title": "Beat It, Then Like It: What Online Ratings Tell Users Who Might Fail",
+   "authors": [
+    "Zihan Chen",
+    "Zhaoqi Cheng",
+    "Kaige Gao"
+   ],
+   "date": "2026-12-21",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261221",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.33965v1",
+   "pdf": "https://arxiv.org/pdf/2612.33965v1",
+   "jel": [
+    "H55",
+    "J23",
+    "J24"
+   ],
+   "topics": [
+    "AI 与就业",
+    "教育与技能",
+    "平台与零工",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "abstract": "Online platforms collapse user evaluations into a single average rating that guides consumer choices, algorithmic rankings, and creator rewards. Yet many rated digital products, such as game levels, online courses, and AI-assisted tasks, require skill and can end in failure. For such products, an average rating confounds how favorably successful users evaluate a product with how many succeed. Drawing on self-selectio",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.35819",
+   "title": "Quantifying Identifying Power on a Common Domain",
+   "authors": [
+    "Yuehao Bai",
+    "Azeem M. Shaikh",
+    "Edward J. Vytlacil"
+   ],
+   "date": "2026-12-21",
+   "dateNote": "arXiv econ.EM",
+   "sortKey": "20261221",
+   "source": "arXiv econ.EM",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.35819v1",
+   "pdf": "https://arxiv.org/pdf/2612.35819v1",
+   "jel": [
+    "I14"
+   ],
+   "topics": [
+    "健康与劳动"
+   ],
+   "methods": [
+    "工具变量 IV",
+    "随机实验 RCT",
+    "理论模型"
+   ],
+   "data": [],
+   "abstract": "We provide a general framework for quantifying the identifying power of an assumption. In particular, we characterize the range of reductions in the width of the identified set for a parameter of interest over the common domain of the two models, i.e., the set of distributions of the observable variables that can be rationalized both with and without the assumption. The maximum reduction is strictly positive if and o",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.35512",
+   "title": "Quantile Mixture Models: Theory and Applications",
+   "authors": [
+    "Luis Alvarez",
+    "Victor Orestes"
+   ],
+   "date": "2026-12-21",
+   "dateNote": "arXiv econ.EM",
+   "sortKey": "20261221",
+   "source": "arXiv econ.EM",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.35512v1",
+   "pdf": "https://arxiv.org/pdf/2612.35512v1",
+   "jel": [
+    "J23",
+    "J30"
+   ],
+   "topics": [
+    "工资与收入",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "理论模型"
+   ],
+   "data": [],
+   "abstract": "This paper introduces estimation and inference tools for mixtures of quantile functions that themselves are quantile functions, in short, quantile mixtures. We begin by showing that these objects naturally appear as the solution to a myriad of economic problems, ranging from financial economics to causal inference applications. We then introduce an estimator of mixture weights based on L-moments, a robust alternative",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "arXiv 官方提交日期",
+   "matchReason": "摘要关键词: wage/wages",
+   "jelSource": "按主题映射推定"
+  },
+  {
+   "id": "arxiv2612.33966",
+   "title": "Simultaneous inference for high-dimensional factor models",
+   "authors": [
+    "Yuqi Zhang",
+    "Matteo Barigozzi",
+    "Haeran Cho"
+   ],
+   "date": "2026-12-21",
+   "dateNote": "arXiv econ.EM",
+   "sortKey": "20261221",
+   "source": "arXiv econ.EM",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.33966v1",
+   "pdf": "https://arxiv.org/pdf/2612.33966v1",
+   "jel": [
+    "J64"
+   ],
+   "topics": [
+    "失业与搜寻"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "abstract": "We study simultaneous inference for loadings, factors and common components of approximate factor models for high-dimensional time series. We focus on principal component estimators in a setting where both the sample size $n$ and the cross-sectional dimension $p$ increase jointly, while the number of factors remains fixed. We first derive finite-sample error bounds for the estimators of loadings and factors, with whi",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.33906",
+   "title": "Macroeconomics under Partially Identified Expectations",
+   "authors": [
+    "Carlos Chavez"
+   ],
+   "date": "2026-12-21",
+   "dateNote": "arXiv econ.EM",
+   "sortKey": "20261221",
+   "source": "arXiv econ.EM",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.33906v1",
+   "pdf": "https://arxiv.org/pdf/2612.33906v1",
+   "jel": [
+    "J13",
+    "J30"
+   ],
+   "topics": [
+    "工资与收入",
+    "家庭与生育"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "调查数据"
+   ],
+   "abstract": "This paper shows how to construct the identified set for a macroeconomic counterfactual when the distribution of expectations mechanisms is known but their assignment across households is not. Under a scalar responsiveness channel, the assignment reaches the equilibrium through the responsiveness among unconstrained households. Rearrangement bounds this statistic sharply. Because household composition responds to the",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "nberw36153",
+   "title": "Conduct in U.S. Labor Markets",
+   "authors": [
+    "Michael Rubens",
+    "Bradley Setzler",
+    "Chen Yeh"
+   ],
+   "date": "2026-12-21",
+   "dateNote": "NBER WP w36153",
+   "sortKey": "20261221",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w36153",
+   "pdf": "https://www.nber.org/system/files/working_papers/w36153/w36153.pdf",
+   "abstract": "A consensus has emerged that many labor markets are not perfectly competitive. What assumption replaces perfect competition? We develop a scalable framework for testing which labor market conduct best fits the data. Our approach distinguishes among perfect competition, monopsonistic competition, oligopsonistic competition, full collusion, and partial collusion, which combines oligopsonistic and collusive elements. It",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J23",
+    "J30",
+    "J64"
+   ],
+   "topics": [
+    "失业与搜寻",
+    "工资与收入",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "结构模型",
+    "理论模型"
+   ],
+   "data": [
+    "行政数据"
+   ],
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。"
+  },
+  {
+   "id": "nberw36155",
+   "title": "Walking Out: The Lasting Consequences of Student-Led School Shutdowns",
+   "authors": [
+    "Catalina Morales Lema",
+    "Cristina Riquelme",
+    "Sergio S. Urzúa"
+   ],
+   "date": "2026-12-21",
+   "dateNote": "NBER WP w36155",
+   "sortKey": "20261221",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w36155",
+   "pdf": "https://www.nber.org/system/files/working_papers/w36155/w36155.pdf",
+   "abstract": "Student-led school shutdowns recur around the world, from Chile in 2011 to France in 2026, when high school students blockaded hundreds of schools. Yet the evidence on the impact of lost schooling comes from disruptions imposed on students, such as teacher strikes or weather closures. We study the 2011 Chilean student movement, when high school students occupied their schools and stopped classes for months. Participa",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J24",
+    "J64"
+   ],
+   "topics": [
+    "教育与技能",
+    "失业与搜寻"
+   ],
+   "methods": [
+    "DID / 事件研究"
+   ],
+   "data": [],
+   "note": "聚焦学校停课、学生等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw36157",
+   "title": "Numerators and Denominators: The Return to Work and the Labor Supply Elasticities of Unmarried Mothers",
+   "authors": [
+    "Jacob Bastian"
+   ],
+   "date": "2026-12-21",
+   "dateNote": "NBER WP w36157",
+   "sortKey": "20261221",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w36157",
+   "pdf": "https://www.nber.org/system/files/working_papers/w36157/w36157.pdf",
+   "abstract": "Labor supply elasticities for unmarried mothers drive the predicted employment and poverty effects of tax and transfer reforms, but the values drawn from five decades of Earned Income Tax Credit (EITC) expansions range from about 0.25 to above 1. Much of this range reflects how the change in work incentives is measured. For the 1975, 1986, 1993–1996, and 2009 expansions, I construct the change in the return to work f",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J13",
+    "J22",
+    "J64"
+   ],
+   "topics": [
+    "家庭与生育",
+    "失业与搜寻",
+    "工资与收入",
+    "贫困与社保"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。"
+  },
+  {
+   "id": "nberw36158",
+   "title": "Creating New Businesses in America: The Determinants of and Returns to Entrepreneurship",
+   "authors": [
+    "Raj Chetty",
+    "Gaia Dossi",
+    "Matthew Smith",
+    "John Van Reenen",
+    "Owen M. Zidar",
+    "Eric Zwick"
+   ],
+   "date": "2026-12-21",
+   "dateNote": "NBER WP w36158",
+   "sortKey": "20261221",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w36158",
+   "pdf": "https://www.nber.org/system/files/working_papers/w36158/w36158.pdf",
+   "abstract": "We study the determinants of and returns to entrepreneurship using anonymized data on 10 million business founders constructed by linking individual and corporate tax returns. Individuals’ propensities to start businesses—especially high-growth firms—vary sharply by parental background and childhood location. We investigate the sources of these differences by analyzing three key components of the pipeline to entrepre",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J23",
+    "J24"
+   ],
+   "topics": [
+    "企业与雇佣",
+    "家庭与生育"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "行政数据"
+   ],
+   "note": "聚焦创业等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw36159",
+   "title": "An Experimental Evaluation of Messaging Interventions to Improve Student Attendance and Achievement in a National Charter School Network",
+   "authors": [
+    "Catherine Asher",
+    "Brian Jacob",
+    "Chihiro Tanigawa"
+   ],
+   "date": "2026-12-21",
+   "dateNote": "NBER WP w36159",
+   "sortKey": "20261221",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w36159",
+   "pdf": "https://www.nber.org/system/files/working_papers/w36159/w36159.pdf",
+   "abstract": "This study presents findings from an evaluation of a text messaging intervention to improve student attendance implemented in 92 schools across 9 states. In partnership with a large charter school network, we randomly assigned more than 56,000 children from more than 38,000 families across grades K-12 to either receive a series of automated text messages about their children’s cumulative attendance and absences or to",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J24",
+    "J13"
+   ],
+   "topics": [
+    "教育与技能",
+    "家庭与生育"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [],
+   "note": "聚焦学生等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw36166",
+   "title": "Where the Young Learn: AI and the Pipeline of Experts",
+   "authors": [
+    "Fernando E. Alvarez",
+    "Francisco J. Buera",
+    "Nicholas Trachter"
+   ],
+   "date": "2026-12-21",
+   "dateNote": "NBER WP w36166",
+   "sortKey": "20261221",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w36166",
+   "pdf": "https://www.nber.org/system/files/working_papers/w36166/w36166.pdf",
+   "abstract": "A common concern is that artificial intelligence displaces the junior work through which young workers become experts. We show that, in a model of vintage human capital in which experience is specific to a technology and acquired only by doing junior work, and in which AI changes where the young learn rather than how much, cheaper AI does not erode the value of experience: it raises it. The reason is that AI is a tec",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J23",
+    "J24"
+   ],
+   "topics": [
+    "AI 与就业",
+    "教育与技能",
+    "工资与收入"
+   ],
+   "methods": [
+    "理论模型"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。"
+  },
+  {
+   "id": "arxiv2612.33717",
+   "title": "Automated Collection of Data on Occupational Regulation Using AI Agents",
+   "authors": [
+    "Vít Macháček",
+    "Karolína Hájková",
+    "Štěpán Růt"
+   ],
+   "date": "2026-12-20",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261220",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.33717v1",
+   "pdf": "https://arxiv.org/pdf/2612.33717v1",
+   "jel": [
+    "H55",
+    "J24",
+    "J50"
+   ],
+   "topics": [
+    "教育与技能",
+    "工会与制度",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "工具变量 IV",
+    "预测 / 机器学习"
+   ],
+   "data": [],
+   "abstract": "Context: Detailed and comparable data on entry regulation in the professions are almost non-existent, particularly in the EU, and collecting them manually takes years. Data: We present a dataset on entry regulation covering 53 professions in 48 jurisdictions, a total of 2,544 profession x country pairs. For each pair, it describes the regulatory regimes, qualification tracks, reserved activities and other entry requi",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "arXiv 官方提交日期",
+   "matchReason": "标题关键词: occupational/occupation",
+   "jelSource": "按主题映射推定"
+  },
+  {
+   "id": "arxiv2612.33594",
+   "title": "The Spatial Dynamics of Affordability: An Economic Model of Housing, Commuting, and Residential Mobility",
+   "authors": [
+    "Shawn Berry"
+   ],
+   "date": "2026-12-20",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261220",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.33594v1",
+   "pdf": "https://arxiv.org/pdf/2612.33594v1",
+   "jel": [
+    "I38",
+    "J13",
+    "J30"
+   ],
+   "topics": [
+    "工资与收入",
+    "移民与流动",
+    "家庭与生育",
+    "贫困与社保"
+   ],
+   "methods": [
+    "理论模型"
+   ],
+   "data": [],
+   "abstract": "This study extends the income-based commuting distance model formulated by Berry (2022) by proposing an integrated spatial economic framework. This framework incorporates shelter costs, commuting expenditures, and income to analyze shifting affordability zones and their implications for residential mobility. Anchored in classical bid-rent theory and microeconomic comparative-static analysis, the model delineates geog",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "arXiv 官方提交日期",
+   "matchReason": "标题关键词: commuting",
+   "jelSource": "按主题映射推定"
+  },
+  {
+   "id": "arxiv2612.32963",
+   "title": "From Substitution to Augmentation: How Generative AI Changes Temporal Coordination in Distributed Teams",
+   "authors": [
+    " Bruce",
+    " Jin",
+    "Lynn Wu",
+    "Wei Thoo Yue",
+    "Kar Yan Tam",
+    "Eros Ye"
+   ],
+   "date": "2026-12-20",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261220",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.32963v1",
+   "pdf": "https://arxiv.org/pdf/2612.32963v1",
+   "jel": [
+    "J23"
+   ],
+   "topics": [
+    "AI 与就业",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "abstract": "Generative AI can answer developers questions while senior colleagues are offline, potentially improving productivity for both teams and individuals. Using company records covering 7,074 teams at a global technology firm from January 2024 through May 2025, we study whether an AI coding assistant is especially valuable to teams whose members work across time zones. In such teams, junior developers may otherwise wait f",
+   "note": "聚焦生成式 AI等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.32948",
+   "title": "Multiplayer Lotteries Without Advanced Cryptography",
+   "authors": [
+    "Jonas Lindstrøm",
+    "Kostas Kryptos Chalkias",
+    "Lam-Anh Phan"
+   ],
+   "date": "2026-12-20",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261220",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.32948v1",
+   "pdf": "https://arxiv.org/pdf/2612.32948v1",
+   "jel": [
+    "J49"
+   ],
+   "topics": [
+    "平台与零工"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "abstract": "Tournament lotteries select winners on chain using players' secrets: two players settle a duel by commit-reveal, and winners advance through a bracket with aggregate weight. We study fairness with multiple prizes, weighted stakes, adaptive pairings, and players who join, top up, or exit. For multiple prizes, fairness in expectation leaves a coalition's winnings distribution unconstrained. We define coalition dominanc",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.32882",
+   "title": "Model Misspecification and the Annuity Puzzle: Why Demand for Level Annuities Vanishes",
+   "authors": [
+    "Yosuke Hashidate",
+    "Takumi Yamaguchi"
+   ],
+   "date": "2026-12-20",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261220",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.32882v1",
+   "pdf": "https://arxiv.org/pdf/2612.32882v1",
+   "jel": [
+    "J13",
+    "J26"
+   ],
+   "topics": [
+    "家庭与生育",
+    "养老金与退休"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "欧洲数据",
+    "调查数据"
+   ],
+   "abstract": "Retirees rarely buy life annuities, even though their average survival expectations at retirement are close to those implied by life tables. We show that fear that the life table is misspecified, modeled by multiplier preferences, can explain low annuity demand without any bias in beliefs. Because being alive is valued above being dead, the worst case shifts probability toward early death. A household that fears miss",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.32519",
+   "title": "Money, Deficits and Inflation in Argentina: Evidence from Bayesian Networks",
+   "authors": [
+    "Daniela Agostina Gonzalez",
+    "Rodrigo García Arancibia",
+    "Ricardo Luis Descalzi"
+   ],
+   "date": "2026-12-19",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261219",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.32519v1",
+   "pdf": "https://arxiv.org/pdf/2612.32519v1",
+   "jel": [
+    "J00"
+   ],
+   "topics": [
+    "劳动市场综合"
+   ],
+   "methods": [
+    "理论模型"
+   ],
+   "data": [],
+   "abstract": "Inflation remains one of the main macroeconomic problems in many emerging economies. Argentina is a paradigmatic case, with persistently high inflation over the past two decades and an unresolved debate on its causes. Two views dominate this debate: one regards inflation as an essentially monetary phenomenon, while the other places its origin in fiscal deficits and their monetary financing. This paper proposes a new ",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.32430",
+   "title": "Measuring Intelligence in Markets: The Human Baseline Paradox",
+   "authors": [
+    "Juan Aparicio",
+    "José L. Zofío"
+   ],
+   "date": "2026-12-19",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261219",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.32430v1",
+   "pdf": "https://arxiv.org/pdf/2612.32430v1",
+   "jel": [
+    "J23",
+    "J30",
+    "J64"
+   ],
+   "topics": [
+    "AI 与就业",
+    "工资与收入",
+    "失业与搜寻",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "理论模型"
+   ],
+   "data": [],
+   "abstract": "How will we know when artificial general intelligence (AGI) has arrived? If artificial intelligence (AI) reaches human capabilities, its effects should be visible in firm organization, employment, and wages. In Organizing Intelligence, Imas, Koh, and Legg (2026) formalize this idea: humans and replicable AI agents differ in task competence and coordination and organize endogenously into firms. Comparison with human c",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "arXiv 官方提交日期",
+   "matchReason": "摘要关键词: employment/wage/wages",
+   "jelSource": "按主题映射推定"
+  },
+  {
+   "id": "arxiv2612.32321",
+   "title": "Quantifying the Cost of Formalization: Evidence from a License Requirement on a Short-Term-Rental Platform",
+   "authors": [
+    "Kaede Hanazawa",
+    "Kan Kuno",
+    "Suguru Otani",
+    "Atsushi Yamagishi",
+    "Peter Coles",
+    "Leilei Shen"
+   ],
+   "date": "2026-12-19",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261219",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.32321v1",
+   "pdf": "https://arxiv.org/pdf/2612.32321v1",
+   "jel": [
+    "J49"
+   ],
+   "topics": [
+    "平台与零工"
+   ],
+   "methods": [
+    "面板 / 固定效应",
+    "理论模型"
+   ],
+   "data": [
+    "行政数据"
+   ],
+   "abstract": "We study how formalization costs select suppliers. Japan's 2018 short-term-rental reform required suppliers to register under a lower-tier Minpaku status with no statutory application fee and a cap of 180 operating nights per year, obtain a more demanding but uncapped hotel license, or cease operating on the platform. We use a listing-level panel from Tokyo to estimate a model of demand, pricing, and legal-status cho",
+   "note": "聚焦平台等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.32651",
+   "title": "Nonparametric Identification and Estimation of Demand Price Elasticities under Endogeneity",
+   "authors": [
+    "Javier Fuertes-Pina"
+   ],
+   "date": "2026-12-19",
+   "dateNote": "arXiv econ.EM",
+   "sortKey": "20261219",
+   "source": "arXiv econ.EM",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.32651v1",
+   "pdf": "https://arxiv.org/pdf/2612.32651v1",
+   "jel": [
+    "J00"
+   ],
+   "topics": [
+    "劳动市场综合"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [],
+   "abstract": "This paper identifies and estimates conditional average structural elasticities in nonseparable triangular systems with endogenous regressors. Unlike elasticities of conditional mean demand, these objects capture average behavioral responsiveness. Identification accommodates multiple endogenous regressors and multidimensional unobserved heterogeneity without imposing demand-index restrictions, reduced-form monotonici",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.32262",
+   "title": "Likelihood and Order Selection for ARMA Dynamics in Panel Models with Interactive Effects",
+   "authors": [
+    "Jushan Bai",
+    "Pablo Mones"
+   ],
+   "date": "2026-12-19",
+   "dateNote": "arXiv econ.EM",
+   "sortKey": "20261219",
+   "source": "arXiv econ.EM",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.32262v1",
+   "pdf": "https://arxiv.org/pdf/2612.32262v1",
+   "jel": [
+    "H55"
+   ],
+   "topics": [
+    "政治与公共政策"
+   ],
+   "methods": [
+    "面板 / 固定效应"
+   ],
+   "data": [
+    "调查数据"
+   ],
+   "abstract": "We study dynamic panel data models with short time dimension $T$ and large cross-sectional dimension $N$ in which outcomes follow an ARMA$(p_0,q_0)$ process with $r_0$ interactive effects, extending the workhorse AR$(1)$ dynamic specification. The model implies a parametric structure for the $T\\times T$ covariance matrix of the outcome that captures dynamic dependence through an ARMA process, cross-sectional dependen",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.32154",
+   "title": "Changes-in-Changes with a Continuous Treatment",
+   "authors": [
+    "Zhengrun Chen"
+   ],
+   "date": "2026-12-19",
+   "dateNote": "arXiv econ.EM",
+   "sortKey": "20261219",
+   "source": "arXiv econ.EM",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.32154v1",
+   "pdf": "https://arxiv.org/pdf/2612.32154v1",
+   "jel": [
+    "H55",
+    "J13",
+    "J79"
+   ],
+   "topics": [
+    "家庭与生育",
+    "环境与气候",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "面板 / 固定效应",
+    "理论模型"
+   ],
+   "data": [],
+   "abstract": "This paper extends the changes-in-changes framework to continuously distributed treatments in a two-period panel without requiring exact stayers. Existing approaches typically identify effects for subpopulations associated with realized treatment changes. We instead establish point identification of counterfactual outcome distributions across treatment levels for the entire population, allowing for endogenous selecti",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.31992",
+   "title": "Sequential Learning for Adaptive Network Formation with Unobserved Heterogeneity",
+   "authors": [
+    "Yan Xu",
+    "Bo Zhou"
+   ],
+   "date": "2026-12-19",
+   "dateNote": "arXiv econ.EM",
+   "sortKey": "20261219",
+   "source": "arXiv econ.EM",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.31992v1",
+   "pdf": "https://arxiv.org/pdf/2612.31992v1",
+   "jel": [
+    "J23",
+    "J26",
+    "J49"
+   ],
+   "topics": [
+    "AI 与就业",
+    "养老金与退休",
+    "平台与零工",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "abstract": "Firms and platforms repeatedly decide who interacts with whom to improve collaboration, learning, and social outcomes. Often, they observe interaction outcomes but not individual characteristics or how these combine. Outcomes are observed only for chosen interactions, creating an exploration-exploitation trade-off. To meet these challenges, we develop Sequential Bayesian Assignment (SBA), a batched structured-bandit ",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.31168",
+   "title": "General Intelligence versus Market Data in Agentic Commerce: Evidence from Bargaining on eBay",
+   "authors": [
+    "Matt Backus",
+    "Dirk Bergemann",
+    "Soheil Ghili",
+    "Jianliang He",
+    "Xinyang Hu",
+    "Ralvi Isufaj",
+    "Nitzan Mekel-Bobrov",
+    "Alex Nus"
+   ],
+   "date": "2026-12-18",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261218",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.31168v2",
+   "pdf": "https://arxiv.org/pdf/2612.31168v2",
+   "jel": [
+    "J49"
+   ],
+   "topics": [
+    "平台与零工"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "abstract": "In agentic commerce, AI agents make strategic decisions in markets on people's behalf. What makes an agent good at them: the general intelligence of a frontier model, or knowledge of the particular market? We study this question in bargaining on eBay's Best Offer platform. Using millions of bargaining sessions, we fine-tune a language model to clone how buyers and sellers bargain and what they write, and we use this ",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.30327",
+   "title": "Market rules and new-battery prices decide the value of used electric vehicle batteries",
+   "authors": [
+    "My Thi Diem Phan",
+    "Dat Thanh Nguyen",
+    "Tuyen Trung Truong",
+    "Christian Oliver Ewald",
+    "Phuong Hoai Ha"
+   ],
+   "date": "2026-12-18",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261218",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.30327v1",
+   "pdf": "https://arxiv.org/pdf/2612.30327v1",
+   "jel": [
+    "I14",
+    "J50"
+   ],
+   "topics": [
+    "健康与劳动",
+    "工会与制度"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "欧洲数据"
+   ],
+   "abstract": "European Union rules grant buyers of used electric vehicle batteries access to state-of-health data, but such data matter only if reuse as stationary storage can beat recycling. We compare the revenue that a used pack needs to be worth more than its recovered metals with Norwegian electricity market revenue and new storage pack prices in 2025. Counting only battery costs and a conservative second life, a lithium iron",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.29879",
+   "title": "Expanding public health insurance in childhood reduces epigenetic age acceleration",
+   "authors": [
+    "Nicolau Martin-Bassols",
+    "Lauren Schmitz",
+    "Elisabetta De Cao",
+    "Pietro Biroli"
+   ],
+   "date": "2026-12-18",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261218",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.29879v1",
+   "pdf": "https://arxiv.org/pdf/2612.29879v1",
+   "jel": [
+    "I14",
+    "J13"
+   ],
+   "topics": [
+    "家庭与生育",
+    "健康与劳动"
+   ],
+   "methods": [
+    "工具变量 IV"
+   ],
+   "data": [],
+   "abstract": "Early-life conditions shape lifelong health, yet their biological consequences may remain latent for decades, limiting the evaluation of childhood policies. Epigenetic clocks, DNA methylation biomarkers predictive of morbidity and mortality, may help overcome this limitation. Using a simulated-instrument design, we link children in the Future of Families and Child Wellbeing Study to expansions in public health insura",
+   "note": "聚焦健康等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.31714",
+   "title": "Mind the Understanding Gap: Use Theory when Asking Agentic LLMs to Extrapolate",
+   "authors": [
+    "Jeff Dominitz",
+    "Charles F. Manski"
+   ],
+   "date": "2026-12-18",
+   "dateNote": "arXiv econ.EM",
+   "sortKey": "20261218",
+   "source": "arXiv econ.EM",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.31714v1",
+   "pdf": "https://arxiv.org/pdf/2612.31714v1",
+   "jel": [
+    "J00"
+   ],
+   "topics": [
+    "劳动市场综合"
+   ],
+   "methods": [
+    "理论模型"
+   ],
+   "data": [],
+   "abstract": "Researchers increasingly ask large language models (LLMs) to predict complex phenomena. They query LLMs even though they do not understand how the programs work. Modern agentic LLMs demonstrate expanding capabilities and report chain of thought reasoning but remain susceptible to error in the absence of human input calling attention to relevant theory. This is particularly concerning when users ask LLMs to extrapolat",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.31512",
+   "title": "Testing for Omitted Heterogeneity",
+   "authors": [
+    "Eric Qian"
+   ],
+   "date": "2026-12-18",
+   "dateNote": "arXiv econ.EM",
+   "sortKey": "20261218",
+   "source": "arXiv econ.EM",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.31512v1",
+   "pdf": "https://arxiv.org/pdf/2612.31512v1",
+   "jel": [
+    "J24",
+    "J30"
+   ],
+   "topics": [
+    "工资与收入",
+    "教育与技能"
+   ],
+   "methods": [
+    "结构模型"
+   ],
+   "data": [],
+   "abstract": "Structural estimation often requires treating some parameters as homogeneous across units. Incorrectly imposing homogeneity, however, can lead to parameter estimates that lack a clear interpretation. As a diagnostic, we develop a test for moment condition models that directs power toward detecting unit-level heterogeneity. The test does not specify the distribution of the underlying shocks, requiring only the expecte",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.30286",
+   "title": "How Informative Are Distribution-Based Decentralization Metrics? Certificates under Capping and Attribution Uncertainty",
+   "authors": [
+    "Sebastian Müller"
+   ],
+   "date": "2026-12-18",
+   "dateNote": "arXiv econ.EM",
+   "sortKey": "20261218",
+   "source": "arXiv econ.EM",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.30286v1",
+   "pdf": "https://arxiv.org/pdf/2612.30286v1",
+   "jel": [
+    "J00"
+   ],
+   "topics": [
+    "劳动市场综合"
+   ],
+   "methods": [
+    "理论模型"
+   ],
+   "data": [],
+   "abstract": "Blockchain decentralization is often assessed from the distribution of tokens or stake across addresses or validators. We call these recorded identifiers \\emph{labels} and the entities controlling their resources \\emph{controllers}. The records may omit small holdings, different labels may share a controller, and a single label may hold resources for multiple controllers. Which conclusions about decentralization rema",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.29981",
+   "title": "Designing Experimental Selection Correction with Multiple Secondary Outcomes",
+   "authors": [
+    "Chen Chen",
+    "Zihan Wang",
+    "Xinghao Qiao",
+    "Dong Li"
+   ],
+   "date": "2026-12-18",
+   "dateNote": "arXiv econ.EM",
+   "sortKey": "20261218",
+   "source": "arXiv econ.EM",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.29981v1",
+   "pdf": "https://arxiv.org/pdf/2612.29981v1",
+   "jel": [
+    "H55",
+    "I14"
+   ],
+   "topics": [
+    "健康与劳动",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "随机实验 RCT",
+    "理论模型"
+   ],
+   "data": [],
+   "abstract": "Researchers increasingly have access to observational data containing primary and multiple secondary outcomes, together with randomized experiments in which only secondary outcomes are measured. Experimental selection correction (ESC) leverages experimental evidence to correct selection bias in observational estimation of the primary average treatment effect (ATE). Existing ESC methods, however, typically treat the s",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.29680",
+   "title": "Between AI colonialism and intelligence import substitution: the rent, hold, bargain, or make choices of countries in the AI periphery",
+   "authors": [
+    "Martin Hilbert"
+   ],
+   "date": "2026-12-17",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261217",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.29680v1",
+   "pdf": "https://arxiv.org/pdf/2612.29680v1",
+   "jel": [
+    "H55",
+    "J23"
+   ],
+   "topics": [
+    "AI 与就业",
+    "企业与雇佣",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "理论模型"
+   ],
+   "data": [],
+   "abstract": "Knowledge distributions between center and periphery have long been at the heart of international development, and now generative AI commodifies knowledge creation itself: it turns data into knowledge at the press of a button, and a few firms in two centers sell it by the token. What can developing countries in the AI periphery do about it? Drawing on development theory, this paper argues that the periphery's questio",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.29597",
+   "title": "AI and the Distribution of Prosperity: A Unified Framework for Understanding How Technology Shapes Inequality",
+   "authors": [
+    "Guy Lichtinger",
+    "Seyed M. Hosseini",
+    "Alex Imas",
+    "Benjamin Moll"
+   ],
+   "date": "2026-12-17",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261217",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.29597v1",
+   "pdf": "https://arxiv.org/pdf/2612.29597v1",
+   "jel": [
+    "J16",
+    "J23",
+    "J30"
+   ],
+   "topics": [
+    "AI 与就业",
+    "工资与收入",
+    "性别与歧视",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "理论模型"
+   ],
+   "data": [],
+   "abstract": "The dividing line between AI utopia and dystopia is distribution. This paper develops a unified framework for understanding how AI affects the personal income distribution: whether its gains will be broadly shared or captured by a few. We begin by decomposing income inequality into three components: labor-income concentration, capital-income concentration, and the capital-labor split. We then trace the mechanisms thr",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "arXiv 官方提交日期",
+   "matchReason": "摘要关键词: automation/income inequality/productivity",
+   "jelSource": "按主题映射推定"
+  },
+  {
+   "id": "arxiv2612.29231",
+   "title": "How Students Adapt to Technological Change: Career Expectations and Human Capital Decisions",
+   "authors": [
+    "R. Maria del Rio-Chanona",
+    "Pedro Aldighieri",
+    "Julian Jacobs",
+    "Mihai Codreanu",
+    "Alex Imas"
+   ],
+   "date": "2026-12-17",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261217",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.29231v1",
+   "pdf": "https://arxiv.org/pdf/2612.29231v1",
+   "jel": [
+    "I14",
+    "J23",
+    "J24"
+   ],
+   "topics": [
+    "AI 与就业",
+    "教育与技能",
+    "健康与劳动",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "调查数据"
+   ],
+   "abstract": "The rapid speed of AI advancement raised concerns about whether the labor market can adapt quickly enough. In this paper, we examine how students are adjusting their career expectations and university study choices in recent years. We combine PISA (Programme for International Student Assessment) surveys from more than 50 countries, recording detailed demographics and occupations 15-year-olds expect to hold at age 30,",
+   "note": "聚焦职业生涯、学生等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "arXiv 官方提交日期",
+   "matchReason": "标题关键词: human capital/career",
+   "jelSource": "按主题映射推定"
+  },
+  {
+   "id": "arxiv2612.29189",
+   "title": "More Social Housing, More and Smaller Families: PolicySpace3, an Agent-Based Model of Brazilian Metropolitan Economies",
+   "authors": [
+    "Bernardo Alves Furtado",
+    "Gustavo L. Rocha Lima",
+    "João Victor L. de Vasconcelos"
+   ],
+   "date": "2026-12-17",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261217",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.29189v1",
+   "pdf": "https://arxiv.org/pdf/2612.29189v1",
+   "jel": [
+    "E00",
+    "H55",
+    "J23"
+   ],
+   "topics": [
+    "工资与收入",
+    "移民与流动",
+    "企业与雇佣",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "理论模型"
+   ],
+   "data": [],
+   "abstract": "Brazil's federal government sets the budget of Minha Casa Minha Vida (MCMV), its social housing programme, in each budget cycle. MCMV buys new dwellings for low-income families, and its purchases also pay builders and their workers, change prices and rents and attract migrants. We ask what happens to a metropolitan area when the federal government raises MCMV's budget for five years, and which effects remain after th",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "arXiv 官方提交日期",
+   "matchReason": "摘要关键词: migrant/worker/workers",
+   "jelSource": "按主题映射推定"
+  },
+  {
+   "id": "arxiv2612.28958",
+   "title": "When Money Cannot Buy Compute: Model Design, Competition and Subsidies in the LLM Market",
+   "authors": [
+    "Difang Huang",
+    "Shuo Jiang",
+    "Boyao Wu",
+    "Xiaoyue Xu"
+   ],
+   "date": "2026-12-17",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261217",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.28958v1",
+   "pdf": "https://arxiv.org/pdf/2612.28958v1",
+   "jel": [
+    "J24"
+   ],
+   "topics": [
+    "教育与技能"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "中国数据"
+   ],
+   "abstract": "Some governments restrict the computing power used to train large language models, and others subsidize it. When can a subsidy offset a restriction? In our model, developers choose model size and training data under compute limits and then compete in application programming interface (API) prices, while independent hosts serve open-weight models at cost. A subsidy leaves a constrained developer's models unchanged unt",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.30923",
+   "title": "Auction Design for Mass Privatization: Pricing Firms and Allocating Ownership",
+   "authors": [
+    "Alexander Rom"
+   ],
+   "date": "2026-12-17",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261217",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.30923v1",
+   "pdf": "https://arxiv.org/pdf/2612.30923v1",
+   "jel": [
+    "J23"
+   ],
+   "topics": [
+    "企业与雇佣"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "abstract": "Mass privatization hands thousands of state firms to citizens who have almost no savings and no prices to go by. In Russia's voucher auctions citizens bid before any firm had a price, and each voucher bought more shares when fewer vouchers were submitted. We design a two-round auction mechanism that reverses this order and evaluate it both analytically and computationally. Investors first bid cash for a block of ever",
+   "note": "聚焦企业等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "arXiv 官方提交日期",
+   "matchReason": "摘要关键词: employee/employees",
+   "jelSource": "按主题映射推定"
+  },
+  {
+   "id": "arxiv2612.28439",
+   "title": "Data centres on the distribution grid underuse their connection capacity",
+   "authors": [
+    "C. Fusar Bassini"
+   ],
+   "date": "2026-12-17",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261217",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.28439v1",
+   "pdf": "https://arxiv.org/pdf/2612.28439v1",
+   "jel": [
+    "J23",
+    "J49"
+   ],
+   "topics": [
+    "平台与零工",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "预测 / 机器学习"
+   ],
+   "data": [],
+   "abstract": "Data centres are a growing source of electricity demand, yet empirical evidence on their facility-level operation is scarce. Here we analyse three years (2023-2025) of hourly utilisation data for 76 co-located and enterprise data centres connected to a distribution network in England. We find that connection capacity is systematically underutilised: on average, data centres peak at 41% of their contracted capacity an",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.29377",
+   "title": "The Discrete-Continuous Choice Neural Network (DCC-NN): A Neural Network-Assisted Kuhn-Tucker Demand Model",
+   "authors": [
+    "José Ignacio Hernández"
+   ],
+   "date": "2026-12-17",
+   "dateNote": "arXiv econ.EM",
+   "sortKey": "20261217",
+   "source": "arXiv econ.EM",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.29377v2",
+   "pdf": "https://arxiv.org/pdf/2612.29377v2",
+   "jel": [
+    "I38"
+   ],
+   "topics": [
+    "贫困与社保"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "欧洲数据"
+   ],
+   "abstract": "Kuhn-Tucker demand models, such as the multiple discrete-continuous extreme value (MDCEV) model, require the analyst to fix the baseline utility a priori, and a misspecification carries over to predicted demand, corners, elasticities and welfare. This paper proposes the discrete-continuous choice neural network (DCC-NN), which adds a neural network shared across goods to the baseline utility of the MDCEV and keeps it",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.28585",
+   "title": "Correlated Factor Loadings in Short Panels: A Nonparametric Mundlak Approach",
+   "authors": [
+    "Georg Keilbar",
+    "Juan M. Rodriguez-Poo",
+    "Alexandra Soberon",
+    "Weining Wang"
+   ],
+   "date": "2026-12-17",
+   "dateNote": "arXiv econ.EM",
+   "sortKey": "20261217",
+   "source": "arXiv econ.EM",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.28585v1",
+   "pdf": "https://arxiv.org/pdf/2612.28585v1",
+   "abstract": "Energy-intensive industries in European manufacturing are the most heavily taxed on environmental grounds and most exposed to common energy shocks. Motivated by this, we study interactive fixed effects panel models with a fixed number of periods in which the factor loadings are correlated with the regressors. Extending the Mundlak-Chamberlain correlated random effects approach from additive effects to factor loadings",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "H55",
+    "I14",
+    "J23"
+   ],
+   "topics": [
+    "健康与劳动",
+    "工会与制度",
+    "企业与雇佣",
+    "环境与气候"
+   ],
+   "methods": [
+    "面板 / 固定效应"
+   ],
+   "data": [
+    "欧洲数据"
+   ],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "arXiv 官方提交日期",
+   "matchReason": "摘要关键词: productivity/union",
+   "jelSource": "按主题映射推定"
+  },
+  {
+   "id": "arxiv2612.28545",
+   "title": "Deep Debiased Machine Learning: Practical Guide and Empirical Applications",
+   "authors": [
+    "Victor Chernozhukov",
+    "Chengchun Shi"
+   ],
+   "date": "2026-12-17",
+   "dateNote": "arXiv econ.EM",
+   "sortKey": "20261217",
+   "source": "arXiv econ.EM",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.28545v1",
+   "pdf": "https://arxiv.org/pdf/2612.28545v1",
+   "abstract": "Smooth nonlinear functionals of conditional expectations arise throughout empirical economics, including treatment-effect dispersion, proxy-means poverty targeting, consumer welfare, and equilibrium markups. First-order debiased machine learning (see, e.g., Chernozhukov et al., 2018, and prior references discussed therein) removes linear regularization bias but leaves quadratic and higher-order curvature bias unaddre",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "I38",
+    "J13",
+    "J23"
+   ],
+   "topics": [
+    "AI 与就业",
+    "家庭与生育",
+    "贫困与社保"
+   ],
+   "methods": [
+    "预测 / 机器学习"
+   ],
+   "data": [
+    "欧洲数据",
+    "调查数据"
+   ],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "arXiv 官方提交日期",
+   "matchReason": "摘要关键词: poverty/welfare",
+   "jelSource": "按主题映射推定"
+  },
+  {
+   "id": "arxiv2612.28523",
+   "title": "Higher-Order Deep Debiasing for Nonlinear Functionals of Regression",
+   "authors": [
+    "Victor Chernozhukov",
+    "Chengchun Shi"
+   ],
+   "date": "2026-12-17",
+   "dateNote": "arXiv econ.EM",
+   "sortKey": "20261217",
+   "source": "arXiv econ.EM",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.28523v1",
+   "pdf": "https://arxiv.org/pdf/2612.28523v1",
+   "abstract": "Smooth nonlinear functionals of conditional expectations arise in many statistical and econometric problems, including treatment-effect heterogeneity, McFadden consumer welfare, Shannon entropy, and smoothed optimal policy values. First-order Neyman-orthogonal scores remove first-order regularization bias in semiparametric two-step estimation using machine learning, but generally leave a quadratic remainder that can ",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "H55",
+    "I38"
+   ],
+   "topics": [
+    "贫困与社保",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "预测 / 机器学习"
+   ],
+   "data": [
+    "欧洲数据"
+   ],
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。"
+  },
+  {
+   "id": "arxiv2612.28124",
+   "title": "Markov Perturbed Utility Route Choice",
+   "authors": [
+    "Sam Dulin",
+    "Mogens Fosgerau",
+    "Marco Nie",
+    "Thomas Kjær Rasmussen",
+    "Lok Hang Borison Wong",
+    "Rui Yao"
+   ],
+   "date": "2026-12-17",
+   "dateNote": "arXiv econ.EM",
+   "sortKey": "20261217",
+   "source": "arXiv econ.EM",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.28124v1",
+   "pdf": "https://arxiv.org/pdf/2612.28124v1",
+   "abstract": "The paper formulates a traveler's choice of network flow as a perturbed utility maximization problem. The problem has a Markovian representation that includes the recursive logit and the NGEV models as special cases. Other variants of the model accommodate endogenous sparsity, whereby less attractive links receive exactly zero flow, with no choice set specification required. Estimation minimizing a Fenchel--Young los",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J00"
+   ],
+   "topics": [
+    "劳动市场综合"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。"
+  },
+  {
+   "id": "arxiv2612.27832",
+   "title": "Laplace Approximation for Sparse Network Formation with Correlated Random Effects",
+   "authors": [
+    "Wayne Yuan Gao",
+    "Ming Li",
+    "Yapeng Zheng"
+   ],
+   "date": "2026-12-17",
+   "dateNote": "arXiv econ.EM",
+   "sortKey": "20261217",
+   "source": "arXiv econ.EM",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.27832v1",
+   "pdf": "https://arxiv.org/pdf/2612.27832v1",
+   "abstract": "This paper proposes a Laplace maximum integrated likelihood estimator (LMILE) for a network formation model with correlated random effects, in which homophily effects as well as the conditional mean and scale of node heterogeneity are jointly identified. We establish consistency, asymptotic normality, and efficiency of the exact maximum integrated likelihood estimator (MILE) under network density of order $n^{-α}$ wi",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J00"
+   ],
+   "topics": [
+    "劳动市场综合"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。"
+  },
+  {
+   "id": "arxiv2612.31778",
+   "title": "Any-One Robust Treatment Effect Estimation with Higher-Order Neyman Orthogonality",
+   "authors": [
+    "Rivka Lipkovitz"
+   ],
+   "date": "2026-12-17",
+   "dateNote": "arXiv econ.EM",
+   "sortKey": "20261217",
+   "source": "arXiv econ.EM",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.31778v1",
+   "pdf": "https://arxiv.org/pdf/2612.31778v1",
+   "abstract": "In many empirical settings, a unit is treated only when $C$ conditions are satisfied, such as in difference-in-differences ($C=2$) and triple-difference ($C=3$) designs. Researchers typically estimate the average treatment effect on the treated (ATT) using linear regressions, which can be biased if the functional form is misspecified. I develop a semiparametric estimation framework for these settings that combines an",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J00"
+   ],
+   "topics": [
+    "劳动市场综合"
+   ],
+   "methods": [
+    "DID / 事件研究",
+    "预测 / 机器学习",
+    "理论模型"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。"
+  },
+  {
+   "id": "arxiv2612.31780",
+   "title": "What Staggered Difference-in-Differences Summaries Estimate: Aggregation, Binning, and Composition",
+   "authors": [
+    "Subhendu Bhowal"
+   ],
+   "date": "2026-12-17",
+   "dateNote": "arXiv econ.EM",
+   "sortKey": "20261217",
+   "source": "arXiv econ.EM",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.31780v1",
+   "pdf": "https://arxiv.org/pdf/2612.31780v1",
+   "abstract": "Heterogeneity-robust difference-in-differences estimators for staggered adoption (Callaway and Sant'Anna 2021; Sun and Abraham 2021; Borusyak, Jaravel and Spiess 2024; Wooldridge 2025) estimate one treatment effect for each treated cohort-by-treatment period cell. Applied work reports summaries of these cell estimates: an event-study path, an overall effect, or short-run and long-run bins estimated inside the regress",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J00"
+   ],
+   "topics": [
+    "劳动市场综合"
+   ],
+   "methods": [
+    "DID / 事件研究"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。"
+  },
+  {
+   "id": "arxiv2612.27481",
+   "title": "Permutation Tests for Compatibility",
+   "authors": [
+    "Federico A. Bugni",
+    "Ivan A. Canay",
+    "Deborah Kim"
+   ],
+   "date": "2026-12-16",
+   "dateNote": "arXiv econ.EM",
+   "sortKey": "20261216",
+   "source": "arXiv econ.EM",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.27481v1",
+   "pdf": "https://arxiv.org/pdf/2612.27481v1",
+   "abstract": "This paper establishes the finite-sample validity of the standard permutation test for a general class of problems in which the null hypothesis need not imply the randomization hypothesis on which the usual justification rests. We consider a setting in which a researcher observes two independent random samples from possibly different distributions and wishes to test whether these distributions are compatible with a g",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "I38",
+    "J30"
+   ],
+   "topics": [
+    "工资与收入",
+    "贫困与社保"
+   ],
+   "methods": [
+    "工具变量 IV",
+    "随机实验 RCT",
+    "理论模型"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "arXiv 官方提交日期",
+   "matchReason": "摘要关键词: earnings/welfare",
+   "jelSource": "按主题映射推定"
+  },
+  {
+   "id": "arxiv2612.24667",
+   "title": "Useful, Ubiquitous, Uneven: Findings from Google's AI & Economy ATLAS 2.0",
+   "authors": [
+    "Rossi Abi-Rafeh",
+    "Guillaume Aimard",
+    "Yiyuan Chen",
+    "Mihai Codreanu",
+    "Zanna Iscenko",
+    "Joseph Levine",
+    "Shree Pandya",
+    "Vivek Sampathkumar"
+   ],
+   "date": "2026-12-15",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261215",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.24667v1",
+   "pdf": "https://arxiv.org/pdf/2612.24667v1",
+   "jel": [
+    "J13",
+    "J23",
+    "J24"
+   ],
+   "topics": [
+    "AI 与就业",
+    "教育与技能",
+    "家庭与生育"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "abstract": "This paper presents Google's AI & Economy ATLAS 2.0 (Activity, Task, Landscape, and Adoption Study). Using privacy-preserving methods, we analyze 60 million de-identified interactions, four times the scale of ATLAS 1.0, from the Gemini App, Google AI Mode, and Gemini API across 151 countries. We find that AI diffusion remains broad but shallow: at work, AI touches most jobs, but rarely most of a job. Just 250 of 2,08",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "arXiv 官方提交日期",
+   "matchReason": "摘要关键词: education/occupation",
+   "jelSource": "按主题映射推定"
+  },
+  {
+   "id": "arxiv2612.24576",
+   "title": "How does food system diversification influence the impacts of crop yield shocks? A global Computable General Equilibrium analysis",
+   "authors": [
+    "Pablo de la Vega",
+    "Wolfgang Britz"
+   ],
+   "date": "2026-12-15",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261215",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.24576v1",
+   "pdf": "https://arxiv.org/pdf/2612.24576v1",
+   "jel": [
+    "J30"
+   ],
+   "topics": [
+    "工资与收入"
+   ],
+   "methods": [
+    "结构模型"
+   ],
+   "data": [],
+   "abstract": "Crop yield volatility matters from different perspectives, for instance, as a driver of volatility of real income or of nutrient supply. These spillovers can be dampened by measures at the three relevant scales of production, such as diversifying crop shares, of markets, such as greater integration into world markets, and of diets, such as a more diversified diet. We conduct a global analysis based on observed yield ",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.24383",
+   "title": "Higher betting with physical dice: Evidence from a one-shot lottery",
+   "authors": [
+    "Philipp Külpmann",
+    "Marieke Pahlke"
+   ],
+   "date": "2026-12-15",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261215",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.24383v1",
+   "pdf": "https://arxiv.org/pdf/2612.24383v1",
+   "jel": [
+    "J00"
+   ],
+   "topics": [
+    "劳动市场综合"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [],
+   "abstract": "Do people bet more often when a lottery is settled by a physical die roll than by a computer draw? In a laboratory experiment, 147 participants chose between a 50% chance of winning £5 and a guaranteed £1.80. The betting rate was 7.5 percentage points higher with the physical die (p = .0154). Across seven regressions, with and without controls, the estimated difference ranged from 7.5 to 12.5 percentage points. Thus,",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.24046",
+   "title": "Supply losses and fuel costs move different margins of Nordic zonal price gaps",
+   "authors": [
+    "My Thi Diem Phan",
+    "Phuong Hoai Ha",
+    "Dat Thanh Nguyen"
+   ],
+   "date": "2026-12-15",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261215",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.24046v1",
+   "pdf": "https://arxiv.org/pdf/2612.24046v1",
+   "jel": [
+    "J49"
+   ],
+   "topics": [
+    "平台与零工"
+   ],
+   "methods": [
+    "预测 / 机器学习",
+    "理论模型"
+   ],
+   "data": [
+    "欧洲数据"
+   ],
+   "abstract": "A price gap between two bidding zones can grow because the border binds more often or because prices differ by more when it binds. The mean absolute gap equals the congested share, the share of hours with differing prices, times their mean gap. In a shadow-price model of a congested border, a loss of supply in the importing zone raises the share and cannot lower the gap in congested hours, a fuel price scaling both s",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.23469",
+   "title": "Automated Monetary Policy Sentiment Index (MPSI): A FinBERT-Driven Framework for Interpreting Central Bank Communications in the United States",
+   "authors": [
+    "Foster B. Dompreh"
+   ],
+   "date": "2026-12-14",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261214",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.23469v1",
+   "pdf": "https://arxiv.org/pdf/2612.23469v1",
+   "jel": [
+    "H55",
+    "J13",
+    "J23"
+   ],
+   "topics": [
+    "教育与技能",
+    "家庭与生育",
+    "养老金与退休",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "理论模型"
+   ],
+   "data": [],
+   "abstract": "Central bank communication has become a primary tool of modern monetary policy, directly shaping the interest rates paid by households, firms, and governments. Yet this vital guidance is delivered in dense, technical language that few outside financial markets can easily decode, leaving researchers and the public without a reliable way to measure the Federal Reserve's policy stance in real time. This paper introduces",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.23319",
+   "title": "The Economic Value of Data Capital: Evidence from an Investment-Based Decomposition of Firm Value",
+   "authors": [
+    "Yanik-Pascal Förster",
+    "Luca Gamberi",
+    "Julia M. Schmidt"
+   ],
+   "date": "2026-12-14",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261214",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.23319v1",
+   "pdf": "https://arxiv.org/pdf/2612.23319v1",
+   "jel": [
+    "J23",
+    "O30"
+   ],
+   "topics": [
+    "企业与雇佣",
+    "科技与创新"
+   ],
+   "methods": [
+    "理论模型"
+   ],
+   "data": [],
+   "abstract": "How much of firm value is attributable to data capital, and how does its economic value relate to its production cost? We extend an investment-based decomposition of firm value to account for internally produced data capital. Using occupational information on data-producing labour, we construct data capital stocks for listed US firms over 1995-2025. In our baseline specification, total data-related value reaches $345",
+   "note": "聚焦企业等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "arXiv 官方提交日期",
+   "matchReason": "摘要关键词: occupation/occupational",
+   "jelSource": "按主题映射推定"
+  },
+  {
+   "id": "arxiv2612.22804",
+   "title": "Wealth does not trickle down: a calibrated model of a century of wealth dynamics in the United States and France",
+   "authors": [
+    "Alejandro M. F. Rivas"
+   ],
+   "date": "2026-12-14",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261214",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.22804v1",
+   "pdf": "https://arxiv.org/pdf/2612.22804v1",
+   "jel": [
+    "H55",
+    "J30"
+   ],
+   "topics": [
+    "工资与收入",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "理论模型"
+   ],
+   "data": [
+    "欧洲数据"
+   ],
+   "abstract": "The United States and France are among the wealthiest nations in the world. Yet wealth concentration, which fell for half a century, has risen again, above all in the United States. We calibrate a wealth-exchange model from statistical physics on their wealth shares from 1913 to 2020, and use it to ask how fast the distribution responds to policy and which forces concentrated wealth. Agents trade in pairs, earn wages",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "arXiv 官方提交日期",
+   "matchReason": "摘要关键词: wage/wages",
+   "jelSource": "按主题映射推定"
+  },
+  {
+   "id": "arxiv2612.22736",
+   "title": "Scientific Disruptiveness Does Not Decline with Career Age",
+   "authors": [
+    "Christian Rutzer",
+    "Dragan Filimonovic"
+   ],
+   "date": "2026-12-14",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261214",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.22736v1",
+   "pdf": "https://arxiv.org/pdf/2612.22736v1",
+   "jel": [
+    "J13",
+    "J23",
+    "J26"
+   ],
+   "topics": [
+    "家庭与生育",
+    "养老金与退休",
+    "企业与雇佣",
+    "科技与创新"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "abstract": "In a recent Science article, Cui et al. (2026) find that researchers' share of highly disruptive papers declines as their careers advance and attribute this decline to aging. They classify a paper as highly disruptive if its CD index (CD10) is among the top ten percent of all papers, using a single threshold pooled across all publication years from 1960 to 2010. However, CD scores have declined across science over th",
+   "note": "聚焦职业生涯等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "arXiv 官方提交日期",
+   "matchReason": "标题关键词: career",
+   "jelSource": "按主题映射推定"
+  },
+  {
+   "id": "arxiv2612.22341",
+   "title": "Daily mobility reveals urban knowledge exposure beyond spatial opportunity",
+   "authors": [
+    "Yuan Liao",
+    "Philipp Stark",
+    "Ola Hall",
+    "Markus Grillitsch"
+   ],
+   "date": "2026-12-14",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261214",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.22341v1",
+   "pdf": "https://arxiv.org/pdf/2612.22341v1",
+   "jel": [
+    "J24",
+    "J61",
+    "J64"
+   ],
+   "topics": [
+    "失业与搜寻",
+    "移民与流动",
+    "教育与技能",
+    "环境与气候"
+   ],
+   "methods": [
+    "理论模型"
+   ],
+   "data": [
+    "行政数据",
+    "欧洲数据"
+   ],
+   "abstract": "Knowledge exchange is a key mechanism underlying urban agglomeration, yet the knowledge environments workers encounter are typically inferred from static co-location rather than their daily movements. Here, we measure mobility-based knowledge exposure by combining app-based GPS data from Sweden in 2019 with administrative registers in 2020 to estimate the industry profiles of workers and the places they visit. Focusi",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "arXiv 官方提交日期",
+   "matchReason": "摘要关键词: employment/skill/worker",
+   "jelSource": "按主题映射推定"
+  },
+  {
+   "id": "arxiv2612.22292v1",
+   "title": "Unpacking Persistent Liquidity Traps",
+   "authors": [
+    "Haochun Ma",
+    "Jordan Roulleau-Pasdeloup",
+    "Zhongxi Zheng"
+   ],
+   "date": "2026-12-14",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261214",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.22292v1",
+   "pdf": "https://arxiv.org/pdf/2612.22292v1",
+   "jel": [
+    "J00"
+   ],
+   "topics": [
+    "劳动市场综合"
+   ],
+   "methods": [
+    "理论模型"
+   ],
+   "data": [],
+   "abstract": "We derive an analytical framework for persistent liquidity traps/interest rate pegs that nests a number of existing contributions as special cases. We use it to clarify that persistent liquidity traps in standard New Keynesian models are potentially unstable, unless a suitable inflation rate upon exit is selected. We show however that the ``reversal puzzle'' highlighted in Carlstrom, Fuerst & Paustian (2015) cannot b",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.21356v2",
+   "title": "Dividing the Rents",
+   "authors": [
+    "Manudeep Bhuller",
+    "Santiago Hermo"
+   ],
+   "date": "2026-12-14",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261214",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.21356v2",
+   "pdf": "https://arxiv.org/pdf/2612.21356v2",
+   "jel": [
+    "J23",
+    "J30"
+   ],
+   "topics": [
+    "工资与收入",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "abstract": "Rent-sharing elasticities are widely used as measures of labor market imperfections. A common reading of the literature suggests that wages respond to productivity with a rent-sharing elasticity of around 0.1. We revisit this literature, finding that elasticities are reported inconsistently across studies involving different target parameters and shock normalizations, and show that these choices matter substantively.",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.19432v1",
+   "title": "Open for All, Fit for One: LLM-Embeddings of Procurement Eligibility Requirements as Ex-Ante Corruption Risk Signal",
+   "authors": [
+    "Andrea Longobucco",
+    "Federico Ravenda",
+    "Felix Alshut",
+    "Mihaly Fazekas",
+    "Javier Garcia-Bernardo",
+    "Daniele Montagnani",
+    "Andrea Raballo",
+    "Antonietta Mira"
+   ],
+   "date": "2026-12-11",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261211",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.19432v1",
+   "pdf": "https://arxiv.org/pdf/2612.19432v1",
+   "jel": [
+    "J23",
+    "J49"
+   ],
+   "topics": [
+    "平台与零工",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "abstract": "Corruption in public procurement is mostly detected ex-post after a contract has been awarded. Yet the manipulation often takes place earlier, when eligibility requirements are tailored to the bribing firm. This may lead to single bidding, a widely used red flag for corruption risk. We test whether such manipulation can be detected ex-ante before firms apply. We use data on 4,718 Estonian open procurement procedures ",
+   "note": "劳动经济学相关研究，具体内容与识别策略请见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "arxiv2612.18808v1",
+   "title": "Workplace Injury Risk and the Gender Wage Gap",
+   "authors": [
+    "Francesco Del Prato",
+    "Salvatore Lattanzio"
+   ],
+   "date": "2026-12-11",
+   "dateNote": "arXiv econ.GN",
+   "sortKey": "20261211",
+   "source": "arXiv econ.GN",
+   "sourceType": "预印本",
+   "url": "https://arxiv.org/abs/2612.18808v1",
+   "pdf": "https://arxiv.org/pdf/2612.18808v1",
+   "jel": [
+    "J16",
+    "J23",
+    "J30"
+   ],
+   "topics": [
+    "工资与收入",
+    "性别与歧视",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "面板 / 固定效应"
+   ],
+   "data": [],
+   "abstract": "Men suffer workplace injuries far more often than women. Is part of the gender wage gap compensation for this risk? Using Italian worker, firm, and injury data, we estimate two-way fixed effects models of pay and injuries across firms and broad occupations and decompose employer-occupation pay into pay-schedule and allocation components. Riskier jobs pay more, similarly for men and women, and workplace safety explain",
+   "note": "聚焦性别、工资等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false
+  },
+  {
+   "id": "nberw36081",
+   "title": "External Stakeholders and the Rigor of Entrepreneurial Experimentation",
+   "authors": [
+    "Jennifer L. Kao",
+    "Abhishek Nagaraj"
+   ],
+   "date": "2026-11-30",
+   "dateNote": "NBER WP w36081",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261130",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w36081",
+   "pdf": "https://www.nber.org/system/files/working_papers/w36081/w36081.pdf",
+   "abstract": "Startups rely on early-stage experimentation to establish the value of their ideas. They must choose between cheaper but less rigorous tests that confirm optimistic priors and more rigorous tests that better reveal their venture’s potential. Building on the recent Bayesian Entrepreneurship literature, we investigate the extent to which the rigor of these experiments depends on the degree to which external stakeholder",
+   "matchReason": "标题关键词: entrepreneur",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "G24",
+    "L26",
+    "O32"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "企业与雇佣"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [],
+   "note": "聚焦创业等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw36080",
+   "title": "Business Incubators, Training and Entrepreneurship: Short-Term Evidence from Ghana",
+   "authors": [
+    "Ama B. Abeberese",
+    "Patrick O. Asuming",
+    "Ritam Chaurey"
+   ],
+   "date": "2026-11-30",
+   "dateNote": "NBER WP w36080",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261130",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w36080",
+   "pdf": "https://www.nber.org/system/files/working_papers/w36080/w36080.pdf",
+   "abstract": "There has been a rise in business incubators worldwide, reflecting the view that entrepreneurship is a catalyst for growth. We conduct a randomized controlled trial to evaluate the effect of a six-month university-based incubator training program in Ghana for students interested in starting a business. Six months after the program ended, treated students were more likely to have started an operational business and re",
+   "matchReason": "JEL J24",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "J24",
+    "L26",
+    "M13",
+    "O12"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "教育与技能",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [],
+   "note": "聚焦培训、创业等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw36079",
+   "title": "Nonwage Benefits at Small Firms: Evidence from Payroll Records",
+   "authors": [
+    "Adam Bloomfield",
+    "Nich Tremper",
+    "Sita Slavov"
+   ],
+   "date": "2026-11-30",
+   "dateNote": "NBER WP w36079",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261130",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w36079",
+   "pdf": "https://www.nber.org/system/files/working_papers/w36079/w36079.pdf",
+   "abstract": "This paper provides new evidence on nonwage benefit provision at small firms using administrative payroll-platform data for 598,549 firms from 2018 through the third quarter of 2025. We construct quarterly firm-level indicators for health-related benefits, retirement benefits, and paid leave. Benefit provision is common but far from universal: 40 percent of firms are observed with at least one main benefit category, ",
+   "matchReason": "JEL J32/J33",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "D22",
+    "I13",
+    "J32",
+    "J33"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "工资与收入",
+    "健康与劳动",
+    "养老金与退休",
+    "平台与零工"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "行政数据"
+   ],
+   "note": "聚焦工资、企业等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw36076",
+   "title": "Gender Disparities in the Welfare Effect of the Minimum Wage",
+   "authors": [
+    "Decio Coviello",
+    "Erika Deserranno",
+    "Nicola Persico"
+   ],
+   "date": "2026-11-30",
+   "dateNote": "NBER WP w36076",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261130",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w36076",
+   "pdf": "https://www.nber.org/system/files/working_papers/w36076/w36076.pdf",
+   "abstract": "We study how women and men working in the same minimum-wage supported job respond to, and benefit from, a minimum wage increase. Using administrative data from a major US retailer, we find that the welfare of women increases less with the minimum wage hike than that of men, even though both attain comparable pay raises. We show that this occurs because women exert more effort in response to the minimum wage increase,",
+   "matchReason": "JEL J30",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "J30"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "最低工资",
+    "工资与收入",
+    "性别与歧视",
+    "贫困与社保"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "行政数据"
+   ],
+   "note": "聚焦最低工资、性别、工资、社会救助等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw36075",
+   "title": "Marriage, Children, and Life Priorities: New Evidence from a Survey of Young Adults in the United States",
+   "authors": [
+    "Melissa Schettini Kearney",
+    "Riley Wilson",
+    "Alden Q. Barson"
+   ],
+   "date": "2026-11-30",
+   "dateNote": "NBER WP w36075",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261130",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w36075",
+   "pdf": "https://www.nber.org/system/files/working_papers/w36075/w36075.pdf",
+   "abstract": "Young adults today are much less likely to be married or have children as compared to similarly aged adults in previous decades. To shed light on these trends, we conducted a survey designed to elicit views toward marriage, children, and life priorities of nearly 8,000 adults in the United States. Survey responses reveal that among never-married adults ages 25 to 34 without children, most view marriage favorably and ",
+   "matchReason": "JEL J10/J12/J13",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "J10",
+    "J12",
+    "J13",
+    "J16"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "家庭与生育"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "调查数据"
+   ],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。"
+  },
+  {
+   "id": "nberw36072",
+   "title": "Union Earnings Gaps and Membership Dynamics",
+   "authors": [
+    "Henry S. Farber",
+    "Stephen Machin"
+   ],
+   "date": "2026-11-30",
+   "dateNote": "NBER WP w36072",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261130",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w36072",
+   "pdf": "https://www.nber.org/system/files/working_papers/w36072/w36072.pdf",
+   "abstract": "This paper revisits estimation of the union-nonunion earnings gap based on the experience of job losers in the 1994-2024 Displaced Workers Survey (DWS). A central focus is placed on earnings changes associated with union status changes for full-time private sector job losers who find a new full-time private sector job. An important feature of the analysis is that we directly account for classification error in union ",
+   "matchReason": "JEL J31/J50",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "J31",
+    "J50"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "工资与收入",
+    "工会与制度"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "调查数据"
+   ],
+   "note": "聚焦工会、收入等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw36070",
+   "title": "Eliminating Limits: How Removing Asset and Income Tests Affects Older Households’ SNAP Participation",
+   "authors": [
+    "Melissa McInerney",
+    "Melinda S. Morrill",
+    "De Fen Hsu"
+   ],
+   "date": "2026-11-30",
+   "dateNote": "NBER WP w36070",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261130",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w36070",
+   "pdf": "https://www.nber.org/system/files/working_papers/w36070/w36070.pdf",
+   "abstract": "One in five older households with gross income below 115% FPL have assets exceeding the federal SNAP limit. Most states have an additional eligibility pathway with looser criteria. Our simulations show these Broad-Based Categorical Eligibility (BBCE) expansions nearly double eligibility among older households. Leveraging staggered state adoptions, we find expansions increase older household SNAP participation by 25%.",
+   "matchReason": "JEL J18",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "H53",
+    "I38",
+    "J18"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "工资与收入",
+    "家庭与生育",
+    "养老金与退休"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。"
+  },
+  {
+   "id": "nberw36069",
+   "title": "The Old Man and the Gene: Thirteen Tests of the Additive Genetic Model of Social Mobility",
+   "authors": [
+    "Zachary Ward"
+   ],
+   "date": "2026-11-30",
+   "dateNote": "NBER WP w36069",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261130",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w36069",
+   "pdf": "https://www.nber.org/system/files/working_papers/w36069/w36069.pdf",
+   "abstract": "A prominent view holds that social mobility is largely indistinguishable from genetic inheritance (Clark 2023). In this model, parents pass social status through the genes they transmit rather than the environments they provide. Differences in observed social mobility across time and place therefore reflect differences in assortative mating, heritability, and measurement error. I test thirteen predictions of this mod",
+   "matchReason": "JEL J62",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "J62",
+    "N31",
+    "N32"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "移民与流动",
+    "家庭与生育",
+    "环境与气候"
+   ],
+   "methods": [
+    "预测 / 机器学习",
+    "理论模型"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。"
+  },
+  {
+   "id": "nberw36067",
+   "title": "Who Benefits from Remote Work?",
+   "authors": [
+    "Abhinav Gupta",
+    "Arpit Gupta",
+    "Elena Simintzi"
+   ],
+   "date": "2026-11-30",
+   "dateNote": "NBER WP w36067",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261130",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w36067",
+   "pdf": "https://www.nber.org/system/files/working_papers/w36067/w36067.pdf",
+   "abstract": "We examine how remote work affects productivity and employment outcomes for firms at different stages of their lifecycle. Using an instrumental variables design based on pre-pandemic occupational remote work suitability, we find the productivity benefits of remote work are higher for startups than established firms. This differential is consistent with two channels: labor market scaling and equity compensation. Remot",
+   "matchReason": "JEL J24/J33/J61",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "D22",
+    "J24",
+    "J33",
+    "J61"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "工资与收入",
+    "失业与搜寻",
+    "健康与劳动",
+    "平台与零工"
+   ],
+   "methods": [
+    "工具变量 IV"
+   ],
+   "data": [],
+   "note": "聚焦远程工作等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw36062",
+   "title": "Food Systems and the Wealth of Nations: Food, Nitrogen, People and Power over Twelve Thousand Years",
+   "authors": [
+    "Jeffrey D. Sachs"
+   ],
+   "date": "2026-11-30",
+   "dateNote": "NBER WP w36062",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261130",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w36062",
+   "pdf": "https://www.nber.org/system/files/working_papers/w36062/w36062.pdf",
+   "abstract": "For twelve thousand years, the size and distribution of humanity were set less by land area than by the means of replacing the nitrogen each harvest removed. This paper classifies food systems by how they replaced it: fallow, manure, sown legumes, flooding and paddy, human excreta and, after 1913, industrial fertilizer. It maps them on the HYDE 3.5 grid from 100 CE to 1900 and tests implied yields and densities again",
+   "matchReason": "JEL J11",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "J11",
+    "N50",
+    "N90",
+    "O13"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "劳动市场综合"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。"
+  },
+  {
+   "id": "nberw36059",
+   "title": "Supply-Side Drivers of Long-Acting Reversible Contraceptives: Evidence from Medicaid Beneficiaries",
+   "authors": [
+    "Maya Rossin-Slater",
+    "Natalia Serna",
+    "Lin-Tung Tsai"
+   ],
+   "date": "2026-11-23",
+   "dateNote": "NBER WP w36059",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261123",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w36059",
+   "pdf": "https://www.nber.org/system/files/working_papers/w36059/w36059.pdf",
+   "abstract": "U.S. federal law mandates that most insurers offer contraceptives for free to patients, yet nearly one in three women of reproductive age still report inadequate access to contraceptive services. With demand-side affordability barriers largely removed, supply-side factors—the actions of healthcare facilities and providers—may be critical in explaining this unmet need. This paper examines supply-side determinants of l",
+   "matchReason": "JEL J13",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "I11",
+    "I14",
+    "I18",
+    "J13"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "性别与歧视",
+    "健康与劳动"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。"
+  },
+  {
+   "id": "nberw36058",
+   "title": "Beyond the First Best: Welfare and OPEC Market Power",
+   "authors": [
+    "John Asker",
+    "Allan Collard-Wexler",
+    "Charlotte De Cannière",
+    "Jan De Loecker"
+   ],
+   "date": "2026-11-23",
+   "dateNote": "NBER WP w36058",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261123",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w36058",
+   "pdf": "https://www.nber.org/system/files/working_papers/w36058/w36058.pdf",
+   "abstract": "We introduce an empirical framework to quantify the welfare impact of market power, through coordinated production decisions by a cartel, while allowing for other distortions. We contrast two novel concepts – the marginal and the infra-marginal welfare loss – to a naive approach that fails to recognize the existence of other distortions operating alongside market power. We apply the framework to measure the impact of",
+   "matchReason": "标题关键词: welfare",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "D02",
+    "L1",
+    "L4",
+    "L71"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "贫困与社保"
+   ],
+   "methods": [
+    "理论模型"
+   ],
+   "data": [],
+   "note": "聚焦社会救助等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw36050",
+   "title": "Past Automation and Future AI: How Weak Links Tame the Growth Explosion",
+   "authors": [
+    "Charles I. Jones",
+    "Christopher Tonetti"
+   ],
+   "date": "2026-11-23",
+   "dateNote": "NBER WP w36050",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261123",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w36050",
+   "pdf": "https://www.nber.org/system/files/working_papers/w36050/w36050.pdf",
+   "abstract": "How much past growth is due to automation, and what does this imply for the future of AI? We perform task-based growth accounting and show that capital task productivity has grown about 5 percentage points per year faster than labor task productivity in the U.S. economy. The main benefit of automation is using rapidly improving machines instead of slowly-improving humans on more tasks. With these historical measures,",
+   "matchReason": "标题关键词: automation",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "E23",
+    "O33",
+    "O40"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "AI 与就业",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦自动化等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw36047",
+   "title": "Regret, Survival Beliefs, and Retirement Recommendations",
+   "authors": [
+    "Abigail Hurwitz",
+    "Olivia S. Mitchell"
+   ],
+   "date": "2026-11-23",
+   "dateNote": "NBER WP w36047",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261123",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w36047",
+   "pdf": "https://www.nber.org/system/files/working_papers/w36047/w36047.pdf",
+   "abstract": "We examine how information about others’ retirement regret affects annuitization and savings recommendations. In a survey experiment, participants received information about regret over not purchasing annuities or not saving enough for retirement. Responses were concentrated among individuals who underestimated their survival probabilities relative to population benchmarks, consistent with a survival belief-updating ",
+   "matchReason": "JEL J3",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "G5",
+    "G52",
+    "G53",
+    "J3"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "养老金与退休"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [
+    "调查数据"
+   ],
+   "note": "聚焦退休等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw36031",
+   "title": "A Blessing in Disguise: The Long-Term Effects of Childhood Exposure to the Boll Weevil on Old-Age Male Longevity",
+   "authors": [
+    "Hamid Noghanibehambari",
+    "Jason Fletcher"
+   ],
+   "date": "2026-11-16",
+   "dateNote": "NBER WP w36031",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261116",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w36031",
+   "pdf": "https://www.nber.org/system/files/working_papers/w36031/w36031.pdf",
+   "abstract": "The infamous agricultural pest, the boll weevil, spread across southern US counties between 1892 and 1920. It had devastating impacts on cotton production, a highly child-labor-intensive crop. This study examines how the arrival of the boll weevil and the subsequent reductions in child labor affect later-life mortality outcomes. Using Social Security Administration death records linked with the 1940 census, we docume",
+   "matchReason": "JEL J13",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "I1",
+    "J13",
+    "N32"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "家庭与生育",
+    "健康与劳动",
+    "养老金与退休"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。"
+  },
+  {
+   "id": "nberw36030",
+   "title": "Learn to Earn: The Long-Term Effects of Foundational Learning",
+   "authors": [
+    "Tahir Andrabi",
+    "Natalie Bau",
+    "Jishnu Das",
+    "Asim Ijaz Khwaja",
+    "Catherine Michaud-Leclerc"
+   ],
+   "date": "2026-11-16",
+   "dateNote": "NBER WP w36030",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261116",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w36030",
+   "pdf": "https://www.nber.org/system/files/working_papers/w36030/w36030.pdf",
+   "abstract": "Tracking Pakistani students over 15 years, we use two identification strategies to provide the first causal evidence linking learning in primary school to adult outcomes in a low-income country. Exposure to a school with higher test score value-added increases educational attainment and earnings 15 years later. A randomized information intervention that led to learning gains at the village level generated similar eff",
+   "matchReason": "JEL J24",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "I21",
+    "I26",
+    "J24",
+    "O12"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "工资与收入",
+    "教育与技能"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。"
+  },
+  {
+   "id": "nberw36029",
+   "title": "Childhood Learning and Adult Earnings in Four LMIC Cohorts",
+   "authors": [
+    "Jishnu Das",
+    "Yash Dhuldhoya",
+    "Marta Favara",
+    "Amory Gethin",
+    "Alan Sánchez",
+    "Abhijeet Singh"
+   ],
+   "date": "2026-11-16",
+   "dateNote": "NBER WP w36029",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261116",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w36029",
+   "pdf": "https://www.nber.org/system/files/working_papers/w36029/w36029.pdf",
+   "abstract": "Researchers and policymakers in low- and middle-income countries (LMICs) have customarily relied on indirect evidence to justify investments in learning, either by linking test scores to economic growth or by connecting adult cognitive assessments to earnings. This reliance on indirect evidence largely stems from the scarcity of longitudinal data linking school-age learning to adult earnings. We address this gap by u",
+   "matchReason": "JEL J24",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "I21",
+    "I26",
+    "J24",
+    "O12"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "工资与收入",
+    "家庭与生育",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "面板 / 固定效应"
+   ],
+   "data": [],
+   "note": "聚焦收入等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw36026",
+   "title": "Crime on ICE: Local Police Behavior and Immigration Enforcement in the United States",
+   "authors": [
+    "John J. Donohue",
+    "Tai Markman",
+    "Eric A. Baldwin"
+   ],
+   "date": "2026-11-16",
+   "dateNote": "NBER WP w36026",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261116",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w36026",
+   "pdf": "https://www.nber.org/system/files/working_papers/w36026/w36026.pdf",
+   "abstract": "A growing number of local police departments now hold authority to enforce federal immigration law, a role traditionally reserved for federal officers. Despite claims that this authority enhances public safety, empirical evidence remains limited. Using FBI Uniform Crime Report data from 2000–2024, we exploit staggered adoption across U.S. jurisdictions to estimate causal effects on policing. We find that this enforce",
+   "matchReason": "JEL J15",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "H77",
+    "J15",
+    "K37",
+    "K42"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "移民与流动",
+    "犯罪与司法"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦移民、人口流动等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw36024",
+   "title": "Aging and Structural Change: Cost Disease in the Care Sector",
+   "authors": [
+    "Nick Pretnar",
+    "Finn Kydland",
+    "Tonya Y. Kydland"
+   ],
+   "date": "2026-11-16",
+   "dateNote": "NBER WP w36024",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261116",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w36024",
+   "pdf": "https://www.nber.org/system/files/working_papers/w36024/w36024.pdf",
+   "abstract": "For most of the service sector, market productivity growth has pulled production out of the home. We show that formal nursing care is an exception because its productivity growth has been negative. A two-sector general equilibrium overlapping generations model with informal care attributes the rise in formal care's relative price to this decline, not demography. Care/non-care complementarity dominates formal/informal",
+   "matchReason": "JEL J10",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "E01",
+    "E10",
+    "I19",
+    "J10"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "养老金与退休",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "结构模型"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。"
+  },
+  {
+   "id": "nberw36023",
+   "title": "The Role of Parental Beliefs and Public Policies in Financing Higher Education: An Experimental Study",
+   "authors": [
+    "Francesco Agostinelli",
+    "Guglielmo Briscese",
+    "Giovanni M. Topa"
+   ],
+   "date": "2026-11-16",
+   "dateNote": "NBER WP w36023",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261116",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w36023",
+   "pdf": "https://www.nber.org/system/files/working_papers/w36023/w36023.pdf",
+   "abstract": "Parents who want to financially support their child’s pursuit of higher education must save against assumptions about what college will cost and how it will be funded. This study examines how parental beliefs and future borrowing costs shape college saving decisions. Through a survey experiment with an embedded financial planning tool, we elicit parental beliefs about the future costs of college and their expectation",
+   "matchReason": "标题关键词: education/parental",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "D14",
+    "D15",
+    "D61",
+    "G53"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "教育与技能",
+    "家庭与生育",
+    "健康与劳动"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [
+    "欧洲数据",
+    "调查数据"
+   ],
+   "note": "聚焦教育等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw36021",
+   "title": "Impacts of AI in Higher Education: A Panel Survey of Undergraduates",
+   "authors": [
+    "Bruce Sacerdote",
+    "Mason Parris-Bacon"
+   ],
+   "date": "2026-11-16",
+   "dateNote": "NBER WP w36021",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261116",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w36021",
+   "pdf": "https://www.nber.org/system/files/working_papers/w36021/w36021.pdf",
+   "abstract": "We report findings from the first wave of a survey of undergraduates including separate samples of Dartmouth students, graduating high school seniors, and U.S. college students more broadly. Students report extensive use of AI both for tasks which are likely harmful to learning and tasks which are likely helpful to learning. Students report much higher peer misuse of AI relative to reports of own misuse. Ninety-two p",
+   "matchReason": "标题关键词: education",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "I0",
+    "I20"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "AI 与就业",
+    "教育与技能"
+   ],
+   "methods": [
+    "面板 / 固定效应"
+   ],
+   "data": [
+    "调查数据"
+   ],
+   "note": "聚焦教育等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw36019",
+   "title": "Economics of Mental Health",
+   "authors": [
+    "Janet Currie",
+    "N. Meltem Daysal"
+   ],
+   "date": "2026-11-16",
+   "dateNote": "NBER WP w36019",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261116",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w36019",
+   "pdf": "https://www.nber.org/system/files/working_papers/w36019/w36019.pdf",
+   "abstract": "This chapter provides an overview of the rapidly evolving economics literature on mental health, focusing on research published since 2015. This literature has grown substantially, reflecting the increased recognition of the prevalence and economic costs of mental illness, declining stigma, and the growing availability of data on mental health. In addition to the economic costs of mental illness, the review focuses o",
+   "matchReason": "JEL J18",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "I12",
+    "I18",
+    "J18"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "健康与劳动"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦健康等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw36018",
+   "title": "Decoding Success: Phonics-based Instruction and Student Achievement",
+   "authors": [
+    "Alex Hollingsworth",
+    "Alberto Ortega",
+    "Nikolaos Zirogiannis"
+   ],
+   "date": "2026-11-16",
+   "dateNote": "NBER WP w36018",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261116",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w36018",
+   "pdf": "https://www.nber.org/system/files/working_papers/w36018/w36018.pdf",
+   "abstract": "Reading is a foundational skill, yet fewer than one in three US fourth graders read at a proficient level. How best to teach reading and improve educational attainment has been an active policy debate for decades. Recently, phonics-based approaches have surged in popularity, even though the largest attempt to put similar methods into classrooms was previously abandoned out of concerns that the program was ineffective",
+   "matchReason": "摘要关键词: education/skill",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "H52",
+    "I21",
+    "I22",
+    "I28"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "教育与技能",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦学生等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw36015",
+   "title": "Education and Gender Voting Polarization: The Effect of Compulsory Schooling on Sex-Based Preferences for the Democratic and Republican Parties",
+   "authors": [
+    "Philip DeCicca",
+    "Harry Krashinsky",
+    "Erik T. Nesson"
+   ],
+   "date": "2026-11-16",
+   "dateNote": "NBER WP w36015",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261116",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w36015",
+   "pdf": "https://www.nber.org/system/files/working_papers/w36015/w36015.pdf",
+   "abstract": "One of the most notable developments in U.S. electoral politics over the last 40 years is the increasing divide between men and women voters. While men and women had roughly equivalent levels of support for both the Democratic and Republican parties in 1980, more recent surveys have revealed a roughly 10 to 15-percentage-point gap in preference for the Democratic party among women relative to men. We explain this res",
+   "matchReason": "JEL J16",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "D72",
+    "I26",
+    "J16"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "教育与技能",
+    "性别与歧视",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "调查数据"
+   ],
+   "note": "聚焦教育、性别等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw36014",
+   "title": "The Stayer Multiplier: Estimating the Labor Market Impact of Temporary High-Skill Immigration Programs",
+   "authors": [
+    "George J. Borjas"
+   ],
+   "date": "2026-11-16",
+   "dateNote": "NBER WP w36014",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261116",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w36014",
+   "pdf": "https://www.nber.org/system/files/working_papers/w36014/w36014.pdf",
+   "abstract": "In 2019, about 1.2 million foreign workers were employed through temporary highskill programs, including H-1B and OPT. This paper identifies likely temporary workers in the American Community Survey and measures their supply by education and field of degree. Many temporary workers stay after their status ends, but the survey cannot distinguish these stayers from other immigrants. A model of temporary inflows shows th",
+   "matchReason": "JEL J42/J60/J68",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "J42",
+    "J60",
+    "J68"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "移民与流动",
+    "教育与技能"
+   ],
+   "methods": [
+    "理论模型"
+   ],
+   "data": [
+    "美国 CPS / PSID",
+    "调查数据"
+   ],
+   "note": "聚焦移民、技能、人口流动等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw36002",
+   "title": "Knowledge Without Taxation? Experimental Evidence from a Tax Education Program",
+   "authors": [
+    "Anders Jensen",
+    "Nikhil Kumar",
+    "Konstantin Poensgen"
+   ],
+   "date": "2026-11-09",
+   "dateNote": "NBER WP w36002",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261109",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w36002",
+   "pdf": "https://www.nber.org/system/files/working_papers/w36002/w36002.pdf",
+   "abstract": "A property tax experiment in Ghana randomly provides tax education to property owners and frontline officials. The intervention raises tax knowledge, which spreads through social networks to untreated neighbors, but does not increase tax payments. Educated taxpayers and officials become more engaged in their interactions without developing more collaborative relationships. Taxpayers revise downward their beliefs abou",
+   "matchReason": "标题关键词: education",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "D83",
+    "H26",
+    "H31",
+    "O17"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "教育与技能",
+    "健康与劳动",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [],
+   "note": "聚焦教育、税收等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw36000",
+   "title": "When More Prenatal Care Looks Like Less: Selection, Information and Maternal and Infant Health",
+   "authors": [
+    "Chien-Tzu Cheng",
+    "Shin-Yi Chou",
+    "Hsien-Ming Lien"
+   ],
+   "date": "2026-11-09",
+   "dateNote": "NBER WP w36000",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261109",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w36000",
+   "pdf": "https://www.nber.org/system/files/working_papers/w36000/w36000.pdf",
+   "abstract": "We use Taiwan's 2003 SARS epidemic as a natural experiment, instrumenting prenatal care with gestational exposure to SARS-induced fear that reduced visits by over 20 percent. Adequate prenatal care reduces preventable maternal complications by 3.4 percentage points (26 percent), with no effect on infant outcomes. OLS estimates are perversely signed for maternal complications but overstate benefits for infant outcomes",
+   "matchReason": "JEL J13",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "I12",
+    "I18",
+    "J13"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "健康与劳动",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "工具变量 IV",
+    "随机实验 RCT"
+   ],
+   "data": [],
+   "note": "聚焦健康、选举等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw35991",
+   "title": "Doing Better at Doing Good: Lessons from a Bayesian Meta-Analysis After 20 Years of Poverty Graduation Programs",
+   "authors": [
+    "Samantha Carter",
+    "Edward Jee",
+    "Dean Karlan",
+    "Patrick Premand"
+   ],
+   "date": "2026-11-09",
+   "dateNote": "NBER WP w35991",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261109",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35991",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35991/w35991.pdf",
+   "abstract": "Multifaceted poverty Graduation programs that aim to increase income generating activities for low-income households are being rapidly adopted and scaled by nonprofit organizations and governments. This paper conducts a Bayesian hierarchical meta-analysis of 49 studies (encompassing 81 treatment variations) on poverty Graduation programs, defined as containing at least three of five components: consumption support, s",
+   "matchReason": "标题关键词: poverty",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "C11",
+    "D61",
+    "H53",
+    "I32"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "工资与收入",
+    "家庭与生育",
+    "贫困与社保"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦贫困等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw35990",
+   "title": "Financial Advisors and Retirees' Risk-taking",
+   "authors": [
+    "Allison T. Cole",
+    "Maarten Meeuwis",
+    "Alessandro Previtero",
+    "Noah Stoffman"
+   ],
+   "date": "2026-11-09",
+   "dateNote": "NBER WP w35990",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261109",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35990",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35990/w35990.pdf",
+   "abstract": "Advised retirees keep about two-thirds of their portfolios in equities well into old age—30 to 40 percentage points more than non-advised retirees, target-date funds, or common rules of thumb. These allocations reflect active choices rather than inertia, and they adjust gradually toward a new advisor’s investment style following advisor switches. Equity shares rise with relationship tenure, and advisor influence is s",
+   "matchReason": "JEL J26",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "D15",
+    "G11",
+    "G24",
+    "G51"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "劳动市场综合"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。"
+  },
+  {
+   "id": "nberw35989",
+   "title": "Clearing the Fog: Price Transparency, Market Churn, and Consumer Welfare in Short-Term Rentals",
+   "authors": [
+    "Ginger Zhe Jin",
+    "Liad Wagman",
+    "Jingyi Xing"
+   ],
+   "date": "2026-11-09",
+   "dateNote": "NBER WP w35989",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261109",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35989",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35989/w35989.pdf",
+   "abstract": "We study California's short-term lodging price transparency law (AB 537), which from July 1, 2024 required Airbnb and other providers to advertise fee-inclusive prices. Using Coarsened Exact Matching to compare Airbnb listings in San Diego and San Francisco with those in Seattle and Chicago, we find that all-in pricing made guests more price-sensitive relative to control cities; yet, contrary to the standard predicti",
+   "matchReason": "标题关键词: welfare",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "D12",
+    "D18",
+    "D83",
+    "K20"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "失业与搜寻",
+    "贫困与社保"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦社会救助等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw35987",
+   "title": "TaskNet: Building Occupational Task Inventories from Worker Interviews at Scale",
+   "authors": [
+    "Jennifer Wang",
+    "Andreas Haupt",
+    "Isaac Robinson",
+    "Phil Lewis",
+    "Erik Brynjolfsson",
+    "Diyi Yang"
+   ],
+   "date": "2026-11-09",
+   "dateNote": "NBER WP w35987",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261109",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35987",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35987/w35987.pdf",
+   "abstract": "Understanding how AI is reshaping work requires an accurate account of the tasks workers perform. Workers are often the first to see how their jobs are changing, as new responsibilities and tools often appear in everyday work before these changes reach formal descriptions. Interviews with workers can help capture these emerging changes in job tasks. Yet existing methods support standardized ratings across workers, wh",
+   "matchReason": "JEL J01",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "J01",
+    "M50"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "AI 与就业"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。"
+  },
+  {
+   "id": "nberw35984",
+   "title": "Target What? The Foundations of Poverty Targeting",
+   "authors": [
+    "Rema Hanna",
+    "Emily Breza",
+    "Benjamin A. Olken",
+    "Abhijit Banerjee",
+    "Arun G. Chandrasekhar",
+    "Gideon Moore"
+   ],
+   "date": "2026-11-09",
+   "dateNote": "NBER WP w35984",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261109",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35984",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35984/w35984.pdf",
+   "abstract": "Most government transfer programs aim to target the poor. Doing so implicitly assumes that the lowest-consumption households have the highest marginal social valuation, i.e., have the highest social welfare gain from an additional dollar. But this need not be the case. In 600 Indonesian villages, we ask over 5,500 villagers to rank other villagers on how well off they are and how much a modest cash transfer would hel",
+   "matchReason": "标题关键词: poverty",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "I32",
+    "O2"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "家庭与生育",
+    "贫困与社保"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦贫困等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw35972",
+   "title": "Governance Regimes, Economic Mobility, and the Composition of Public Investment: Evidence from the Democratization of Villages in India",
+   "authors": [
+    "Andrew D. Foster",
+    "Mark R. Rosenzweig"
+   ],
+   "date": "2026-11-02",
+   "dateNote": "NBER WP w35972",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261102",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35972",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35972/w35972.pdf",
+   "abstract": "We develop a quantifiable general-equilibrium model of village governance, motivated by India’s democratization, to study how political institutions shape public goods provision and economic development. The model features two groups, landowners and landless workers, with different preferences over public goods such as irrigation, schools, and employment programs. Households from both groups can enter nonfarm entrepr",
+   "matchReason": "摘要关键词: employment/worker/workers",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "H11",
+    "O12",
+    "O13"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "失业与搜寻",
+    "移民与流动",
+    "家庭与生育",
+    "工会与制度"
+   ],
+   "methods": [
+    "理论模型"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。"
+  },
+  {
+   "id": "nberw35971",
+   "title": "Coase Meets Negishi: Property Rights, Welfare Weights, and Distributional Consequences in Climate Economics",
+   "authors": [
+    "Simon F. Lang",
+    "Matthew D. Gordon",
+    "Matthew J. Kotchen"
+   ],
+   "date": "2026-11-02",
+   "dateNote": "NBER WP w35971",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261102",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35971",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35971/w35971.pdf",
+   "abstract": "We develop a property-rights based approach for defining welfare weights in economic models of climate change. Whether there is a \"right to pollute\" or a \"right to no pollution\" is increasingly contested in legislatures, courts, and international climate negotiations. We show how these notions of property rights can provide the basis for \"Coasean welfare weights\" that are applicable in multilateral public goods setti",
+   "matchReason": "标题关键词: welfare",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "H41",
+    "Q50"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "健康与劳动",
+    "贫困与社保",
+    "环境与气候"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦社会救助、气候等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw35966",
+   "title": "Public R&D and the Automation of Manufacturing: Evidence from the Space Race",
+   "authors": [
+    "Apoorva Babbar",
+    "Shawn Kantor",
+    "Alexander Whalley",
+    "Jingyuan Zeng"
+   ],
+   "date": "2026-11-02",
+   "dateNote": "NBER WP w35966",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261102",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35966",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35966/w35966.pdf",
+   "abstract": "This paper examines how public research and development shaped the direction of technological change during the Cold War–era Space Race and its consequences for US manufacturing. While prior research has documented the effects of public R&D on innovation and economic growth, less is known about whether mission-oriented public investment directed innovation toward automation and how this affected labor markets. We exp",
+   "matchReason": "JEL J23/J24",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "H59",
+    "J23",
+    "J24",
+    "N62"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "AI 与就业",
+    "性别与歧视",
+    "科技与创新"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦自动化等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw35965",
+   "title": "Income Inequality and Intergenerational Mobility in Russia: Trends, Sources, and Measurement",
+   "authors": [
+    "Kristina Butaeva",
+    "Steven N. Durlauf",
+    "Dmitry Rudenko"
+   ],
+   "date": "2026-11-02",
+   "dateNote": "NBER WP w35965",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261102",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35965",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35965/w35965.pdf",
+   "abstract": "This chapter documents trends in income and inequality in Russia from the collapse of the Soviet Union through 2025, drawing on official statistics, the existing literature, and household survey microdata. It also reviews evidence on intergenerational mobility. While there is a consensus that inequality dramatically increased during the 1990s, its post-2000 trajectory is contested. Initial household survey studies us",
+   "matchReason": "标题关键词: income inequality",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "D31",
+    "I24",
+    "P20"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "工资与收入",
+    "移民与流动",
+    "家庭与生育",
+    "工会与制度"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "调查数据"
+   ],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。"
+  },
+  {
+   "id": "nberw35963",
+   "title": "Affirmative Action, Faculty Productivity and Caste Interactions: Evidence from Engineering Colleges in India",
+   "authors": [
+    "Robert W. Fairlie",
+    "Saurabh Khanna",
+    "Prashant Loyalka",
+    "Gagandeep S. Sachdeva"
+   ],
+   "date": "2026-11-02",
+   "dateNote": "NBER WP w35963",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261102",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35963",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35963/w35963.pdf",
+   "abstract": "Affirmative action programs are often criticized because of concerns that they result in lower worker productivity and efficiency losses. We study the relative productivity of workers benefiting from an aggressive affirmative action policy in a setting where hiring constraints are mandated upon employers and are typically likely to bind. In India, colleges are required to reserve approximately 50 percent of faculty h",
+   "matchReason": "JEL J15/J78",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "I23",
+    "I24",
+    "J15",
+    "J78"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "失业与搜寻",
+    "教育与技能",
+    "企业与雇佣",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦企业、生产率等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw35961",
+   "title": "Can Home Visits Re-Engage Chronically Absent Students? Evidence from the LEAP Program",
+   "authors": [
+    "Eric Brunner",
+    "Shangyue Jiang",
+    "Stephen Ross"
+   ],
+   "date": "2026-11-02",
+   "dateNote": "NBER WP w35961",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261102",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35961",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35961/w35961.pdf",
+   "abstract": "Beginning in the summer of 2021, the state of Connecticut launched the Learner Engagement and Attendance Program (LEAP) where home visits by school personnel were conducted with students identified as chronically absent from Connecticut’s 15 most disadvantaged school districts. Home visits were designed to connect students and their families directly with teachers to foster strong connections. We use student-level da",
+   "matchReason": "JEL J13",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "I21",
+    "J13"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "教育与技能"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦学生等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw35950",
+   "title": "Training Your Replacement: Worker Incentives and the Pace of Automation",
+   "authors": [
+    "Joshua S. Gans",
+    "Peter Landry"
+   ],
+   "date": "2026-10-26",
+   "dateNote": "NBER WP w35950",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261026",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35950",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35950/w35950.pdf",
+   "abstract": "Firms ask workers to train AI systems that will replace them. We model this with a worker who can shirk, cooperate with training, or obstruct training while maintaining productivity. Because training ends the job but only cooperation completes training, dismissal becomes a weaker penalty for shirking. The firm must raise the worker’s rent, and the worker gains from their replacement. AI can create jobs paying more th",
+   "matchReason": "JEL J24/J41",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "D86",
+    "J24",
+    "J41",
+    "M52"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "AI 与就业",
+    "教育与技能",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦自动化、培训等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw35949",
+   "title": "Generative AI, Managerial Expectations, and Economic Activity",
+   "authors": [
+    "Manish Jha",
+    "Jialin Qian",
+    "Michael Weber",
+    "Baozhong Yang"
+   ],
+   "date": "2026-10-26",
+   "dateNote": "NBER WP w35949",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261026",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35949",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35949/w35949.pdf",
+   "abstract": "Using generative AI, we extract managers’ economic expectations from over 120,000 corporate conference call transcripts. The resulting AI Economy Score predicts GDP growth, production, employment, and wages five or more quarters ahead, beyond survey forecasts and other existing measures. Industry- and firm-level scores capture sector- and firm-specific activity, and a composite of firm, industry, and macroeconomic ex",
+   "matchReason": "摘要关键词: employment/wage/wages",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "C81",
+    "D2",
+    "E2",
+    "E3"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "AI 与就业",
+    "工资与收入",
+    "失业与搜寻",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "预测 / 机器学习"
+   ],
+   "data": [
+    "调查数据"
+   ],
+   "note": "聚焦生成式 AI等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw35948",
+   "title": "fevc: Leave-Out Bias-Corrected Variance Decompositions in Stata",
+   "authors": [
+    "Johannes F. Schmieder"
+   ],
+   "date": "2026-10-26",
+   "dateNote": "NBER WP w35948",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261026",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35948",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35948/w35948.pdf",
+   "abstract": "Variance decompositions from regressions with worker and firm fixed effects are widely used to measure heterogeneity and sorting in linked data. Variances computed directly from estimated effects overstate heterogeneity because they include estimation noise, and the bias can be large when few workers move between firms. This article introduces fevc, a Stata command that implements the leave-out bias correction of Kli",
+   "matchReason": "JEL J31/J62",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "C13",
+    "C23",
+    "C55",
+    "J31"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "企业与雇佣"
+   ],
+   "methods": [
+    "面板 / 固定效应"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。"
+  },
+  {
+   "id": "nberw35946",
+   "title": "The Value of (Sub) Specialization: Evidence from Oncology",
+   "authors": [
+    "René Karadakic",
+    "David C. Chan Jr",
+    "Nancy L. Keating",
+    "Bruce E. Landon",
+    "Michael L. Barnett"
+   ],
+   "date": "2026-10-26",
+   "dateNote": "NBER WP w35946",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261026",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35946",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35946/w35946.pdf",
+   "abstract": "We estimate the returns to specialization in medical oncology, in which subspecialists focus on specific cancer types. Using 2.2 million Medicare chemotherapy episodes from 2008–2020, we instrument for subspecialist access with differential distance to cancer-type-specific subspecialists versus general oncologists. Access to a relevant subspecialist reduces three-year mortality by 4.5 percentage points (10 percent), ",
+   "matchReason": "JEL J24",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "I1",
+    "J24"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "家庭与生育",
+    "健康与劳动"
+   ],
+   "methods": [
+    "工具变量 IV"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。"
+  },
+  {
+   "id": "nberw35943",
+   "title": "Global Entrepreneurial Talent Flows: Widely Funded, Selectively Successful?",
+   "authors": [
+    "Paul A. Gompers",
+    "Henry Woo"
+   ],
+   "date": "2026-10-26",
+   "dateNote": "NBER WP w35943",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261026",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35943",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35943/w35943.pdf",
+   "abstract": "Immigrant founders of US venture-backed startups exit successfully more often than native founders. Does this hold worldwide? Using career histories for 913,226 founder-firm pairs in 213 countries (1990–2026), we compare founders who build abroad (expats) or return home after foreign experience (returnees) with comparable local founders in the same country. Both expats and returnees raise early funding more often glo",
+   "matchReason": "JEL J24/J61/J6",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "F22",
+    "G24",
+    "J24",
+    "J61"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "移民与流动",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦创业等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw35942",
+   "title": "Comparative Advantage and Economies of Scale under Uncertainty",
+   "authors": [
+    "Xiao Ma",
+    "Natalia Ramondo"
+   ],
+   "date": "2026-10-26",
+   "dateNote": "NBER WP w35942",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261026",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35942",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35942/w35942.pdf",
+   "abstract": "We study how regional specialization patterns and welfare are affected by uncertainty and economies of scale in an open economy. We use a spatial equilibrium model with sectoral economies of scale, aggregate uncertainty, and irreversible mobility decisions made by heterogenous workers. We analytically characterize how the interactions between comparative advantage, both of workers and firms, economies of scale, and u",
+   "matchReason": "摘要关键词: welfare/worker/workers",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "F1",
+    "F2"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "移民与流动",
+    "企业与雇佣",
+    "贫困与社保"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。"
+  },
+  {
+   "id": "nberw35941",
+   "title": "The Returns to Temporary Migration: Experimental Evidence from the H-2A Program",
+   "authors": [
+    "Melanie Morten",
+    "Beatriz Magaloni",
+    "Sebastián Cubillos",
+    "Alice Yiqian Wang"
+   ],
+   "date": "2026-10-26",
+   "dateNote": "NBER WP w35941",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261026",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35941",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35941/w35941.pdf",
+   "abstract": "In 2024, 315,000 H-2A temporary seasonal work visas were issued to agricultural workers in the US. The H-2A program is controversial: earnings are high, but critics argue that workers face poor working and living conditions and that families bear the costs of separation. We randomize H-2A seasonal visas for Mexican workers. During a single US season, migrants earn more than USD 16,000 and send 70% of these earnings t",
+   "matchReason": "JEL J43/J61",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "F22",
+    "F24",
+    "J43",
+    "J61"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "工资与收入",
+    "移民与流动",
+    "健康与劳动"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [],
+   "note": "聚焦人口流动等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw35940",
+   "title": "Sex and Subsistence: Income Effects on Risky Sexual Behavior and Partner Selection",
+   "authors": [
+    "Natalie Bau",
+    "Corinne Low",
+    "Bryce Millett Steinberg"
+   ],
+   "date": "2026-10-26",
+   "dateNote": "NBER WP w35940",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261026",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35940",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35940/w35940.pdf",
+   "abstract": "Whether to engage in sex and with whom are extremely consequential decisions for young women worldwide, and particularly in sub-Saharan Africa, where HIV rates are high and adolescent pregnancies are common. Yet little is known about the extent to which these decisions are financially motivated. We combine a randomized controlled trial of monthly cash assistance to female students at the University of Zambia with det",
+   "matchReason": "JEL J16",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "J16",
+    "O12"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "工资与收入",
+    "教育与技能",
+    "性别与歧视",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [],
+   "note": "聚焦选举等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw35939",
+   "title": "Gender Gaps: International Evidence on the Role of Family Policy",
+   "authors": [
+    "Francine D. Blau",
+    "Lawrence Kahn",
+    "Freddy Bachmann",
+    "Helen Burkhardt",
+    "Leonardo Peñaloza-Pacheco",
+    "David Titus"
+   ],
+   "date": "2026-10-26",
+   "dateNote": "NBER WP w35939",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261026",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35939",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35939/w35939.pdf",
+   "abstract": "We use Luxembourg Income Study and International Social Survey Programme microdata on 27 countries over the 1986-2019 period, augmented by policy and labor market information, to estimate the impact of family-friendly policies on gender gaps in employment, wages, earnings, and part-time work, as well as child penalties in employment and earnings. We find that longer duration of parental leave generally lowers gender ",
+   "matchReason": "JEL J16/J18/J21",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "J16",
+    "J18",
+    "J21",
+    "J31"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "工资与收入",
+    "失业与搜寻",
+    "性别与歧视",
+    "家庭与生育"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "调查数据"
+   ],
+   "note": "聚焦性别等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw35937",
+   "title": "Regional Variations and Productivity Puzzles in Health Care",
+   "authors": [
+    "Amy Finkelstein",
+    "Jonathan S. Skinner"
+   ],
+   "date": "2026-10-26",
+   "dateNote": "NBER WP w35937",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261026",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35937",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35937/w35937.pdf",
+   "abstract": "Health care utilization per capita varies widely across the United States, yet higher utilization areas have no better patient health. In the late 2000s, this pattern was widely interpreted as evidence that health care costs could be cut substantially without harming patients, which in turn shaped the 2010 Affordable Care Act. We describe how our understanding has since evolved, emphasizing three points. First, new e",
+   "matchReason": "标题关键词: productivity",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "D24",
+    "I11"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "健康与劳动",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦健康、生产率等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw35936",
+   "title": "Representation, Innovation, and Product Adoption",
+   "authors": [
+    "Jennifer L. Kao",
+    "Tamar Oostrom"
+   ],
+   "date": "2026-10-26",
+   "dateNote": "NBER WP w35936",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261026",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35936",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35936/w35936.pdf",
+   "abstract": "During research and development, firms must decide which types of individuals to engage in developing and testing their products. We investigate how lowering the cost of including one group shapes its representation, subsequent innovation, and product adoption. In 2000, Medicare expanded coverage of clinical trial costs for elderly trial participants, a historically underrepresented group in drug development. This po",
+   "matchReason": "JEL J14",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "I14",
+    "I18",
+    "J14",
+    "O31"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "养老金与退休",
+    "企业与雇佣",
+    "科技与创新"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦创新等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw35935",
+   "title": "Implications of Policy Interventions on Eliminating Gender Gaps",
+   "authors": [
+    "Carla Varona Cervantes",
+    "Russell Cooper"
+   ],
+   "date": "2026-10-26",
+   "dateNote": "NBER WP w35935",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261026",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35935",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35935/w35935.pdf",
+   "abstract": "This paper studies policy interventions intended to eliminate gender differences in labor market outcomes, principally wages. Because gender is an individual attribute rather than a manipulable treatment, the ideal experiment of randomly assigning gender to evaluate its effects is infeasible. Policies that remove gender labels from the employment process are the closest feasible counterpart. We quantify both the inte",
+   "matchReason": "标题关键词: gender gap",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "E24",
+    "I26"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "工资与收入",
+    "失业与搜寻",
+    "性别与歧视",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [],
+   "note": "聚焦性别等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw35934",
+   "title": "Tax Productivity and Economic Development: A Quantitative Macroeconomic Analysis",
+   "authors": [
+    "Radhika Goyal",
+    "Anders Jensen",
+    "David Lagakos",
+    "Abdoulaye Ndiaye",
+    "Yuntian Zhao"
+   ],
+   "date": "2026-10-26",
+   "dateNote": "NBER WP w35934",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261026",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35934",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35934/w35934.pdf",
+   "abstract": "This paper examines the role of government capacity to collect taxes in driving economic development. We first draw on a new macro-historical database to document that tax collections relative to tax administration expenditures rise sharply with GDP per capita. We then interpret this finding in a neoclassical growth model with a tax administration sector in which labor inputs are required to raise tax revenues. Count",
+   "matchReason": "标题关键词: productivity",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "E6",
+    "O11"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "企业与雇佣",
+    "政治与公共政策",
+    "宏观经济"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦生产率、税收等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw35933",
+   "title": "Losing Their Religion",
+   "authors": [
+    "Richard Murphy",
+    "Shqiponja Telhaj"
+   ],
+   "date": "2026-10-26",
+   "dateNote": "NBER WP w35933",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261026",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35933",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35933/w35933.pdf",
+   "abstract": "This paper studies whether governments can change social norms that constrain women’s education and work, and through which mechanism. Albania’s 1967 religion ban, which created the world’s first atheist state, provides an extreme natural experiment: religious practice was outlawed nationwide, but a 1948 classification of historic monuments determined which religious buildings remained standing. We find larger increa",
+   "matchReason": "JEL J16",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "J16",
+    "N34",
+    "Z12",
+    "Z13"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "教育与技能",
+    "性别与歧视"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。"
+  },
+  {
+   "id": "nberw35931",
+   "title": "We Just Created More Than 1,000 Synthetic Controls To Study California's $20 Fast Food Minimum Wage",
+   "authors": [
+    "Jeffrey Clemens",
+    "Olivia Edwards",
+    "Jonathan Meer",
+    "Joshua D. Nguyen"
+   ],
+   "date": "2026-10-26",
+   "dateNote": "NBER WP w35931",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261026",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35931",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35931/w35931.pdf",
+   "abstract": "Synthetic control methods hold the promise of identifying a credible counterfactual by closely reproducing pretreatment outcome paths. Their reliability, however, depends in part on how effectively they constrain researchers’ less-visible degrees of freedom. We explore these methods’ sensitivity by constructing 1440 plausibly defensible specifications to estimate the employment effect of California’s $20 fast-food mi",
+   "matchReason": "JEL J23/J38",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "C10",
+    "J23",
+    "J38"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "最低工资",
+    "工资与收入",
+    "失业与搜寻"
+   ],
+   "methods": [
+    "合成控制"
+   ],
+   "data": [],
+   "note": "聚焦最低工资、工资等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw35930",
+   "title": "College Success: Understanding the Roles of Financial Aid, Loans, Preparation, and Incentives",
+   "authors": [
+    "Douglas N. Harris",
+    "Christopher R. Taber",
+    "Yu (Alan) Yang"
+   ],
+   "date": "2026-10-26",
+   "dateNote": "NBER WP w35930",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261026",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35930",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35930/w35930.pdf",
+   "abstract": "Over the past four decades, the earnings gap between college graduates and non-graduates has widened substantially, prompting interest in policies aimed at promoting higher education among low-income students. A key challenge for these policies is the high college dropout rate. This paper develops a dynamic model of college enrollment and completion with rich individual heterogeneity to assess how various factors inf",
+   "matchReason": "JEL J24",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "I21",
+    "I22",
+    "J24"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "工资与收入",
+    "教育与技能"
+   ],
+   "methods": [
+    "结构模型",
+    "理论模型"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。"
+  },
+  {
+   "id": "nberw35929",
+   "title": "The Occupational Ladder: Implications for Life-Cycle Wage Dynamics",
+   "authors": [
+    "Henry E. Siu",
+    "Kelly Foley",
+    "Guido Matias Cortes"
+   ],
+   "date": "2026-10-26",
+   "dateNote": "NBER WP w35929",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261026",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35929",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35929/w35929.pdf",
+   "abstract": "Some occupations pay higher wages than others, even conditional on worker characteristics, implying that occupations can be ranked on a ladder. We develop a simple decomposition to study the role this occupational ladder plays in average wage growth and in the fanning out of wages over the life cycle. We present three main findings. First, the distribution of employment shifts towards higher-paying occupations as wor",
+   "matchReason": "JEL J24",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "E24",
+    "J24"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "工资与收入",
+    "失业与搜寻"
+   ],
+   "methods": [
+    "结构模型"
+   ],
+   "data": [],
+   "note": "聚焦工资等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw35923",
+   "title": "Staying Connected: Experimental Effects of Coach-Delivered Text Messages in an Adult High School",
+   "authors": [
+    "Alberto Ortega",
+    "Pietro Pellerito",
+    "Patrick S. Turner"
+   ],
+   "date": "2026-10-19",
+   "dateNote": "NBER WP w35923",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261019",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35923",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35923/w35923.pdf",
+   "abstract": "More than 23 million adults in the United States lack a high school diploma, and most who return to school drop out before graduating. We evaluate a randomized intervention of adult high school students in which coaches delivered text messages that encouraged persistence. We find that assignment to treatment increased graduation by 4.9 percentage points, and the effect of message receipt among compliers is 9.3 percen",
+   "matchReason": "JEL J24",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "C93",
+    "D91",
+    "I21",
+    "I26"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "教育与技能",
+    "健康与劳动"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。"
+  },
+  {
+   "id": "nberw35921",
+   "title": "Understanding Migration Responses to Local Shocks",
+   "authors": [
+    "Kirill Borusyak",
+    "Rafael Dix-Carneiro",
+    "Brian K. Kovak"
+   ],
+   "date": "2026-10-19",
+   "dateNote": "NBER WP w35921",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261019",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35921",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35921/w35921.pdf",
+   "abstract": "A commonly used migration regression relates population changes to local labor demand shocks, often yielding small or statistically insignificant coefficients despite sizable effects on labor market outcomes. We argue that such findings need not imply that mobility is unresponsive to local economic conditions. Rather, conventional migration regressions can be biased, as they do not reflect how workers choose among co",
+   "matchReason": "JEL J61",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "C21",
+    "F16",
+    "J61",
+    "R23"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "移民与流动"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦人口流动等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw35920",
+   "title": "The Role of Organization in Firm-Sponsored Training",
+   "authors": [
+    "David J. Deming",
+    "Raffaella Sadun",
+    "Christopher T. Stanton"
+   ],
+   "date": "2026-10-19",
+   "dateNote": "NBER WP w35920",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261019",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35920",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35920/w35920.pdf",
+   "abstract": "Some firms are more likely than others to invest in workers’ skills. We document this phenomenon and discuss its implications in light of models of firm-sponsored skills training. The data show that better managed firms, even in the same industries and labor markets, are more likely to train, while training clusters around either managerial or frontline worker development. We argue that organizational differences pro",
+   "matchReason": "JEL J2/J24",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "J2",
+    "J24",
+    "M5",
+    "M51"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "教育与技能",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦企业、培训等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw35919",
+   "title": "Venture Capital and Customer Capital",
+   "authors": [
+    "Martin Aragoneses",
+    "Young Soo Jang",
+    "Amir Sufi"
+   ],
+   "date": "2026-10-19",
+   "dateNote": "NBER WP w35919",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261019",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35919",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35919/w35919.pdf",
+   "abstract": "Venture capital specializes in the financing of customer capital intensive firms—firms with higher sales and marketing expense to revenue ratios, a higher wage bill for sales and marketing employees, and a higher tendency to apply for trademarks—and they do so more than other financial intermediaries. Venture capitalists target high customer capital industries with low knowledge capital but avoid high knowledge capit",
+   "matchReason": "摘要关键词: employee/employees/wage",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "G2",
+    "G24",
+    "G3",
+    "G32"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "工资与收入",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。"
+  },
+  {
+   "id": "nberw35917",
+   "title": "The Effects of a Shorter Workweek on Employment, Output, and Productivity",
+   "authors": [
+    "Pauline Carry",
+    "Claire Montialoux",
+    "Elio Nimier-David",
+    "Alexandra Roulet",
+    "Nina Roussille"
+   ],
+   "date": "2026-10-19",
+   "dateNote": "NBER WP w35917",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261019",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35917",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35917/w35917.pdf",
+   "abstract": "Do workweek reductions create jobs and raise productivity, as intended by policymakers? In 2000, France cut the standard workweek from 39 to 35 hours at constant monthly pay and paired the reduction with employer payroll tax cuts. We combine matched employer–employee, balance-sheet, and survey data to study the effects on workers, firms, and local labor markets. We first exploit the staggered implementation by firm s",
+   "matchReason": "JEL J08/J22/J23",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "J08",
+    "J22",
+    "J23",
+    "J38"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "工资与收入",
+    "失业与搜寻",
+    "企业与雇佣",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "欧洲数据",
+    "调查数据"
+   ],
+   "note": "聚焦生产率等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw35915",
+   "title": "Transportation as a Barrier to Education Access: Evidence from Chicago Public Schools",
+   "authors": [
+    "Cecilia H. Moreira",
+    "Steven L. Puller",
+    "Ini Umosen"
+   ],
+   "date": "2026-10-19",
+   "dateNote": "NBER WP w35915",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261019",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35915",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35915/w35915.pdf",
+   "abstract": "School choice can weaken the link between residential neighborhood and educational opportunity only if students can reach the schools available to them. We study school choice in Chicago, where high schoolers can choose among schools throughout the city but generally rely on public transit, making the structure of the transit network a key determinant of opportunity. Using student-level rankings and public transit tr",
+   "matchReason": "标题关键词: education",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "I21",
+    "I24",
+    "R4"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "教育与技能"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦教育等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw35903",
+   "title": "From Politics to Process: Evidence from Progressive Era Naturalizations",
+   "authors": [
+    "Abhay Aneja",
+    "Guo Xu"
+   ],
+   "date": "2026-10-19",
+   "dateNote": "NBER WP w35903",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261019",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35903",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35903/w35903.pdf",
+   "abstract": "States that delegate governance to local officials face a trade-off between the benefits of local knowledge and the costs of biased administrators. Can imposing federal standards discipline bias and improve uniformity? We study this question by examining the introduction of federal standards to apply for citizenship under the 1906 Naturalization Act. Using newly-digitized census records covering over five million imm",
+   "matchReason": "JEL J15",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "H1",
+    "H7",
+    "J15",
+    "N41"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "劳动市场综合"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。"
+  },
+  {
+   "id": "nberw35901",
+   "title": "Modeling and Evaluating the Labor Market and Fiscal Effects of Immigration",
+   "authors": [
+    "Michele Battisti",
+    "Giovanni Peri",
+    "Eleonora Romano"
+   ],
+   "date": "2026-10-19",
+   "dateNote": "NBER WP w35901",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261019",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35901",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35901/w35901.pdf",
+   "abstract": "Immigration affects natives through both labor markets and public budgets, yet these channels are usually studied separately. We combine them in a general-equilibrium model with search-and-matching frictions, skill-specific progressive labor taxes, capital taxation and public goods, calibrated to 17 OECD countries over 2015-2019. The welfare effect on natives of a one-percentage-point increase in immigrant inflows va",
+   "matchReason": "JEL J61",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "E24",
+    "F22",
+    "H20",
+    "J61"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "失业与搜寻",
+    "移民与流动",
+    "教育与技能",
+    "贫困与社保"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦移民、人口流动等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw35900",
+   "title": "Foreign Giants' Broad Shoulders: The Causal Effect of Foreign Ideas on U.S. Innovation",
+   "authors": [
+    "Tarek Alexander Hassan",
+    "Aakash Kalyani",
+    "Juan Cruz Lopez Del Valle"
+   ],
+   "date": "2026-10-19",
+   "dateNote": "NBER WP w35900",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261019",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35900",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35900/w35900.pdf",
+   "abstract": "We study the role of foreign ideas in U.S. innovation by constructing a directed “genealogy” of technologies from the full text of 13 million patents filed between 1887 and 2024. By tracing which earlier technologies appear in the founding patents of new ones, we recover a large-scale input–output network of technological recombination that identifies the foreign technologies that serve as inputs into innovation in t",
+   "matchReason": "JEL J15",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "F22",
+    "J15",
+    "O31",
+    "O33"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "科技与创新"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦创新等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw35896",
+   "title": "When Cash Flows Turn Negative: Liquidity-Driven Selling by Pension Funds",
+   "authors": [
+    "Aleksandar Andonov",
+    "Kristy A. E. Jansen",
+    "Joshua Rauh"
+   ],
+   "date": "2026-10-12",
+   "dateNote": "NBER WP w35896",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261012",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35896",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35896/w35896.pdf",
+   "abstract": "Pension funds are long-horizon investors with predictable liability structures. As such, they are often perceived as investors who can provide liquidity and stabilize markets. However, pension funds increasingly face negative operating cash flows as benefit payments exceed contributions. Using aggregate data on U.S. public pension funds combined with granular holdings obtained through public records requests, we docu",
+   "matchReason": "标题关键词: pension",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "G11",
+    "G23"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "养老金与退休"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦养老金等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw35894",
+   "title": "Estimating the Impact of Targeted Public Policies with Limited Data",
+   "authors": [
+    "Kelly M. Jones",
+    "Mayra Pineda-Torres"
+   ],
+   "date": "2026-10-12",
+   "dateNote": "NBER WP w35894",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261012",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35894",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35894/w35894.pdf",
+   "abstract": "Many public policies aim to support (or change the behavior of) a specific, targeted sub-group of the population. To measure the causal impacts of such policies, social scientists use quasi-experimental methods of policy evaluation, but are often hampered by data availability issues, especially regarding targeted populations, who are often disadvantaged and/or vulnerable. We use power calculations to quantify the cha",
+   "matchReason": "JEL J13",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "C12",
+    "C18",
+    "I18",
+    "J13"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "健康与劳动",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。"
+  },
+  {
+   "id": "nberw35893",
+   "title": "Affirmative Action in Centralized College Admissions Systems",
+   "authors": [
+    "Nano Barahona",
+    "Cauê Dobbin",
+    "Sebastián Otero"
+   ],
+   "date": "2026-10-12",
+   "dateNote": "NBER WP w35893",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261012",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35893",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35893/w35893.pdf",
+   "abstract": "We study the consequences of affirmative action in college admissions. We develop an empirical framework that distinguishes the effects on marginally benefited and displaced students from the overall effects of the policy. The overall effects include equilibrium reallocations as benefited students leave seats that others fill and displaced students take seats elsewhere, displacing others in turn. We apply this framew",
+   "matchReason": "JEL J15",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "D47",
+    "I23",
+    "I24",
+    "I28"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "教育与技能",
+    "企业与雇佣",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "理论模型"
+   ],
+   "data": [],
+   "note": "聚焦企业等劳动经济学议题，具体识别策略与结论见原文。"
+  },
+  {
+   "id": "nberw35891",
+   "title": "Measurement Error in Self-Reported Data on Stigmatized Behavior: Experimental Evidence on Intimate Partner Violence",
+   "authors": [
+    "Jorge M. Agüero",
+    "Ursula T. Aldana",
+    "Erica M. Field",
+    "Veronica Frisancho",
+    "Ignacio Rodriguez Hurtado",
+    "Javier Romero"
+   ],
+   "date": "2026-10-12",
+   "dateNote": "NBER WP w35891",
+   "dateBasis": "NBER 官方发布日期",
+   "sortKey": "20261012",
+   "source": "NBER Working Papers",
+   "sourceType": "工作论文",
+   "url": "https://www.nber.org/papers/w35891",
+   "pdf": "https://www.nber.org/system/files/working_papers/w35891/w35891.pdf",
+   "abstract": "Error in the measurement of key development outcomes affects our understanding of socioeconomic phenomena and their policy implications. This paper focuses on measuring intimate partner violence (IPV), a public health issue affecting women globally. We introduce a novel, privacy-enhancing data collection method using a ballot, comparing it to standard survey techniques in which responses are not kept private from enu",
+   "matchReason": "JEL J12/J16",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "firstSeen": "2026-12-25",
+   "jel": [
+    "C81",
+    "C83",
+    "J12",
+    "J16"
+   ],
+   "jelSource": "RePEc 原文 JEL",
+   "topics": [
+    "性别与歧视",
+    "健康与劳动",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [
+    "调查数据"
+   ],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。"
+  },
+  {
+   "id": "iza19205",
+   "title": "When Poverty Predictions Fail: A Validation of Survey-to-Survey Imputation Methods",
+   "authors": [
+    "Ham Gonzalez, Andres",
+    "Stemmler, Henry",
+    "Corral, Paul",
+    "Lucchetti, Leonardo",
+    "Lanjouw, P.F."
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19205",
+   "sortKey": 19205,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19205.html",
+   "pdf": "https://docs.iza.org/dp19205.pdf",
+   "jel": [
+    "C18",
+    "C30",
+    "C50",
+    "I32"
+   ],
+   "topics": [
+    "家庭与生育",
+    "贫困与社保",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "预测 / 机器学习"
+   ],
+   "data": [
+    "调查数据"
+   ],
+   "abstract": "We evaluate how well survey-to-survey (S2S) imputation predicts poverty, using annual household surveys from Peru for 2012--2022. Comparing a wide range of model-selection and imputation methods, we find that S2S is highly accurate in stable years but fails during COVID-19, predicting stagnant or falling poverty when poverty increased. Decompositions show that these failures stem from shifts in the relationship betwe",
+   "note": "聚焦贫困等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "标题关键词: poverty",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19204",
+   "title": "Changing Demography by Changing Democracy: Welfare and Fertility under Proxy Voting for Children",
+   "authors": [
+    "Boffa, Federico",
+    "Reggiani, Tommaso",
+    "Rizzolli, Matteo",
+    "Trombetta, Federico"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19204",
+   "sortKey": 19204,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19204.html",
+   "pdf": "https://docs.iza.org/dp19204.pdf",
+   "jel": [
+    "H31",
+    "H52",
+    "H63",
+    "I25"
+   ],
+   "topics": [
+    "家庭与生育",
+    "贫困与社保",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "abstract": "Proxy voting on behalf of children (also known as Demeny voting) has been proposed as a measure to counteract demographic decline in low-fertility countries. We study the effects of Demeny voting on fertility and budget allocation in the context of a probabilistic voting model. Citizens can vote to allocate the budget between either the production of a public good that results in immediate benefits for the present ge",
+   "note": "聚焦生育、社会救助等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J13/J18",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19203",
+   "title": "The Recovery in Business Activity from the COVID Recession and the Paycheck Protection Program",
+   "authors": [
+    "Fairlie, Robert"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19203",
+   "sortKey": 19203,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19203.html",
+   "pdf": "https://docs.iza.org/dp19203.pdf",
+   "jel": [
+    "L26",
+    "J15"
+   ],
+   "topics": [
+    "宏观经济"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "美国 CPS / PSID",
+    "调查数据"
+   ],
+   "abstract": "The pandemic caused one of the most tumultuous economic periods in history. Using microdata from the Current Population Survey (CPS) and data from the U.S. Census Bureau and SBA, I examine trends in business activity from the COVID-induced recession to several years into the economic recovery. Business activity dropped substantially in April 2020 but then started an immediate partial recovery in the next few months. ",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J15",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19202",
+   "title": "Measuring the Short-Run Labour Market Impacts of the COVID-19 Pandemic in the EU",
+   "authors": [
+    "McGuinness, Seamus",
+    "Staffa, Elisa",
+    "Redmond, Paul"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19202",
+   "sortKey": 19202,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19202.html",
+   "pdf": "https://docs.iza.org/dp19202.pdf",
+   "jel": [
+    "J28",
+    "J31",
+    "J58"
+   ],
+   "topics": [
+    "工资与收入",
+    "失业与搜寻"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "abstract": "This paper investigates the short run impacts on a series of labour market outcomes for employees who either lost their jobs, experienced reduced hours or were siloed during the pandemic. We find that approximately two-thirds of workers in the EU were not affected in terms of job loss, reduced hours or being siloed. We find statistically significant short-run impacts on earnings, job satisfaction and fear of job loss",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J28/J31/J58",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19200",
+   "title": "Wage Risk Sharing and Individual Consumption Dynamics",
+   "authors": [
+    "Belloc, Ignacio",
+    "Molina, José Alberto",
+    "Velilla, Jorge"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19200",
+   "sortKey": 19200,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19200.html",
+   "pdf": "https://docs.iza.org/dp19200.pdf",
+   "jel": [
+    "D13",
+    "D15",
+    "E21",
+    "J12"
+   ],
+   "topics": [
+    "工资与收入",
+    "家庭与生育"
+   ],
+   "methods": [
+    "结构模型",
+    "理论模型"
+   ],
+   "data": [],
+   "abstract": "Individuals face substantial idiosyncratic risk over the life-cycle, and the household is an important source of informal insurance. This paper studies how the allocation of consumption between spouses responds to wage risk. We use a dynamic collective model of private and public consumption with limited commitment. In this setting, wage shocks can shift bargaining power within the household, and these shifts persist",
+   "note": "聚焦工资等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J12",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19199",
+   "title": "Which Children Have the Resources to Use a Text-Based AI Tutor at Home? A Research Note",
+   "authors": [
+    "Dang, Hai-Anh",
+    "Behrman, Jere"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19199",
+   "sortKey": 19199,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19199.html",
+   "pdf": "https://docs.iza.org/dp19199.pdf",
+   "jel": [
+    "I21",
+    "I24",
+    "J13",
+    "O15"
+   ],
+   "topics": [
+    "教育与技能",
+    "家庭与生育"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "调查数据"
+   ],
+   "abstract": "How many children have the resources and reading skills to use a text tutor independently? In this research note, we link household device and internet access to each child's reading assessment and a language-model benchmark. Across 26 Multiple Indicator Cluster Surveys (2017–2023) in 23 African and Asian countries, a median of 23% of assessed children aged 7–14 lived with a connected device, and 7% also demonstrated",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J13",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19195",
+   "title": "How Capital Can Increase the Efficiency of Production",
+   "authors": [
+    "Brimble, Paul",
+    "Garlick, Robert",
+    "Orkin, Kate"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19195",
+   "sortKey": 19195,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19195.html",
+   "pdf": "https://docs.iza.org/dp19195.pdf",
+   "jel": [
+    "D13",
+    "J43",
+    "O12",
+    "O16"
+   ],
+   "topics": [
+    "家庭与生育",
+    "健康与劳动",
+    "企业与雇佣",
+    "贫困与社保"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [],
+   "abstract": "We experimentally study the interaction between two canonical barriers to economic development: limited capital and market frictions. In rural Kenya, market frictions distort households’ production and consumption decisions. Large unconditional cash transfers allow households to alleviate these distortions, raise capital use and capital intensity, raise labour productivity and labour supply, and ultimately increase t",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J43",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19194",
+   "title": "Carbon Pricing and Gender Inequality: Distributional and Welfare Effects in Europe",
+   "authors": [
+    "Garrido-Perez, Alicia",
+    "Sologon, Denisa",
+    "Maier, Sofia"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19194",
+   "sortKey": 19194,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19194.html",
+   "pdf": "https://docs.iza.org/dp19194.pdf",
+   "jel": [
+    "D12",
+    "D31",
+    "E31",
+    "H23"
+   ],
+   "topics": [
+    "性别与歧视",
+    "家庭与生育",
+    "工会与制度",
+    "贫困与社保"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "欧洲数据"
+   ],
+   "abstract": "Carbon pricing is central to European climate policy, yet its distributional and welfare effects remain understudied, particularly regarding gender inequality. This paper examines gender gaps in household carbon footprints and carbon tax incidence across six European Union countries. Using Green EUROMOD, we simulate carbon pricing on household heating and transport fuels, in line with the second EU Emissions Trading ",
+   "note": "聚焦性别、社会救助等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J16",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19188",
+   "title": "Do Physical Characteristics Influence How People Evaluate Non-Physical Traits? Evidence from the Excess Body Weight Penalty in the Online Dating Market",
+   "authors": [
+    "Churchill, Brandyn"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19188",
+   "sortKey": 19188,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19188.html",
+   "pdf": "https://docs.iza.org/dp19188.pdf",
+   "jel": [
+    "J12",
+    "J16",
+    "C90"
+   ],
+   "topics": [
+    "健康与劳动"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [
+    "调查数据"
+   ],
+   "abstract": "I use two online survey experiments to test whether physical characteristics affect how people evaluate non-physical traits. I find that participants scored dating profiles displaying overweight/obese photos 17% lower than profiles displaying healthy-weight photos. This penalty was driven by a reduction in the scores assigned to both the photos and the same profile text; participants who viewed heavier photos perceiv",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J12/J16",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19187",
+   "title": "The Heat We Carry: In-Utero Temperature Exposure and Later-Life Mortality",
+   "authors": [
+    "Noghanibehambari, Hamid",
+    "Fletcher, Jason"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19187",
+   "sortKey": 19187,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19187.html",
+   "pdf": "https://docs.iza.org/dp19187.pdf",
+   "jel": [
+    "I18",
+    "Q51",
+    "Q54",
+    "J13"
+   ],
+   "topics": [
+    "健康与劳动",
+    "养老金与退休",
+    "环境与气候"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "abstract": "We study the long-run effects of prenatal temperature exposure on later-life longevity. We link Social Security mortality records to historical Census data for U.S. birth cohorts from 1900 to 1940. A one-standard-deviation increase in mean in-utero maximum temperature, equivalent to approximately 8.9°F, is associated with 0.8 fewer months of life, with the largest effect concentrated in the first trimester. The estim",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J13",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19186",
+   "title": "Training Contracts and Local Labour Markets: The Advantage of Agglomeration Economies",
+   "authors": [
+    "Sonedda, Daniela",
+    "Berton, Fabio",
+    "Passerini, Filippo"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19186",
+   "sortKey": 19186,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19186.html",
+   "pdf": "https://docs.iza.org/dp19186.pdf",
+   "jel": [
+    "J24",
+    "J23",
+    "J21",
+    "R23"
+   ],
+   "topics": [
+    "失业与搜寻",
+    "教育与技能",
+    "平台与零工",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "行政数据"
+   ],
+   "abstract": "We examine how agglomeration economies shape the hiring effects of training-based labour market policies. The 2012 Italian Fornero Reform strengthened firms’ incentives to hire under training contracts, which are available only to workers under 30. Exploiting this age-eligibility cutoff, we implement a difference-in-discontinuity design using administrative data from Piedmont. We find pronounced spatial heterogeneity",
+   "note": "聚焦培训、合同等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J24/J23/J21",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19185",
+   "title": "Mental Health and Socio-Emotional Learning in Secondary Schools: Evidence from a Cluster-Randomized Trial",
+   "authors": [
+    "Blaquez Cuesta, Maite",
+    "Herrarte Sanchez, Ainhoa",
+    "Moro Egido, Ana",
+    "Zucchelli, Eugenio"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19185",
+   "sortKey": 19185,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19185.html",
+   "pdf": "https://docs.iza.org/dp19185.pdf",
+   "jel": [
+    "I12",
+    "I21",
+    "C93",
+    "J13"
+   ],
+   "topics": [
+    "教育与技能",
+    "健康与劳动"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [
+    "调查数据"
+   ],
+   "abstract": "We implement and evaluate a universal classroom-based socio-emotional learning and mental-health literacy program for early adolescents in the City of Madrid, Spain. We conduct a cluster-randomized controlled trial in which classrooms are randomly assigned to the intervention or control group. Using student surveys covering mental health, socio-emotional outcomes and school experiences, together with matched administ",
+   "note": "聚焦健康等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J13",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19183",
+   "title": "AI and the Boundary of the Firm: Evidence from Radiology",
+   "authors": [
+    "Francesconi, Marco",
+    "Xia, Xiaoyu"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19183",
+   "sortKey": 19183,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19183.html",
+   "pdf": "https://docs.iza.org/dp19183.pdf",
+   "jel": [
+    "J23",
+    "L22",
+    "L24",
+    "O33"
+   ],
+   "topics": [
+    "AI 与就业",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "欧洲数据"
+   ],
+   "abstract": "Artificial intelligence (AI) may transform labor markets not only by changing workers' tasks but also by reorganizing production. We study radiology, where AI has spread rapidly without increasing interpretations per radiologist. In our model, AI facilitates outsourcing by letting hospitals verify the quality of remotely supplied interpretations. Using US Medicare data for 2013--2024, we document declining local radi",
+   "note": "聚焦企业等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J23",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19182",
+   "title": "School Psychologists, Teachers, and School Violence: Experimental Evidence at Scale from Peru",
+   "authors": [
+    "Enriquez, Jonathan",
+    "Majerowicz, Stephanie",
+    "Van Effenterre, Clémentine",
+    "Zarate, Roman"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19182",
+   "sortKey": 19182,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19182.html",
+   "pdf": "https://docs.iza.org/dp19182.pdf",
+   "jel": [
+    "C93",
+    "I28",
+    "J45",
+    "O15"
+   ],
+   "topics": [
+    "教育与技能",
+    "性别与歧视",
+    "健康与劳动"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [],
+   "abstract": "Many countries hire specialized staff to prevent school violence, but there is little experimental evidence on these hires, and at scale their effects may depend on how existing teachers respond. We study a government program in Peru that randomly assigned full-time school psychologists to 466 of 966 large public schools with high levels of violence, covering a fifth of public school enrollment. We trace its effects ",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J45",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19181",
+   "title": "Taxing Bachelors: Marriage Market Incentives and Household Specialization",
+   "authors": [
+    "Rubolino, Enrico"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19181",
+   "sortKey": 19181,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19181.html",
+   "pdf": "https://docs.iza.org/dp19181.pdf",
+   "jel": [
+    "J12",
+    "D13",
+    "H31"
+   ],
+   "topics": [
+    "性别与歧视",
+    "家庭与生育",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "调查数据"
+   ],
+   "abstract": "This paper shows that a gender-specific tax on singlehood shaped couple formation and household specialization. I study Fascist Italy’s bachelor tax (1927–1943), combining 585,000 digitized marriage certificates and surveys collected decades later. Exploiting age-based eligibility, I find narrower age gaps and greater surname similarity among couples formed under the tax. In these households, wives did a smaller shar",
+   "note": "聚焦税收等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J12",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19180",
+   "title": "When Non-Natives Compete for Top Schools: Displacement and Attainment in Primary Education",
+   "authors": [
+    "Facchetti, Elisa",
+    "Fasani, Francesco",
+    "Pasini, Elisabetta",
+    "Petrongolo, Barbara"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19180",
+   "sortKey": 19180,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19180.html",
+   "pdf": "https://docs.iza.org/dp19180.pdf",
+   "jel": [
+    "I21",
+    "I24",
+    "F22"
+   ],
+   "topics": [
+    "移民与流动",
+    "教育与技能"
+   ],
+   "methods": [
+    "工具变量 IV"
+   ],
+   "data": [
+    "欧洲数据"
+   ],
+   "abstract": "We study how migration-induced demand shocks affect natives' access to public schools by examining competition for primary-school places in England after the 2004 EU enlargement. The post-enlargement inflow was large and concentrated among Polish migrants, who were disproportionately likely to satisfy faith-based admissions criteria, intensifying competition for high-performing public Catholic schools. We instrument ",
+   "note": "聚焦教育等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "标题关键词: education",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19179",
+   "title": "Performance-Feedback",
+   "authors": [
+    "Benoît, Jean-Pierre",
+    "Perry, Ashley",
+    "Reuben, Ernesto"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19179",
+   "sortKey": 19179,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19179.html",
+   "pdf": "https://docs.iza.org/dp19179.pdf",
+   "jel": [
+    "D83",
+    "D91",
+    "J16",
+    "D23"
+   ],
+   "topics": [
+    "健康与劳动"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [],
+   "abstract": "Feedback plays a critical role in shaping beliefs, guiding decisions, and improving performance. We conduct an online experiment to study the nature and effectiveness of qualitative feedback. Although qualitative feedback is widely used, it has received little attention in experimental economics, where the primary focus has been on quantitative feedback. We find that subjects interpret the open-ended qualitative feed",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J16",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19177",
+   "title": "Willingness to Compete in Childhood, School Preferences, and Job Aspirations",
+   "authors": [
+    "Reuben, Ernesto",
+    "Tsiulya, Alena"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19177",
+   "sortKey": 19177,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19177.html",
+   "pdf": "https://docs.iza.org/dp19177.pdf",
+   "jel": [
+    "D91",
+    "J24",
+    "I21",
+    "C93"
+   ],
+   "topics": [
+    "AI 与就业",
+    "教育与技能",
+    "家庭与生育"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [],
+   "abstract": "We study whether the willingness to compete is associated with children's school preferences and job aspirations long before they make any educational or occupational choices. In a classroom experiment with over 1,000 children aged 7 to 8, children chose whether to compete in an incentivized task and reported how much they like school and what job they want when they grow up. We characterize their aspired occupations",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J24",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19176",
+   "title": "How Wages Adjust to Expected and Realized Inflation",
+   "authors": [
+    "Buchheim, Lukas",
+    "Link, Sebastian",
+    "Möhrle, Sascha"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19176",
+   "sortKey": 19176,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19176.html",
+   "pdf": "https://docs.iza.org/dp19176.pdf",
+   "jel": [
+    "E24",
+    "E31",
+    "D84"
+   ],
+   "topics": [
+    "工资与收入",
+    "企业与雇佣",
+    "宏观经济"
+   ],
+   "methods": [
+    "面板 / 固定效应",
+    "理论模型"
+   ],
+   "data": [
+    "欧洲数据"
+   ],
+   "abstract": "We study how expected and realized inflation pass through into wages using a novel quarterly panel of German firms (2021–2026). For both expected and subsequently realized wage growth, forward- and backward-looking pass-through are low (0.1–0.2) and below theoretical benchmarks. Consistent with Taylor-type wage setting, medium-run inflation expectations do not affect wages. Pass-through operates primarily along the i",
+   "note": "聚焦工资、通胀等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "标题关键词: wage/wages",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19175",
+   "title": "The Third Birth: Native Fertility after the Syrian Refugee Influx",
+   "authors": [
+    "Kirdar, Murat",
+    "Oruc, Ikbal"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19175",
+   "sortKey": 19175,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19175.html",
+   "pdf": "https://docs.iza.org/dp19175.pdf",
+   "jel": [
+    "J13",
+    "J15",
+    "J22",
+    "J61"
+   ],
+   "topics": [
+    "移民与流动",
+    "性别与歧视",
+    "家庭与生育",
+    "健康与劳动"
+   ],
+   "methods": [
+    "工具变量 IV",
+    "面板 / 固定效应"
+   ],
+   "data": [
+    "调查数据"
+   ],
+   "abstract": "We ask whether, and at which birth, the arrival of 3.6 million Syrian refugees in Turkey changed native women's childbearing. Using birth histories from the 2013 and 2018 Turkey Demographic and Health Surveys, we estimate birth-transition hazards on a woman-by-year panel for 1987–2018, with a distance-based instrument for exposure. The twenty-five pre-inflow years pin down region- and language-specific trends. A 10-p",
+   "note": "聚焦生育等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J13/J15/J22",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19174",
+   "title": "Measuring and Decomposing the Gender Gap in Wage Negotiations: Evidence from Migrants in the Netherlands",
+   "authors": [
+    "van der Meijden, Mark",
+    "Giuliodori, Massimo",
+    "Muller, Paul",
+    "Timm, Lisa"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19174",
+   "sortKey": 19174,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19174.html",
+   "pdf": "https://docs.iza.org/dp19174.pdf",
+   "jel": [
+    "J16",
+    "J31",
+    "H31"
+   ],
+   "topics": [
+    "工资与收入",
+    "移民与流动",
+    "性别与歧视"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "行政数据"
+   ],
+   "abstract": "This paper studies whether gender differences in wage bargaining contribute to the gender wage gap. We exploit the expiration of the Dutch 30%-rule, which causes a sharp decline in net income for eligible migrant workers and creates a strong incentive to renegotiate pay within ongoing jobs. Using administrative data, we find that wages increase after expiration, but that the increase is significantly larger for men t",
+   "note": "聚焦性别、工资等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J16/J31",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19173",
+   "title": "Graded for Life? Evidence from Exam Score Cutoffs",
+   "authors": [
+    "Böckerman, Petri",
+    "Haapanen, Mika",
+    "Jepsen, Christopher",
+    "Karhunen, Hannu"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19173",
+   "sortKey": 19173,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19173.html",
+   "pdf": "https://docs.iza.org/dp19173.pdf",
+   "jel": [
+    "I21",
+    "I23",
+    "I26",
+    "J24"
+   ],
+   "topics": [
+    "工资与收入",
+    "教育与技能"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "行政数据"
+   ],
+   "abstract": "Using regression discontinuities at grade cutoffs in Finland’s high school exit examination, we estimate the long-run labor market effects of high-stakes grades. Linking over one million exam records to administrative registers, we follow students into their forties. Barely attaining a higher mathematics grade raises annual labor income at ages 38–42 by 2.5 percent, and the premium peaks around age 40. Effects are co",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J24",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19172",
+   "title": "Gender and Choice Restrictions: Behavior, Perceptions, and Evaluations",
+   "authors": [
+    "Kölle, Felix",
+    "Läufer, Aenne",
+    "Strang, Louis"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19172",
+   "sortKey": 19172,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19172.html",
+   "pdf": "https://docs.iza.org/dp19172.pdf",
+   "jel": [
+    "C91",
+    "D91",
+    "J16"
+   ],
+   "topics": [
+    "性别与歧视"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [],
+   "abstract": "Many economic interactions involve situations in which one individual influences or restricts the choices available to another. We examine the role of gender in an incentivized online experiment in which Choice Architects can remove options from Decision Makers' choice sets, while Decision Makers indicate their willingness to pay to retain unrestricted choice and evaluate interventions. We find little evidence that e",
+   "note": "聚焦性别等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J16",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19171",
+   "title": "Mapping the Experimental Evidence on the Impacts of Interventions at the Poverty-Environment Nexus",
+   "authors": [
+    "Molina-Garzón, Adriana",
+    "Iyer, Lakshmi",
+    "Devarakonda, Phani",
+    "McEwen, Valena",
+    "Roosevelt, Braden",
+    "Tsypin, Nicolas",
+    "Worku, Aemro",
+    "Ghosh, Poulomi"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19171",
+   "sortKey": 19171,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19171.html",
+   "pdf": "https://docs.iza.org/dp19171.pdf",
+   "jel": [
+    "Q23",
+    "Q32",
+    "Q56",
+    "Q57"
+   ],
+   "topics": [
+    "工资与收入",
+    "健康与劳动",
+    "贫困与社保",
+    "环境与气候"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [],
+   "abstract": "Efforts to reduce poverty while conserving the environment are hampered by a lack of credible causal evidence. Randomized controlled trials (RCTs) are especially well-suited to provide such evidence. We mapped RCTs published since 1990 that measured poverty and/or environmental outcomes in rural areas of low- and middle-income countries (LMICs), and normalized effect sizes where possible. Of the 107 studies identifie",
+   "note": "聚焦贫困等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "标题关键词: poverty",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19170",
+   "title": "Social Norm Salience and Fertility: Evidence from Papal Visits",
+   "authors": [
+    "Moorthy, Vivek",
+    "Iyer, Lakshmi",
+    "Moyano, Paloma"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19170",
+   "sortKey": 19170,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19170.html",
+   "pdf": "https://docs.iza.org/dp19170.pdf",
+   "jel": [
+    "J13",
+    "Z12",
+    "D83",
+    "N36"
+   ],
+   "topics": [
+    "家庭与生育",
+    "养老金与退休"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "abstract": "How do social norms affect fertility? We examine the impact of Pope John Paul II’s visits to 13 Latin American countries, which reinforced the salience of existing Catholic norms. We find positive long-term effects on fertility. These are driven by first births and by those residing in a region that the Pope visited. Papal messaging matters: fertility increases more when the Pope mentions marriage, abortion or contra",
+   "note": "聚焦生育等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J13/J12",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19167",
+   "title": "Public Externalities of Universal Health Care Access",
+   "authors": [
+    "Hiller, Tatiana",
+    "Peñaloza-Pacheco, Leonardo",
+    "Rozo, Sandra"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19167",
+   "sortKey": 19167,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19167.html",
+   "pdf": "https://docs.iza.org/dp19167.pdf",
+   "jel": [
+    "I13",
+    "I18",
+    "H23",
+    "J61"
+   ],
+   "topics": [
+    "移民与流动",
+    "健康与劳动"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "abstract": "Does extending full health coverage to an excluded group induce health externalities for the population already insured? In 2022 Colombia expanded health services from emergency only to full access to approximately two million Venezuelan migrants. Comparing municipalities more and less exposed to program take-up before and after its onset, this paper finds that the program reduced mortality rates for Colombians, the ",
+   "note": "聚焦健康等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J61",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19165",
+   "title": "Unequal Connections: Segregation, Friendship Networks and Racial Labor Market Gaps",
+   "authors": [
+    "Adamopoulou, Effrosyni",
+    "Armangué-Jubert, Tristany",
+    "Guner, Nezih",
+    "Ruggieri, Alessandro"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19165",
+   "sortKey": 19165,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19165.html",
+   "pdf": "https://docs.iza.org/dp19165.pdf",
+   "jel": [
+    "D83",
+    "J15",
+    "J31",
+    "J64"
+   ],
+   "topics": [
+    "失业与搜寻",
+    "性别与歧视"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "abstract": "We study how friendship networks contribute to racial labor market gaps in the United States. Blacks report fewer close friends than Whites, and this gap is larger in more residentially segregated states. Smaller networks tend to be more racially homophilous, particularly among Blacks. Across states, larger racial friendship gaps are associated with larger Black disadvantages in unemployment rates and duration. We us",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J15/J31/J64",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19164",
+   "title": "The H-1B Wage Gap and the Bonus Bias",
+   "authors": [
+    "Borjas, George"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19164",
+   "sortKey": 19164,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19164.html",
+   "pdf": "https://docs.iza.org/dp19164.pdf",
+   "jel": [
+    "J31",
+    "J61",
+    "J68"
+   ],
+   "topics": [
+    "工资与收入"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "行政数据",
+    "调查数据"
+   ],
+   "abstract": "The salaries of newly hired H-1B workers are about 17 percent lower than the earnings of comparable natives. The estimate compares administrative data on base pay of H-1B workers with survey data on native earnings that typically include bonuses. It has been argued that much of the wage gap may reflect this difference in earnings concepts. This paper quantifies the bonus bias. I estimate the H-1B wage gap using the A",
+   "note": "聚焦工资等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J31/J61/J68",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19163",
+   "title": "Slum Demolitions without Rehousing: Long-Run Evidence from Victorian London",
+   "authors": [
+    "Abramitzky, Ran",
+    "Cirilo Mendoza, Elibeth",
+    "He, Yiming",
+    "Maurer, Stephan",
+    "Michaels, Guy",
+    "Yoresh, Omry"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19163",
+   "sortKey": 19163,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19163.html",
+   "pdf": "https://docs.iza.org/dp19163.pdf",
+   "jel": [
+    "N33",
+    "R31",
+    "R38",
+    "I31"
+   ],
+   "topics": [
+    "劳动市场综合"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "abstract": "What are the long-term and intergenerational consequences of demolishing slums without rehousing their residents? We study 39,260 residents of 59 slums in late Victorian London. These slums were all marked for demolition, but only 30 were demolished by 1900, allowing us to use the residents of the other 29 as comparisons. Within 10 years, displaced communities were scattered, yet we find no measurable effect on morta",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J62",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19162",
+   "title": "Enterprise AI Use, Time Savings and Emergence of New Tasks",
+   "authors": [
+    "Fregin, Marie-Christine",
+    "Dijksman, Sander",
+    "Eijkenboom, Danique",
+    "Fouarge, Didier",
+    "Huijts, Tim",
+    "Pardesi, Mantej",
+    "Rounding, Nicholas",
+    "Steens, Sanne"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19162",
+   "sortKey": 19162,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19162.html",
+   "pdf": "https://docs.iza.org/dp19162.pdf",
+   "jel": [
+    "O33",
+    "M15",
+    "J23",
+    "L86"
+   ],
+   "topics": [
+    "AI 与就业",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "调查数据"
+   ],
+   "abstract": "We study the employer-led adoption of an enterprise generative AI tool (M365 Copilot) in a large multinational electronics firm. Using two survey waves, administered about 3 months apart to all licensed users, we investigate whether reported use, across worker groups and tasks, relates to reported time savings, reallocation of time savings into existing tasks, and creation of new tasks. Frequent use is more common wi",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J23",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19160",
+   "title": "Gender Gaps in Early Career Development Among University Graduates in Japan",
+   "authors": [
+    "Ueno, Yuko",
+    "Usui, Emiko"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19160",
+   "sortKey": 19160,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19160.html",
+   "pdf": "https://docs.iza.org/dp19160.pdf",
+   "jel": [
+    "J16",
+    "J24",
+    "J31",
+    "M51"
+   ],
+   "topics": [
+    "工资与收入",
+    "失业与搜寻",
+    "性别与歧视",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "面板 / 固定效应"
+   ],
+   "data": [
+    "欧洲数据"
+   ],
+   "abstract": "We document when gender gaps in career development emerge among university-educated workers in Japan. Using the Japanese Panel Study of Employment Dynamics, we follow women and men who began their careers in regular employment through their first decade of work. The gender gap in annual earnings widens from 8.6 percent within two years of graduation to 44.8 percent six to ten years after graduation, when women are al",
+   "note": "聚焦性别、职业生涯等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J16/J24/J31",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19159",
+   "title": "The Churn Ladder",
+   "authors": [
+    "Warren, Lawrence",
+    "Wiczer, David"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19159",
+   "sortKey": 19159,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19159.html",
+   "pdf": "https://docs.iza.org/dp19159.pdf",
+   "jel": [
+    "J21",
+    "J31"
+   ],
+   "topics": [
+    "工资与收入",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "abstract": "In job-ladder models, wage dispersion arises because firms trade off higher wages against the risk of losing workers to competitors. We measure an empirical \"churn ladder\"—the pattern in which workers move from low-wage, high-turnover firms to high-wage, low-turnover firms through job-to-job transitions. However, canonical models do not generate the data's steep churn gradient: poaching alone produces too little cros",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J21/J31",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19158",
+   "title": "Tasks and Caste-Based Earnings Inequality in India: Evidence from Four Decades of Labour Market Transformation",
+   "authors": [
+    "Sarkar, Sudipa",
+    "Dickens, Richard",
+    "Hunt, William"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19158",
+   "sortKey": 19158,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19158.html",
+   "pdf": "https://docs.iza.org/dp19158.pdf",
+   "jel": [
+    "J15",
+    "J24",
+    "J31",
+    "O15"
+   ],
+   "topics": [
+    "AI 与就业",
+    "工资与收入"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "abstract": "This paper documents persistent caste differences in the task content of occupations in India and examines their implications for earnings inequality. Combining NSS and PLFS data for 1983–2019 with O*NET-based task measures, we show that General-caste workers are more concentrated in Abstract & Social task-intensive occupations, while workers from disadvantaged castes remain more concentrated in Manual-intensive work",
+   "note": "聚焦收入等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J15/J24/J31",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19157",
+   "title": "Genetic Predisposition for Schooling and Social Media Use",
+   "authors": [
+    "Dias Pereira, Rita",
+    "Liu, Shutian",
+    "Morando, Greta"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19157",
+   "sortKey": 19157,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19157.html",
+   "pdf": "https://docs.iza.org/dp19157.pdf",
+   "jel": [
+    "I24",
+    "J24",
+    "D91",
+    "I12"
+   ],
+   "topics": [
+    "教育与技能",
+    "家庭与生育"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "欧洲数据"
+   ],
+   "abstract": "Social media use is near-universal among adolescents, yet why some engage more intensively remains poorly understood. We provide the first causal evidence that genetic propensity for educational attainment shapes adolescent social media use. Using mother–father–child trios from the UK Millennium Cohort Study, we exploit the random transmission of genetic endowments from parents to children to isolate the causal effec",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J24/J13",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19156",
+   "title": "The [Christmas]times They Are A-Changin’",
+   "authors": [
+    "Myck, Michal",
+    "Hamermesh, Daniel"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19156",
+   "sortKey": 19156,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19156.html",
+   "pdf": "https://docs.iza.org/dp19156.pdf",
+   "jel": [
+    "J22",
+    "Z12",
+    "B55",
+    "J19"
+   ],
+   "topics": [
+    "劳动市场综合"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "abstract": "We examine time use around Christmas using data from Poland (2003, 2023) and the U.S. (2003-07, 2021-25), the only countries whose data make this research possible. In both professedly religious countries little time was spent recently in religious activities during Christmas Week, 16 minutes/day in Poland, 8 in the U.S. This has not changed relative to a comparison week in the U.S., and it is low even on Christmas D",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J22/J19",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19152",
+   "title": "Reading Between the Lines: The Labor Market Returns to Skills in Tertiary Vocational Education",
+   "authors": [
+    "Comi, Simona",
+    "Nardandrea, Sofia",
+    "Origo, Federica",
+    "Segato, Federico"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19152",
+   "sortKey": 19152,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19152.html",
+   "pdf": "https://docs.iza.org/dp19152.pdf",
+   "jel": [
+    "I26",
+    "J24",
+    "J31"
+   ],
+   "topics": [
+    "教育与技能",
+    "企业与雇佣",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "欧洲数据"
+   ],
+   "abstract": "We investigate the labor market returns to skills in tertiary vocational education (TVET) programs in Italy from 2015 to 2022. Using a Large Language Model, we map curriculum text onto the European Skills, Competences, Qualifications and Occupations (ESCO) taxonomy, identifying over 400 competencies and aggregating them into three factors: technical, social and management, and transversal skills. Linking these measur",
+   "note": "聚焦教育、技能等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J24/J31",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19151",
+   "title": "Rethinking Economic Foundations in an AI World",
+   "authors": [
+    "Leigh, Andrew"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19151",
+   "sortKey": 19151,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19151.html",
+   "pdf": "https://docs.iza.org/dp19151.pdf",
+   "jel": [
+    "O33",
+    "D83",
+    "J24",
+    "L14"
+   ],
+   "topics": [
+    "AI 与就业",
+    "教育与技能",
+    "平台与零工",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "abstract": "Artificial intelligence is typically described as a productivity shock. This article argues that it is also an informational shock which can weaken some of the signals that economists use to interpret behaviour. Across production, labour markets, human capital, contracting, expertise, welfare, innovation and trade, AI alters the relationship between observable outcomes and underlying economic constructs. Task-level a",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J24",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19149",
+   "title": "Take-up of Social Assistance by Ukrainian Refugees in Europe: Evidence from an Informational Intervention",
+   "authors": [
+    "Herscheid, Kartika",
+    "Rapoport, Hillel",
+    "Wren-Lewis, Liam"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19149",
+   "sortKey": 19149,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19149.html",
+   "pdf": "https://docs.iza.org/dp19149.pdf",
+   "jel": [
+    "I38",
+    "D91",
+    "O15"
+   ],
+   "topics": [
+    "移民与流动",
+    "贫困与社保"
+   ],
+   "methods": [
+    "面板 / 固定效应"
+   ],
+   "data": [
+    "欧洲数据",
+    "调查数据"
+   ],
+   "abstract": "We study the role of informational barriers in take-up of social services by Ukrainian refugees in Europe. To do this, we estimate the effect of an informational intervention on the take-up of financial services among Ukrainian refugees in 5 European countries. We distributed the information intervention using a longitudinal survey taken by Ukrainians across Europe, where the treatment group received information on t",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "标题关键词: social assistance",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19148",
+   "title": "Declining Labor Market Inequality but Rising Inequality in Household Net Incomes: Evidence from Germany",
+   "authors": [
+    "Biewen, Martin",
+    "Wiemann, Jan"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19148",
+   "sortKey": 19148,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19148.html",
+   "pdf": "https://docs.iza.org/dp19148.pdf",
+   "jel": [
+    "D31",
+    "I30",
+    "I32",
+    "J31"
+   ],
+   "topics": [
+    "工资与收入",
+    "失业与搜寻",
+    "家庭与生育",
+    "养老金与退休"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "欧洲数据"
+   ],
+   "abstract": "Germany experienced diverging inequality trends in individual labor incomes and household disposable incomes after 2014. We decompose changes in the distribution of equivalized net incomes between 2014/15 and 2020/21 into the contributions of population structure, employment, wages, capital income, public pensions and transfers, taxes, and social security contributions. Despite declining inequality in individual labo",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J31",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19147",
+   "title": "Heterogeneous Sample Selection and the Evolution of the German Gender Wage Gap",
+   "authors": [
+    "Biewen, Martin",
+    "Erhardt, Pascal",
+    "Fitzenberger, Bernd",
+    "Sturm, Miriam"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19147",
+   "sortKey": 19147,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19147.html",
+   "pdf": "https://docs.iza.org/dp19147.pdf",
+   "jel": [
+    "J20",
+    "J21",
+    "J31"
+   ],
+   "topics": [
+    "最低工资",
+    "工资与收入",
+    "性别与歧视",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "行政数据",
+    "欧洲数据"
+   ],
+   "abstract": "Based on German administrative wage data, we study the effects of unobserved selectivity on male and female full-time wage distributions using flexible distributional selection models. We document substantial heterogeneity in unobserved selectivity along the wage distribution, over time, and across worker characteristics. We find positive selectivity at the bottom of the distribution, potentially linked to wage floor",
+   "note": "聚焦性别、工资、选举等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J20/J21/J31",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19145",
+   "title": "Negotiation, Employer Demand and Gender Disparities",
+   "authors": [
+    "Chotiputsilp, Ratchanon",
+    "Kim, Taeho",
+    "Van Effenterre, Clémentine"
+   ],
+   "date": "2026-12",
+   "dateNote": "IZA DP 19145",
+   "sortKey": 19145,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19145.html",
+   "pdf": "https://docs.iza.org/dp19145.pdf",
+   "jel": [
+    "C93",
+    "J16",
+    "J31",
+    "J71"
+   ],
+   "topics": [
+    "工资与收入",
+    "失业与搜寻",
+    "性别与歧视",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [],
+   "abstract": "We study how salary negotiations shape employers' beliefs about candidates' productivity and outside options, and how these beliefs affect hiring decisions. In a field experiment, 493 professional recruiters evaluate more than 7,000 fictitious job candidates who have received initial offers, with candidate gender and counteroffer amounts randomized. Counteroffers above the employer's target range raise perceived outs",
+   "note": "聚焦性别等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J16/J31/J71",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19144",
+   "title": "Priced Out of Parenthood: Housing Costs, Household Formation, and Fertility in Spain",
+   "authors": [
+    "Chiocchio, Francesco",
+    "Guner, Nezih",
+    "Sánchez-Marcos, Virginia"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19144",
+   "sortKey": 19144,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19144.html",
+   "pdf": "https://docs.iza.org/dp19144.pdf",
+   "jel": [
+    "J11",
+    "J12",
+    "J13",
+    "R21"
+   ],
+   "topics": [
+    "工资与收入",
+    "家庭与生育"
+   ],
+   "methods": [
+    "面板 / 固定效应"
+   ],
+   "data": [
+    "欧洲数据"
+   ],
+   "abstract": "This paper studies whether housing costs affect fertility by delaying household formation in Spain. Over the last two decades, young adults' incomes have declined relative to those of adults aged 35-54, independent living has fallen, and homeownership among those living independently has declined. Households headed by young adults have also become less likely to be couples. Using a yearly municipality-level panel and",
+   "note": "聚焦生育等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J11/J12/J13",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19143",
+   "title": "Female Jobs and Fertility: Long-Term Experimental Evidence from Ethiopian Factories",
+   "authors": [
+    "Kotsadam, Andreas",
+    "Pieters, Janneke",
+    "Rossi, Pauline",
+    "Villanger, Espen",
+    "Zipfel, Celine",
+    "Getahun, Tigabu"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19143",
+   "sortKey": 19143,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19143.html",
+   "pdf": "https://docs.iza.org/dp19143.pdf",
+   "jel": [
+    "J13",
+    "J16",
+    "J22",
+    "O15"
+   ],
+   "topics": [
+    "工资与收入",
+    "失业与搜寻",
+    "性别与歧视",
+    "家庭与生育"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [],
+   "abstract": "We conducted an experiment with multiple factories in Ethiopia to test the widespread hypothesis that formal employment among women reduces fertility. Tracking respondents over eight years, we find that women who were randomly offered a job had more children than the control group. The effect on fertility emerged once the effect on wage employment faded away, around three years after baseline. There are clear effects",
+   "note": "聚焦生育等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J13/J16/J22",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19142",
+   "title": "Unemployment Insurance Eligibility and the Persistence of Non-Employment",
+   "authors": [
+    "Brébion, Clément",
+    "Khoury, Laura"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19142",
+   "sortKey": 19142,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19142.html",
+   "pdf": "https://docs.iza.org/dp19142.pdf",
+   "jel": [
+    "J08",
+    "J64",
+    "J65",
+    "J68"
+   ],
+   "topics": [
+    "失业与搜寻",
+    "平台与零工",
+    "贫困与社保"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "行政数据"
+   ],
+   "abstract": "This paper estimates the extensive-margin effect of unemployment insurance (UI) eligibility at job loss on subsequent labor market outcomes, departing from the more traditional intensive-margin effects of benefit level or duration for registered jobseekers. We exploit a 2009 French reform that lowered the work history requirement for UI eligibility. Our triple-difference design compares fixed-term contract workers wh",
+   "note": "聚焦失业等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J08/J64/J65",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19140",
+   "title": "Possible Futures in Sight: Disability Service Facilities and Local Fertility",
+   "authors": [
+    "Yamagishi, Atsushi"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19140",
+   "sortKey": 19140,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19140.html",
+   "pdf": "https://docs.iza.org/dp19140.pdf",
+   "jel": [
+    "I10",
+    "J13",
+    "I14",
+    "R23"
+   ],
+   "topics": [
+    "家庭与生育",
+    "健康与劳动"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "调查数据"
+   ],
+   "abstract": "I use Japanese census data to study fertility near disability service facilities. In fertility surveys, respondents not wanting children cite child health concerns about as often as work constraints. Incidental encounters with facility users may make these concerns and future caregiving more salient. The child–woman ratio is lower within 250m of facilities than 1.25–1.50km away, implying about 9,100 fewer births nati",
+   "note": "聚焦生育等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J13",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19139",
+   "title": "Oligopsony and Minimum Wage in Frictional Labor Markets",
+   "authors": [
+    "Cahuc, Pierre",
+    "Signorelli, Sara",
+    "Bergeaud, Antonin",
+    "Malgouyres, Clément"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19139",
+   "sortKey": 19139,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19139.html",
+   "pdf": "https://docs.iza.org/dp19139.pdf",
+   "jel": [
+    "J42",
+    "J31",
+    "J38",
+    "J63"
+   ],
+   "topics": [
+    "最低工资",
+    "工资与收入",
+    "失业与搜寻",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "理论模型"
+   ],
+   "data": [],
+   "abstract": "We develop a random-search model of many local labor markets in which a finite number of heterogeneous firms strategically post vacancies and workers choose where to search. Market power arising from labor market concentration can amplify or attenuate the inefficiency induced by matching frictions. Estimating the model on 64,270 French local labor markets, defined by occupation and commuting zone, we find that worker",
+   "note": "聚焦最低工资、工资等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J42/J31/J38",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19138",
+   "title": "What Do Individual PISA Scores Predict?",
+   "authors": [
+    "Belzil, Christian",
+    "Hansen, Jörgen"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19138",
+   "sortKey": 19138,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19138.html",
+   "pdf": "https://docs.iza.org/dp19138.pdf",
+   "jel": [
+    "I2",
+    "J3"
+   ],
+   "topics": [
+    "家庭与生育"
+   ],
+   "methods": [
+    "面板 / 固定效应"
+   ],
+   "data": [
+    "调查数据"
+   ],
+   "abstract": "In this paper, we assess the ability of PISA scores to predict individual academic and labor-market outcomes in early adulthood. We use data from the Canadian Youth in Transition Survey (YITS), one of the rare longitudinal surveys that followed PISA participants into adulthood. The data contain PISA scores, school grades, and individual and family background characteristics measured at age 15, together with informati",
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J3",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19137",
+   "title": "Following Split-off Households in Panel Surveys Helps Measure Poverty Exits Correctly",
+   "authors": [
+    "Dang, Hai-Anh"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19137",
+   "sortKey": 19137,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19137.html",
+   "pdf": "https://docs.iza.org/dp19137.pdf",
+   "jel": [
+    "C83",
+    "I32",
+    "C81",
+    "O12"
+   ],
+   "topics": [
+    "家庭与生育",
+    "贫困与社保"
+   ],
+   "methods": [
+    "面板 / 固定效应"
+   ],
+   "data": [
+    "调查数据"
+   ],
+   "abstract": "Many household panels follow households rather than people. In five pairs of survey rounds from Malawi and Tanzania, official person identifiers link re-interviewed baseline members to their follow-up households. Keeping only people in the successor household, the one assigned the original household identifier in the harmonized data, lowers measured poverty exit rates by 1.3 to 2.5 percentage points over two to 6.5 y",
+   "note": "聚焦贫困等劳动经济学议题，具体识别策略与结论见原文。",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "标题关键词: poverty",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19136",
+   "title": "The Scars of Exclusion: State Discrimination in Childhood and Ethnic Divisions in Africa",
+   "authors": [
+    "Depetris-Chauvin, Emilio",
+    "Özak, Ömer"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19136",
+   "sortKey": 19136,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19136.html",
+   "pdf": "https://docs.iza.org/dp19136.pdf",
+   "abstract": "Does growing up while one's ethnic group is excluded from state power leave a lasting mark? Linking Afrobarometer respondents to their group's political history and comparing birth cohorts within the same group and survey, we find that exclusion in childhood strengthens ethnic over national identification and lowers trust in other ethnic groups, the army, and the police decades later. Later exclusion has weaker effec",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "D74",
+    "J15",
+    "N47",
+    "O55"
+   ],
+   "topics": [
+    "性别与歧视",
+    "家庭与生育",
+    "犯罪与司法"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "调查数据"
+   ],
+   "note": "聚焦歧视等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J15",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19135",
+   "title": "Quantile Regression with Selection and Endogeneity",
+   "authors": [
+    "Bingley, Paul",
+    "Kolodziejczyk, Christophe",
+    "Kristensen, Nicolai"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19135",
+   "sortKey": 19135,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19135.html",
+   "pdf": "https://docs.iza.org/dp19135.pdf",
+   "abstract": "We develop an instrumental variables extension of the Arellano and Bonhomme (2017) quantile selection model that accommodates endogenous regressors in the outcome equation. We establish identification under exclusion, rank similarity, and support conditions, and we propose two estimators: a profiled generalized method of moments estimator based on rotated instrumental variables quantile regression, and a smoothed met",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "C14",
+    "C21",
+    "C24",
+    "C26"
+   ],
+   "topics": [
+    "健康与劳动",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "工具变量 IV"
+   ],
+   "data": [],
+   "note": "聚焦选举等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J31",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19134",
+   "title": "The COVID-19 Pandemic and the Mental Health of Asians in the United States",
+   "authors": [
+    "Song, Younghwan",
+    "Raeburn, Kaywana"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19134",
+   "sortKey": 19134,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19134.html",
+   "pdf": "https://docs.iza.org/dp19134.pdf",
+   "abstract": "Although the COVID-19 pandemic caused widespread mortality and disruption, it was also accompanied by increased reports of anti-Asian rhetoric, discrimination, and hate crimes in the United States. Using nationally representative large-scale survey data, this paper analyzes changes in mental health disparities between Asians and Whites during the pandemic. Employing a difference-in-differences event-study framework, ",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "I14",
+    "J15",
+    "J22"
+   ],
+   "topics": [
+    "性别与歧视",
+    "健康与劳动"
+   ],
+   "methods": [
+    "DID / 事件研究",
+    "理论模型"
+   ],
+   "data": [
+    "调查数据"
+   ],
+   "note": "聚焦健康等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J15/J22",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19133",
+   "title": "Management Delegation under Monopsony Power",
+   "authors": [
+    "Jáñez, Alvaro",
+    "Delgado-Prieto, Lukas"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19133",
+   "sortKey": 19133,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19133.html",
+   "pdf": "https://docs.iza.org/dp19133.pdf",
+   "abstract": "Delegating the supervision of production workers to managers allows entrepreneurs to operate larger firms. We develop a general equilibrium model in which monopsony power distorts managerial employment, the managers' span of control, and, thereby, firm size. We estimate and validate the model with Portuguese administrative data. Relative to the efficient economy, monopsony power leads more low-productivity firms to h",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "D21",
+    "J21",
+    "J31",
+    "J42"
+   ],
+   "topics": [
+    "失业与搜寻",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "结构模型"
+   ],
+   "data": [
+    "行政数据",
+    "欧洲数据"
+   ],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J21/J31/J42",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19132",
+   "title": "Revealed Ambition and the Transition through Education",
+   "authors": [
+    "Luethi, Samuel",
+    "Wolter, Stefan"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19132",
+   "sortKey": 19132,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19132.html",
+   "pdf": "https://docs.iza.org/dp19132.pdf",
+   "abstract": "How demanding a qualification should students choose relative to their academic ability? We argue that this choice reveals ambition and study how the choice relates to later outcomes. Linking PISA 2012 data for Switzerland to administrative records, we follow students for more than ten years. We measure revealed ambition as the difference between the median PISA score of entrants to a student’s chosen upper secondary",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "I21",
+    "I24",
+    "J24"
+   ],
+   "topics": [
+    "教育与技能"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "行政数据",
+    "欧洲数据"
+   ],
+   "note": "聚焦教育等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J24",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19131",
+   "title": "Nursery School Subsidies for Particularly Young Children: Impacts on Maternal Labor Market and Fertility Outcomes",
+   "authors": [
+    "Artés, Joaquín",
+    "Gómez, Irene",
+    "Graves, Jennifer"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19131",
+   "sortKey": 19131,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19131.html",
+   "pdf": "https://docs.iza.org/dp19131.pdf",
+   "abstract": "Evidence on maternal effects of childcare subsidies comes primarily from programs for children aged three and older, despite elevated risk to mothers’ labor market attachment soon after birth. We provide the first evidence on center-based childcare subsidies in the first year of life, studying a large-scale program in Spain. Exploiting a sharp birthdate eligibility cutoff in a staggered difference-in-differences desi",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J13",
+    "J22",
+    "J18",
+    "H31"
+   ],
+   "topics": [
+    "家庭与生育"
+   ],
+   "methods": [
+    "DID / 事件研究"
+   ],
+   "data": [],
+   "note": "聚焦生育等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J13/J22/J18",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19130",
+   "title": "Should I Stay or Should I Go? The Unintended Consequences of Pay Gap Transparency on Female Workers",
+   "authors": [
+    "Kemeny, Tom",
+    "Nathan, Max",
+    "Ozgen, Ceren",
+    "Pialli, Guido",
+    "Rosso, Anna",
+    "Seré, Mateo",
+    "Valero, Anna"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19130",
+   "sortKey": 19130,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19130.html",
+   "pdf": "https://docs.iza.org/dp19130.pdf",
+   "abstract": "This paper examines the effects of the UK’s 2017 gender pay transparency policy, which mandated large firms to disclose gender pay gap data. Using a novel employer-employee dataset and a triple-difference design around the treatment threshold, we find that the policy raised women’s probability of leaving their employer by 1.4 percentage points, about 15 percent of their pre-policy separation rate. The increase is lar",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "D22",
+    "J16",
+    "J24",
+    "J31"
+   ],
+   "topics": [
+    "工资与收入",
+    "性别与歧视",
+    "企业与雇佣",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "欧洲数据"
+   ],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J16/J24/J31",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19129",
+   "title": "Equal Leave, Unequal Parenthood: Paternity Leave Reforms, Fertility and Parents' Employment in Spain",
+   "authors": [
+    "Ayllón, Sara",
+    "Carralero, Natalia"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19129",
+   "sortKey": 19129,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19129.html",
+   "pdf": "https://docs.iza.org/dp19129.pdf",
+   "abstract": "Between 2007 and 2021, Spain introduced paternity leave and extended it five times, from two to 16 weeks, until fathers were entitled to the same leave as mothers. We link three administrative registers that cover the whole universe of births, both parents' complete employment histories, and all leave claims. We compare births just before and after each reform, netting out the discontinuities found at the same dates ",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J48",
+    "J13",
+    "J16",
+    "J22"
+   ],
+   "topics": [
+    "失业与搜寻",
+    "家庭与生育"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "行政数据"
+   ],
+   "note": "聚焦生育等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J48/J13/J16",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19128",
+   "title": "Recruiting Better Teachers? Evidence from a Higher Education Reform in Chile",
+   "authors": [
+    "De Falco, Adriano",
+    "Hattemer, Benjamin",
+    "Vásquez, Sofía"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19128",
+   "sortKey": 19128,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19128.html",
+   "pdf": "https://docs.iza.org/dp19128.pdf",
+   "abstract": "This paper analyzes the impact of a recruitment policy in Chile designed to improve the quality of new teachers by incentivizing high-achieving and restricting low-achieving high school graduates from entering the teaching profession. We document that the reform effectively improved the average test scores of new teachers. Comparing the value-added of teachers from cohorts that enrolled before and after the reform, w",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "I21",
+    "I22",
+    "J24",
+    "H52"
+   ],
+   "topics": [
+    "教育与技能",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦教育等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J24",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19127",
+   "title": "Restrictions on Daily Life and the Subjective Well-Being of Higher Education Students during the COVID-19 Pandemic",
+   "authors": [
+    "Meier, Dennis",
+    "Thomsen, Stephan",
+    "Wolf, Felix",
+    "Kroher, Martina"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19127",
+   "sortKey": 19127,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19127.html",
+   "pdf": "https://docs.iza.org/dp19127.pdf",
+   "abstract": "During the COVID-19 pandemic, governments worldwide imposed far-reaching restrictions on daily life. For higher education students, the restrictions changed study conditions, social contacts, and finances. We examine whether the affective and cognitive well-being of students responded to the restrictions, and whether it differed between an early and a later phase of the pandemic. Linking daily district-level data on ",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "I31",
+    "I23",
+    "I18"
+   ],
+   "topics": [
+    "教育与技能",
+    "健康与劳动"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦教育、学生等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "标题关键词: education",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19126",
+   "title": "Teachers Trained in AI Are More Likely to Use It and for More Tasks",
+   "authors": [
+    "Dang, Hai-Anh",
+    "Behrman, Jere",
+    "Do, Minh"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19126",
+   "sortKey": 19126,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19126.html",
+   "pdf": "https://docs.iza.org/dp19126.pdf",
+   "abstract": "Governments are training teachers to use artificial intelligence (AI), yet little comparative evidence links this training to what teachers and students do with AI. Analyzing cross-sectional data from the 2024 Teaching and Learning International Survey of lower-secondary teachers and the 2025 Programme for International Student Assessment (PISA), we find that more than two in five teachers had used it in their teachi",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "I21",
+    "I24",
+    "I28",
+    "J24"
+   ],
+   "topics": [
+    "AI 与就业",
+    "教育与技能"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "调查数据"
+   ],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J24",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19123",
+   "title": "The Social and Statistical Construction of Race",
+   "authors": [
+    "Adukia, Anjali",
+    "Hornbeck, Richard",
+    "Keniston, Daniel",
+    "Lualdi, Benjamin"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19123",
+   "sortKey": 19123,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19123.html",
+   "pdf": "https://docs.iza.org/dp19123.pdf",
+   "abstract": "We examine the social construction of race in the United States, from Reconstruction to the modern day, and show how this affects statistical differences across and within racial categories. During the Reconstruction era, people with the same light brown skin tones, recorded by the Freedman's Bank (1865-1874), were more likely racialized as White or Mulatto in the 1870 Census if they were wealthier or literate. Racia",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J15",
+    "J31",
+    "J71",
+    "K38"
+   ],
+   "topics": [
+    "性别与歧视"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "欧洲数据"
+   ],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J15/J31/J71",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19122",
+   "title": "The Labor Market Impact of Immigration in Europe: Sorting, Self-Selection, and Inequality",
+   "authors": [
+    "Burzynski, Michal"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19122",
+   "sortKey": 19122,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19122.html",
+   "pdf": "https://docs.iza.org/dp19122.pdf",
+   "abstract": "This paper revisits the wage and inequality impacts of immigration using a novel multidimensional Gaussian Roy model. Solved for an arbitrary number of dimensions, it is embedded within a spatial general equilibrium framework, in which I quantify the implications of immigration from outside Europe for European natives. While I find strong wage and inequality effects, I decompose these outcomes into their underlying c",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "C68",
+    "J24",
+    "J31",
+    "J62"
+   ],
+   "topics": [
+    "工资与收入",
+    "移民与流动",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "结构模型",
+    "理论模型"
+   ],
+   "data": [
+    "欧洲数据"
+   ],
+   "note": "聚焦移民、人口流动、选举等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J24/J31/J62",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19120",
+   "title": "AI in High-Tech Manufacturing: Firm-Level Evidence from a Multi-Plant Rollout",
+   "authors": [
+    "Fouarge, Didier",
+    "Fregin, Marie-Christine",
+    "Özgül, Pelin",
+    "Rounding, Nick"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19120",
+   "sortKey": 19120,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19120.html",
+   "pdf": "https://docs.iza.org/dp19120.pdf",
+   "abstract": "Occupational exposure measures and firm-level adoption events reveal little about how much work AI performs once a firm has adopted it. Using proprietary decision-level data from a multinational automotive electronics supplier, we track the deployment of a machine-learning visual inspection tool in quality assurance across 14 plants over 60 weeks. We separate where the tool is enabled (extensive margin) from the shar",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J24",
+    "O31",
+    "O33"
+   ],
+   "topics": [
+    "企业与雇佣"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦企业等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J24",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19119",
+   "title": "When Pay Gaps Hurt: Between-Industry Wage Inequality, Morbidity, and Hispanic Community Context in Texas Counties",
+   "authors": [
+    "Akarsu, Mahmut",
+    "Mao, Xi",
+    "Oguzoglu, Umut"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19119",
+   "sortKey": 19119,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19119.html",
+   "pdf": "https://docs.iza.org/dp19119.pdf",
+   "abstract": "In the United States, health insurance, paid leave and exposure to workplace risk are tied to jobs, so how unequal local jobs are may matter for health beyond income. We measure this as the gap in average pay across local industries. Using the QWI, we construct an employment-weighted Gini of average earnings across four-digit industries and relate its one-year lag to health outcomes in Texas counties from 2014 to 202",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "I14",
+    "J15",
+    "J31",
+    "R23"
+   ],
+   "topics": [
+    "工资与收入",
+    "失业与搜寻",
+    "健康与劳动"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦工资等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J15/J31",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19118",
+   "title": "Like Parent, Like Child? Intergenerational Occupational Persistence in 31 Countries",
+   "authors": [
+    "Borgonovi, Francesca",
+    "Paccagnella, Marco",
+    "Varsik, Samo"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19118",
+   "sortKey": 19118,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19118.html",
+   "pdf": "https://docs.iza.org/dp19118.pdf",
+   "abstract": "We estimate intergenerational occupational persistence in 31 countries using survey data in which the occupations of respondents and of both their parents are coded in a common classification. On average, 28% of adults aged 30–65 work in the same broad occupational group of one of their parents, 12% in the same subfield, and 7% in the same detailed occupation, above what random matching would predict in every country",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J24",
+    "J62",
+    "D61",
+    "D63"
+   ],
+   "topics": [
+    "失业与搜寻",
+    "家庭与生育"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "欧洲数据",
+    "调查数据"
+   ],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J24/J62",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19117",
+   "title": "Schumpeter and Samuelson Revisited: Sweden’s Capitalist Reversal and the Post-2008 Mixed Economy",
+   "authors": [
+    "Henrekson, Magnus",
+    "Jakobsson, Ulf"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19117",
+   "sortKey": 19117,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19117.html",
+   "pdf": "https://docs.iza.org/dp19117.pdf",
+   "abstract": "We revisit Schumpeter’s prediction that capitalism’s success would ultimately undermine its social and political foundations. We first reassess Sweden, where postwar policies favored large corporations, concentrated ownership, weakened entrepreneurship, and culminated in the radical wage-earner fund proposal. Sweden then reversed course: deregulation, tax reform, financial liberalization, and stronger private ownersh",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "B31",
+    "G28",
+    "L26",
+    "O43"
+   ],
+   "topics": [
+    "工资与收入",
+    "工会与制度",
+    "企业与雇佣",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "预测 / 机器学习"
+   ],
+   "data": [
+    "欧洲数据"
+   ],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "摘要关键词: entrepreneur/wage",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19116",
+   "title": "The Kids Are Alright: Child Migrants and Wage Gaps within Gender and Ethnicity Groups in the UK",
+   "authors": [
+    "Razzu, Giovanni",
+    "Chung, Andy",
+    "Singleton, Carl"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19116",
+   "sortKey": 19116,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19116.html",
+   "pdf": "https://docs.iza.org/dp19116.pdf",
+   "abstract": "Foreign-born employees in the UK earn less than comparable UK-born employees. We ask whether this penalty also applies to migrants who arrived as children, and how it differs by gender and ethnicity. Estimating wage gaps separately within gender-ethnicity groups, we find sizeable penalties for foreign-born employees overall. But migrants who arrived before age 16 face little or no penalty relative to UK-born employee",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J15",
+    "J16",
+    "J31",
+    "J61"
+   ],
+   "topics": [
+    "工资与收入",
+    "移民与流动",
+    "性别与歧视",
+    "家庭与生育"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "欧洲数据"
+   ],
+   "note": "聚焦性别、工资等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J15/J16/J31",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19115",
+   "title": "Appropriate (Out)fit? A Systematic Review of Clothing and Career Outcomes",
+   "authors": [
+    "Moens, Eline",
+    "El Haj, Morien",
+    "Brosens, Luna",
+    "Van Erum, Auke",
+    "Verhofstadt, Elsy",
+    "Van Ootegem, Luc",
+    "Baert, Stijn"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19115",
+   "sortKey": 19115,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19115.html",
+   "pdf": "https://docs.iza.org/dp19115.pdf",
+   "abstract": "Clothing is a salient and adjustable aspect of physical appearance that can influence how individuals are evaluated in professional contexts. Yet, evidence on its consequences for career outcomes remains fragmented. This systematic literature review synthesises research on how different clothing characteristics relate to recruitment, remuneration, promotion, and dismissal decisions, and under which conditions these r",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "M51",
+    "J62",
+    "J31",
+    "J71"
+   ],
+   "topics": [
+    "企业与雇佣"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "欧洲数据"
+   ],
+   "note": "聚焦职业生涯等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J62/J31/J71",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19112",
+   "title": "Economic Literacy: Measurement, Expectations, and Policy Views",
+   "authors": [
+    "Brade, Raphael",
+    "Hermes, Henning",
+    "Kaiser, Tim",
+    "Necker, Sarah",
+    "Windisch, Anke",
+    "Woessmann, Ludger"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19112",
+   "sortKey": 19112,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19112.html",
+   "pdf": "https://docs.iza.org/dp19112.pdf",
+   "abstract": "How important is economic literacy – the understanding of basic economic concepts – for the formation of economic expectations and policy views? We design, implement, and psychometrically validate a survey module to measure economic literacy in a representative adult population. Economic literacy is associated with education and intelligence but captures a distinct skill. While unrelated to ideological orientation, i",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "I20",
+    "D72",
+    "D91",
+    "A20"
+   ],
+   "topics": [
+    "教育与技能",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "调查数据"
+   ],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "摘要关键词: education/skill",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19111",
+   "title": "Supply-Side Drivers of Long-Acting Reversible Contraceptives: Evidence from Medicaid Beneficiaries",
+   "authors": [
+    "Rossin-Slater, Maya",
+    "Serna, Natalia",
+    "Tsai, Lin-Tung"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19111",
+   "sortKey": 19111,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19111.html",
+   "pdf": "https://docs.iza.org/dp19111.pdf",
+   "abstract": "Although U.S. federal law requires most insurers to cover contraceptives at no cost, nearly one in three reproductive-age women report inadequate contraceptive access. With affordability barriers largely removed, supply-side factors—the actions of healthcare facilities and providers—may help explain this unmet need. We study long-acting reversible contraceptive (LARC) use among Medicaid beneficiaries, for whom both L",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "I11",
+    "I13",
+    "I18",
+    "J13"
+   ],
+   "topics": [
+    "性别与歧视",
+    "健康与劳动"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J13",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19110",
+   "title": "From Automation to Acceleration: Transitional Regimes in AI-Driven Growth",
+   "authors": [
+    "Naudé, Wim",
+    "Sequeira, Tiago",
+    "Almeida, Derick"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19110",
+   "sortKey": 19110,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19110.html",
+   "pdf": "https://docs.iza.org/dp19110.pdf",
+   "abstract": "Can AI turn automation into a sustained acceleration of economic growth? This paper argues that the answer depends on transitional dynamics. It develops a semi-endogenous growth model that separates what AI can do in principle, from how much research output actually responds to AI, and both from whether growth actually accelerates due to transformative AI. It shows that the date at which AI starts to matter for resea",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "O31",
+    "O33",
+    "O40",
+    "O41"
+   ],
+   "topics": [
+    "AI 与就业"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦自动化等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "标题关键词: automation",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19108",
+   "title": "How Siblings Share Parental Care: Theory and Evidence from Europe",
+   "authors": [
+    "Nishimura, Yukihiro",
+    "Pestieau, Pierre",
+    "Schoenmaeckers, Jerome",
+    "Theodoropoulos, Nikos"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19108",
+   "sortKey": 19108,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19108.html",
+   "pdf": "https://docs.iza.org/dp19108.pdf",
+   "abstract": "We examine how two adult siblings share the care of an ageing parent, combining a theoretical model with evidence from the Survey of Health, Ageing and Retirement in Europe (SHARE). The model distinguishes how siblings make decisions from how their care contributions combine. When their contributions are interchangeable, care can be concentrated on the sibling with the lower effective cost. When their contributions a",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "I11",
+    "I13",
+    "I18",
+    "J14"
+   ],
+   "topics": [
+    "家庭与生育",
+    "健康与劳动",
+    "养老金与退休"
+   ],
+   "methods": [
+    "理论模型"
+   ],
+   "data": [
+    "欧洲数据",
+    "调查数据"
+   ],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J14",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19107",
+   "title": "The Heat Penalty: Temperature and Injury Risk in Professional Football",
+   "authors": [
+    "Filomena, Mattia",
+    "Picchio, Matteo"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19107",
+   "sortKey": 19107,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19107.html",
+   "pdf": "https://docs.iza.org/dp19107.pdf",
+   "abstract": "We study how ambient temperature affects worker injury incidence using football data from the Italian Serie A. This setting links high-frequency weather observations to precisely timed and located work episodes and injuries. Identification relies on within-team-season variation in kick-off temperature. We find that a one-degree increase in temperature raises the number of muscular/overuse injuries by 1.9%, while trau",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J28",
+    "J81",
+    "Q51",
+    "Q54"
+   ],
+   "topics": [
+    "环境与气候"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J28/J81",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19105",
+   "title": "The Impact of a School Entry Cut-off Reform on School Starting Age and School Progression",
+   "authors": [
+    "Rudakov, Victor",
+    "Marcus, Jan"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19105",
+   "sortKey": 19105,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19105.html",
+   "pdf": "https://docs.iza.org/dp19105.pdf",
+   "abstract": "School entry age policies aimed at earlier enrolment may accelerate educational trajectories and labour market entry, but their effectiveness depends on compliance and subsequent school progression. We study a reform that postponed the school entry cut-off date in half of the German federal states, allowing affected children to enter school one year earlier. Using staggered adoption in a difference-in-differences fra",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "I21",
+    "I24",
+    "I28",
+    "J24"
+   ],
+   "topics": [
+    "教育与技能",
+    "家庭与生育"
+   ],
+   "methods": [
+    "DID / 事件研究"
+   ],
+   "data": [
+    "欧洲数据"
+   ],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J24",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19103",
+   "title": "The Long-Run Health Effects of a Permanent Income Loss: Evidence from Low-Income Retired Immigrants",
+   "authors": [
+    "de Bruijn, Ernst-Jan",
+    "Vethaak, Heike",
+    "Knoef, Marike"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19103",
+   "sortKey": 19103,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19103.html",
+   "pdf": "https://docs.iza.org/dp19103.pdf",
+   "abstract": "This paper examines how a large and persistent income loss affects health over time. We exploit a Dutch welfare reform that reduced annual income by 13 percent on average among low-income retirees with a migration background. Using population-wide administrative data and a difference-in-differences design, we follow individuals for seven years in a setting with limited scope for offsetting labor supply responses. We ",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "H55",
+    "H75",
+    "I38",
+    "I12"
+   ],
+   "topics": [
+    "工资与收入",
+    "移民与流动",
+    "健康与劳动",
+    "贫困与社保"
+   ],
+   "methods": [
+    "DID / 事件研究"
+   ],
+   "data": [
+    "行政数据"
+   ],
+   "note": "聚焦移民、健康等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "标题关键词: immigrant/immigrants",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19102",
+   "title": "From Exposure to Resilience: How Skills Mediate the Employment Effects of Emerging Digital Technologies",
+   "authors": [
+    "Delaporte, Isaure",
+    "Escudero, Verónica",
+    "Petit, Fabien"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19102",
+   "sortKey": 19102,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19102.html",
+   "pdf": "https://docs.iza.org/dp19102.pdf",
+   "abstract": "Digital technologies are reshaping labour markets, challenging workers to adapt. This paper examines the employment effects of exposure to digital technologies and whether baseline skill composition influence labour market adjustment to technological change. Combining harmonized subnational employment data for 69 countries with measures of digital technology exposure and skill composition, we first estimate the emplo",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J24",
+    "O33",
+    "R23"
+   ],
+   "topics": [
+    "失业与搜寻",
+    "教育与技能",
+    "科技与创新"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦技能等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J24",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19099",
+   "title": "Secondary Victimization of Women Reporting Violence",
+   "authors": [
+    "Muratori, Caterina"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19099",
+   "sortKey": 19099,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19099.html",
+   "pdf": "https://docs.iza.org/dp19099.pdf",
+   "abstract": "Secondary victimization (SV), the disbelief, trivialization, and stigmatization that victims encounter upon reporting violence, shapes the incentives of both victims and perpetrators, yet its role in violence dynamics has never been formally modeled or causally identified. I develop an economic model in which a publicly observed episode of SV triggers Bayesian updating of beliefs about victim recognition, simultaneou",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "D83",
+    "J12",
+    "J16",
+    "K42"
+   ],
+   "topics": [
+    "性别与歧视"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦女性等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J12/J16",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19098",
+   "title": "Signal Extraction in Centralized Assignment: Evidence from Teacher Recruiting",
+   "authors": [
+    "Bobba, Matteo",
+    "Ederer, Tim",
+    "Léon-Ciliotta, Gianmarco",
+    "Neilson, Christopher",
+    "Nieddu, Marco"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19098",
+   "sortKey": 19098,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19098.html",
+   "pdf": "https://docs.iza.org/dp19098.pdf",
+   "abstract": "We study the design of decentralized signal extraction in centralized assignment. Using data on Peru’s nationwide teacher allocation mechanism, we estimate a rich model of applicants’ behavior, teacher effectiveness and schools’ discretionary screening accounting for heterogeneity in schools’ preferences and signal-extraction ability. Decentralized screening improves the effectiveness of selected teachers on average ",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "I21",
+    "D47",
+    "J45",
+    "D82"
+   ],
+   "topics": [
+    "教育与技能"
+   ],
+   "methods": [
+    "理论模型"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J45",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19097",
+   "title": "Separations Revisited: Do Layoffs or Quits Drive Lower Separation Rates in High-Quality Firms?",
+   "authors": [
+    "Dobbin, Cauê",
+    "Fernandez, Daniel",
+    "Zohar, Tom"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19097",
+   "sortKey": 19097,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19097.html",
+   "pdf": "https://docs.iza.org/dp19097.pdf",
+   "abstract": "A well-known empirical regularity is that high-productivity firms have lower worker separation rates, but it is unclear whether this pattern reflects quits or layoffs. Using matched employer-employee data from Brazil that distinguish the reason for each separation, we show that the productivity-separation gradient is driven primarily by layoffs rather than quits. We then propose and test a mechanism in which downward",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J63",
+    "J31"
+   ],
+   "topics": [
+    "企业与雇佣"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦企业等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J63/J31",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19096",
+   "title": "Generative AI and Adolescent Skills in Richer and Poorer Countries: Evidence from PISA 2025",
+   "authors": [
+    "Behrman, Jere",
+    "Dang, Hai-Anh",
+    "Do, Minh"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19096",
+   "sortKey": 19096,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19096.html",
+   "pdf": "https://docs.iza.org/dp19096.pdf",
+   "abstract": "Generative AI chatbots have entered schoolwork faster than evidence on their effects. Using PISA 2025 data on nearly 600,000 15-year-old students in 79 countries and economies, 35 of them middle-income, we ask how chatbot use relates to test scores, how unequal chatbot use is, and where socioeconomic gaps in use arise. The pooled association between weekly use and science scores is small, but associations differ by p",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "I21",
+    "I24",
+    "I25",
+    "O15"
+   ],
+   "topics": [
+    "AI 与就业",
+    "工资与收入",
+    "教育与技能",
+    "科技与创新"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦生成式 AI、技能等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "标题关键词: skill/skills",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19095",
+   "title": "Country-of-Origin Gender Equality and Gender Gaps in PISA Test Scores: A Re-examination of Nollenberger, Rodríguez-Planas and Sevilla (2016) and Rodríguez-Planas and Nollenberger (2018)",
+   "authors": [
+    "Napp, Clotilde"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19095",
+   "sortKey": 19095,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19095.html",
+   "pdf": "https://docs.iza.org/dp19095.pdf",
+   "abstract": "This note re-examines two influential studies (Nollenberger et al., 2016; Rodríguez-Planas and Nollenberger, 2018) that apply an epidemiological approach to PISA data and report that greater gender equality in immigrants’ country of origin is associated with better relative performance of second-generation girls. On the same 2003–2012 data, following their methodology, we find no positive, significant association, an",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "I21",
+    "J16",
+    "Z13",
+    "J15"
+   ],
+   "topics": [
+    "移民与流动",
+    "性别与歧视"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦性别等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J16/J15",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19094",
+   "title": "Decentralized but Dependent: Clientelism through Workfare",
+   "authors": [
+    "Gáspár, Attila",
+    "Gyöngyössi, Győző",
+    "Reizer, Balázs"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19094",
+   "sortKey": 19094,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19094.html",
+   "pdf": "https://docs.iza.org/dp19094.pdf",
+   "abstract": "This paper studies how discretionary intergovernmental transfers can sustain political dependence in decentralized systems. We develop a probabilistic voting model of two-layered clientelism in which the central government allocates workfare across municipalities while choosing whether programs are administered locally by mayors or centrally by state agencies. When mayors control access to jobs, the center can condit",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J68",
+    "D72",
+    "H77",
+    "I38"
+   ],
+   "topics": [
+    "健康与劳动",
+    "贫困与社保",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "理论模型"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J68",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19093",
+   "title": "Can AI Help Slow Down Global Depopulation?",
+   "authors": [
+    "Schiff, Maurice"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19093",
+   "sortKey": 19093,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19093.html",
+   "pdf": "https://docs.iza.org/dp19093.pdf",
+   "abstract": "Two-thirds of the world’s population currently live in countries where women’s total fertility rate (TFR) is below the replacement rate of 2.1 children per woman. With global TFR reaching 2.2 in 2023 and declining rapidly across all regions, global depopulation is now projected to occur much earlier in this century than previously anticipated. This paper presents a balanced view of how revolution in AI and AI robots ",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J11",
+    "J13",
+    "J21",
+    "J22"
+   ],
+   "topics": [
+    "AI 与就业",
+    "性别与歧视",
+    "家庭与生育"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J11/J13/J21",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19092",
+   "title": "STEM OPT and the Path to Work: H-1B Access and Early Career Outcomes",
+   "authors": [
+    "Amuedo-Dorantes, Catalina",
+    "Xu, Huanan"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19092",
+   "sortKey": 19092,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19092.html",
+   "pdf": "https://docs.iza.org/dp19092.pdf",
+   "abstract": "In the United States, international graduates must convert Optional Practical Training (OPT) into an H-1B visa before their work authorization expires. A 2016 reform gave STEM graduates seven more months, without changing which fields qualified, just as H-1B adjudication tightened. Linking employer sponsorship filings to H-1B petitions, we follow graduates from sponsorship through adjudication to early employment. Th",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J61",
+    "J62",
+    "J68",
+    "F22"
+   ],
+   "topics": [
+    "失业与搜寻",
+    "教育与技能",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦职业生涯等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J61/J62/J68",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19091",
+   "title": "Advancing the Study of Economic Exploitation and Inequality: Introducing a New Scholarly Forum",
+   "authors": [
+    "Drydakis, Nick"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19091",
+   "sortKey": 19091,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19091.html",
+   "pdf": "https://docs.iza.org/dp19091.pdf",
+   "abstract": "This study evaluates ten priority research areas for advancing understanding of economic exploitation and inequality, encompassing conceptual and methodological challenges, technological transformations, labour market developments, structural disadvantages, institutional arrangements and the effectiveness of policy interventions. It introduces the Journal of Economic Exploitation and Inequality (JOEEI) as an internat",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "A12",
+    "B41",
+    "B52",
+    "D63"
+   ],
+   "topics": [
+    "工会与制度",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J47/J81",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19090",
+   "title": "Paying for Care: Household Budgets and Domestic Care in Italy",
+   "authors": [
+    "Rosati, Furio",
+    "Capretti, Lisa"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19090",
+   "sortKey": 19090,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19090.html",
+   "pdf": "https://docs.iza.org/dp19090.pdf",
+   "abstract": "Paid domestic care is an important part of ageing-at-home policies, yet it competes with other household needs for limited resources. We estimate a two-stage demand system using the Italian Household Budget Survey for 2014–2023, focusing on households with at least one member aged 65 or over. The first stage allocates total expenditure across broad consumption categories; the second divides the health-and-care budget",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "D12",
+    "I11",
+    "J14",
+    "C34"
+   ],
+   "topics": [
+    "家庭与生育",
+    "健康与劳动",
+    "养老金与退休"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "调查数据"
+   ],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J14",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19089",
+   "title": "Delegation and Children’s Decision-Making: Evidence from Thailand",
+   "authors": [
+    "Cobo-Reyes, Ramon",
+    "Garcia-Couto, Santiago",
+    "Kilenthong, Weerachart",
+    "Meraglia, Simone",
+    "Sutter, Matthias"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19089",
+   "sortKey": 19089,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19089.html",
+   "pdf": "https://docs.iza.org/dp19089.pdf",
+   "abstract": "We study whether children’s behavior changes when caregivers delegate a decision to them. Running an experiment with 956 caregiver-child pairs in Thailand, we let caregivers either retain decision rights or delegate them to children across four incentivized tasks covering time, risk, competitive, and social preferences. We find domain-specific effects of delegation. Delegation makes children more patient, but we find",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "C93",
+    "D91",
+    "J13"
+   ],
+   "topics": [
+    "AI 与就业",
+    "家庭与生育"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J13",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19087",
+   "title": "Preconception Medicaid and Maternal and Infant Health: Evidence from Linked Administrative Data",
+   "authors": [
+    "Campain, Genna",
+    "Miller, Sarah",
+    "Persson, Petra",
+    "Rossin-Slater, Maya",
+    "Wherry, Laura",
+    "King, Katlyn"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19087",
+   "sortKey": 19087,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19087.html",
+   "pdf": "https://docs.iza.org/dp19087.pdf",
+   "abstract": "Despite pregnancy-focused public insurance coverage in the U.S., low-income mothers and infants face persistent health disadvantages. Using linked birth, tax, and enrollment data, we examine the effects of preconception coverage from California's 2014 Medicaid expansion, comparing changes in outcomes for first-time mothers just below and above the income eligibility threshold. Expansion increased preconception Medica",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "I13",
+    "I18",
+    "J13",
+    "I14"
+   ],
+   "topics": [
+    "工资与收入",
+    "家庭与生育",
+    "健康与劳动",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "行政数据"
+   ],
+   "note": "聚焦健康等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J13",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19086",
+   "title": "Education Providers’ Take-Up of Government Grants: Evidence from a Grant Allocation Discontinuity",
+   "authors": [
+    "Rosenqvist, Olof",
+    "Sauermann, Jan"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19086",
+   "sortKey": 19086,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19086.html",
+   "pdf": "https://docs.iza.org/dp19086.pdf",
+   "abstract": "In decentralized school systems where core funding comes from local governments, the central government sometimes provides grants on top of the core funding (e.g. Title I in the US). In Sweden, such grants have grown from around 3% of compulsory school costs in 2010 to 7% in 2023. For the grants to have an impact, providers must claim their entitlements which requires submitting a detailed plan for fund usage and not",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "I22",
+    "I28",
+    "H81"
+   ],
+   "topics": [
+    "教育与技能"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "欧洲数据"
+   ],
+   "note": "聚焦教育等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "标题关键词: education",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19085",
+   "title": "Precautionary Mismatch",
+   "authors": [
+    "Huang, Jincheng",
+    "Qiu, Xincheng"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19085",
+   "sortKey": 19085,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19085.html",
+   "pdf": "https://docs.iza.org/dp19085.pdf",
+   "abstract": "We document that poorer workers are more mismatched with their jobs. We develop a model with two-sided heterogeneity, search frictions, and incomplete markets, in which precautionary motives lead poor workers to exit unemployment faster by accepting a wider range of jobs—precautionary mismatch. Calibrating the model to the US economy, we find that mismatch lowers aggregate labor productivity by about 3%, of which pre",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J64",
+    "E21",
+    "D31"
+   ],
+   "topics": [
+    "失业与搜寻",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J64",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19083",
+   "title": "Time, Money, and Infant Health: The Consequences of Paid Parental Leave",
+   "authors": [
+    "de Gendre, Alexandra",
+    "Naghsh Nejad, Maryam",
+    "Yu, Serena"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19083",
+   "sortKey": 19083,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19083.html",
+   "pdf": "https://docs.iza.org/dp19083.pdf",
+   "abstract": "We estimate the effects of introducing paid parental leave on infant health and health care use in a setting with universal access to health care. We exploit Australia’s 2011 reform through a regression discontinuity difference-in-differences design and administrative records covering all New South Wales births. We find a 1.3 and 1.2 percentage points decline in probability of any specialist visits and any prescripti",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "I11",
+    "I18",
+    "I38",
+    "J13"
+   ],
+   "topics": [
+    "家庭与生育",
+    "健康与劳动"
+   ],
+   "methods": [
+    "DID / 事件研究",
+    "断点回归 RDD"
+   ],
+   "data": [
+    "行政数据"
+   ],
+   "note": "聚焦健康等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J13/J22",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19082",
+   "title": "Does Pension Coverage Predict Fertility? International Evidence from OLS, Fixed Effects and Machine Learning Random Forests",
+   "authors": [
+    "Ewald, Anika",
+    "Puhani, Patrick"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19082",
+   "sortKey": 19082,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19082.html",
+   "pdf": "https://docs.iza.org/dp19082.pdf",
+   "abstract": "We complement existing literature by estimating determinants of the total fertility rate for 183 economies between 2000 and 2023. Methodologically, we utilise pooled OLS and economy/country fixed-effects regressions and complement them with exploratory random forests, which take into account non-linearities and interaction effects. Variable importance measures suggest that after two indicators for life expectancy, GD",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "C53",
+    "H55",
+    "J13"
+   ],
+   "topics": [
+    "家庭与生育",
+    "养老金与退休"
+   ],
+   "methods": [
+    "面板 / 固定效应",
+    "预测 / 机器学习"
+   ],
+   "data": [],
+   "note": "聚焦养老金、生育等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J13",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19081",
+   "title": "The Effects of Coerced Sterilization: Evidence from Native American Women",
+   "authors": [
+    "Dimico, Arcangelo",
+    "Narciso, Gaia"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19081",
+   "sortKey": 19081,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19081.html",
+   "pdf": "https://docs.iza.org/dp19081.pdf",
+   "abstract": "Forced sterilization represents one of several coercive population control measures enacted during the 20th century. This paper examines the short- and long-run effects of coerced sterilization, drawing evidence from the experience of Native American women in the 1970s. Beyond reduced fertility, our findings indicate that, in the long run, Native American women exposed to forced sterilization experienced worse health",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "I15",
+    "J13",
+    "J15",
+    "N32"
+   ],
+   "topics": [
+    "性别与歧视",
+    "家庭与生育",
+    "健康与劳动"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦女性等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J13/J15",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19080",
+   "title": "Taxing High-Skill Immigration: Fundamental Problems in Evaluating Immigrant-Native Wage Gaps and the H-1B Visa Tax",
+   "authors": [
+    "Clemens, Michael"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19080",
+   "sortKey": 19080,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19080.html",
+   "pdf": "https://docs.iza.org/dp19080.pdf",
+   "abstract": "The world's top destination country for migrant workers, the United States, is enacting a set of unprecedented taxes on high-skill immigration that include charging employers roughly $100,000 for each foreign worker they hire using the H-1B visa. The US government has relied on one academic study to design the tax and evaluate its impact on high-skill immigration under the H-1B quota, an impact the study estimates at",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J08",
+    "J38",
+    "J68",
+    "H21"
+   ],
+   "topics": [
+    "工资与收入",
+    "移民与流动",
+    "教育与技能",
+    "健康与劳动"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦移民、技能、工资、人口流动等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J08/J38/J68",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19078",
+   "title": "What Pays beyond the Degree? A Systematic Review of Educational Credentials and Early-Career Earnings",
+   "authors": [
+    "Debruyne, Victor",
+    "Devos, Louise",
+    "Verhaest, Dieter",
+    "Verhofstadt, Elsy",
+    "Baert, Stijn"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19078",
+   "sortKey": 19078,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19078.html",
+   "pdf": "https://docs.iza.org/dp19078.pdf",
+   "abstract": "Students must allocate their time during tertiary education, but the evidence on the earnings value of their achievements and experiences is dispersed across separate literatures. We systematically reviewed 38 quantitative studies examining academic performance, delayed graduation, internship experience, student employment, and student leadership in relation to earnings during the first five years after graduation. W",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "I23",
+    "I26",
+    "J24",
+    "J31"
+   ],
+   "topics": [
+    "工资与收入",
+    "失业与搜寻",
+    "教育与技能",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦教育、收入、职业生涯等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J24/J31",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19077",
+   "title": "How Do Top Earners Respond to Taxation? Own- and Cross-Tax Base Responses, Efficiency, and Inequality",
+   "authors": [
+    "Giaccobasso, Matias",
+    "Bergolo, Marcelo",
+    "Burdin, Gabriel",
+    "De Rosa, Mauricio",
+    "Leites, Martin",
+    "Rueda, Horacio"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19077",
+   "sortKey": 19077,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19077.html",
+   "pdf": "https://docs.iza.org/dp19077.pdf",
+   "abstract": "This paper examines how top income earners respond to changes in the personal labor income tax schedule, uncovering both own- and cross-tax base responses. We exploit a 2012 tax reform in Uruguay that generated quasi-random variation in top marginal rates within the top 1% of the labor income distribution. We use difference-in-differences and administrative records linked at the individual level. We estimate an own-t",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "H21",
+    "H24",
+    "H30",
+    "J22"
+   ],
+   "topics": [
+    "工资与收入",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "DID / 事件研究"
+   ],
+   "data": [
+    "行政数据"
+   ],
+   "note": "聚焦税收等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J22",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19076",
+   "title": "AI Implementation at Work: Worker Preferences for Task Changes",
+   "authors": [
+    "Fleck, Lara",
+    "Fregin, Marie-Christine",
+    "de Grip, Andries",
+    "Steens, Sanne"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19076",
+   "sortKey": 19076,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19076.html",
+   "pdf": "https://docs.iza.org/dp19076.pdf",
+   "abstract": "This paper examines worker preferences for AI-enabled changes in task composition and possibly facilitating job characteristics in a discrete choice experiment among workers in a multinational manufacturing firm. The firm implements an AI tool transforming workers’ core task of classifying electronic components in two successive stages: (1) augmenting AI including a decision support feature and (2) autonomous AI auto",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J24",
+    "J81",
+    "L60",
+    "M50"
+   ],
+   "topics": [
+    "AI 与就业",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J24/J81",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19075",
+   "title": "(Knock, Knock) Knocking on the Glass Door: Socio-economic Inequalities in Access to High-Pay Careers",
+   "authors": [
+    "Dilnot, Catherine",
+    "Green, Colin",
+    "Macmillan, Lindsey",
+    "Tyler, Claire"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19075",
+   "sortKey": 19075,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19075.html",
+   "pdf": "https://docs.iza.org/dp19075.pdf",
+   "abstract": "Access to professional jobs, particularly in large, high-wage firms, is a key determinant of career success for university graduates. Graduates from less advantaged backgrounds are less likely to gain access to these jobs. We use unique recruitment data from 17 large employers’ graduate intake programmes to explore why. While applicants from lower socio-economic and ethnic minority groups are well represented among t",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J62",
+    "J15",
+    "J16",
+    "I24"
+   ],
+   "topics": [
+    "工资与收入",
+    "性别与歧视",
+    "企业与雇佣",
+    "环境与气候"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦职业生涯等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J62/J15/J16",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19074",
+   "title": "Rebellious Teenagers? Parental Advice and the Occupational Preferences of Their Children",
+   "authors": [
+    "Baumeister, Frauke",
+    "Lergetporer, Philipp",
+    "Wedel, Katharina",
+    "Werner, Katharina"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19074",
+   "sortKey": 19074,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19074.html",
+   "pdf": "https://docs.iza.org/dp19074.pdf",
+   "abstract": "How do adolescents respond to occupational advice from their parents? We study this question in a survey experiment with matched parent-adolescent data (N=1,227) from Germany. We ask parents how strongly they would recommend their own occupation and that of the other parent, randomly reveal these recommendations to their child, and then measure the child’s occupational preferences. Revealing parental advice does not ",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J24",
+    "J62",
+    "D83"
+   ],
+   "topics": [
+    "家庭与生育"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [
+    "欧洲数据",
+    "调查数据"
+   ],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J24/J62",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19073",
+   "title": "Shorter Hours, Lower Output? Evidence from a Century of Working-Time Legislation",
+   "authors": [
+    "Gomes, Pedro"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19073",
+   "sortKey": 19073,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19073.html",
+   "pdf": "https://docs.iza.org/dp19073.pdf",
+   "abstract": "Reducing working hours is widely believed to lower output. I study more than 250 legislated reductions in normal working hours worldwide over the past century. Using local projections and synthetic controls, I find that actual hours fell when reforms applied, but output did not: a decade later, GDP and GDP per capita were about 3 per cent higher than in a plausible counterfactual. Classifying each reform by its motiv",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "E23",
+    "J22",
+    "J81",
+    "J88"
+   ],
+   "topics": [
+    "宏观经济"
+   ],
+   "methods": [
+    "合成控制"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J22/J81/J88",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19072",
+   "title": "From Cheap Answers to Lasting Learning: AI Tutoring and Educational Inequality",
+   "authors": [
+    "Dang, Hai-Anh",
+    "Behrman, Jere"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19072",
+   "sortKey": 19072,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19072.html",
+   "pdf": "https://docs.iza.org/dp19072.pdf",
+   "abstract": "Nearly half of 15-year-old students in OECD countries, and more in some poorer countries, use AI weekly for learning. Generative AI makes schoolwork help cheap for connected students, but cheaper help need not yield lasting learning. We link the economics of supplementary education with learning science to examine how effort, entry costs, public provision and assessment shape AI tutoring’s benefits. Randomized trials",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "I21",
+    "I24",
+    "I28",
+    "H52"
+   ],
+   "topics": [
+    "AI 与就业",
+    "教育与技能",
+    "科技与创新"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [],
+   "note": "聚焦教育等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "标题关键词: education",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19069",
+   "title": "Urban Elevators and the Geography of Labor Market Polarization",
+   "authors": [
+    "Cerina, Fabio",
+    "Dienesch, Elisa",
+    "Monge-Naranjo, Alexander",
+    "Moro, Alessio"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19069",
+   "sortKey": 19069,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19069.html",
+   "pdf": "https://docs.iza.org/dp19069.pdf",
+   "abstract": "Large cities gain abstract jobs and shed routine jobs faster than small ones. Whether this divergence arises because workers change location or because workers’ labor market careers differ across locations matters for welfare and policy, and cross-sectional data cannot tell the two apart. Using the French administrative panel DADS–EDP, we decompose the change in each occupation’s employment share, by city size, into ",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J62",
+    "J24",
+    "R11",
+    "R23"
+   ],
+   "topics": [
+    "失业与搜寻",
+    "企业与雇佣",
+    "贫困与社保",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "面板 / 固定效应"
+   ],
+   "data": [
+    "行政数据"
+   ],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J62/J24",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19068",
+   "title": "What Explains the Differential ‘Sheepskin Effect’ by Ethnicity and Immigrant Status in the UK? The Role of Degree Choice and Occupational Sorting",
+   "authors": [
+    "Xu, Lei",
+    "Zhu, Yu"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19068",
+   "sortKey": 19068,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19068.html",
+   "pdf": "https://docs.iza.org/dp19068.pdf",
+   "abstract": "We revisit the sheepskin effect in a unified framework to examine the separate roles of both ethnicity and immigration in returns to academic qualifications for UK-educated minorities and white natives, defined by country of birth. Conditional on attained academic qualifications, we find that white natives generally have higher returns to years of schooling. In contrast, minorities have larger returns for higher acad",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "I20",
+    "J15"
+   ],
+   "topics": [
+    "移民与流动",
+    "教育与技能"
+   ],
+   "methods": [
+    "理论模型"
+   ],
+   "data": [
+    "欧洲数据"
+   ],
+   "note": "聚焦移民等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J15",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19067",
+   "title": "Trust and Cooperation in Employment Relations: Evidence",
+   "authors": [
+    "Jirjahn, Uwe"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19067",
+   "sortKey": 19067,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19067.html",
+   "pdf": "https://docs.iza.org/dp19067.pdf",
+   "abstract": "The issue of trust and cooperation in employment relations is a complex one as multiple actors are involved. The issue not only refers to the vertical relationship between workforce and management, but also to horizontal relationships among workers. Moreover, worker representation through unions or works councils often plays a role in employment relations. This brings a series of further important aspects to the issu",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "D90",
+    "J50",
+    "J51",
+    "J53"
+   ],
+   "topics": [
+    "失业与搜寻",
+    "工会与制度",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J50/J51/J53",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19066",
+   "title": "Wage Dynamics, Poverty, and Inequality in Türkiye during 2006-2024",
+   "authors": [
+    "Dang, Hai-Anh",
+    "Raju, Dhushyanth",
+    "Abanokova, Kseniya",
+    "Do, Minh"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19066",
+   "sortKey": 19066,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19066.html",
+   "pdf": "https://docs.iza.org/dp19066.pdf",
+   "abstract": "Hardly any study investigates the relationship between wage mobility, poverty, and inequality. Analyzing Turkish SILC data during 2006-2024, we find more wage mobility for longer time periods, particularly in the past three years. Wage mobility has largely been due to wage redistribution, rather than wage growth. Individual factors that are positively associated with higher-than-average wage mobility include working ",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "I3",
+    "J3",
+    "J6",
+    "O1"
+   ],
+   "topics": [
+    "工资与收入",
+    "移民与流动",
+    "贫困与社保"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦工资、贫困等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J3/J6",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19065",
+   "title": "More than Just Neighbors: Immigrant Networks and Jobs in High-Paying Firms",
+   "authors": [
+    "Dostie, Benoit",
+    "Jayaraman, Rajshri",
+    "Vigezzi, Natalia"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19065",
+   "sortKey": 19065,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19065.html",
+   "pdf": "https://docs.iza.org/dp19065.pdf",
+   "abstract": "We study whether immigrants' residential networks help provide them access to high-paying firms. Using Canadian longitudinal employer–employee tax data linked to immigration records, we measure employer quality with firm-specific earnings premiums and exploit variation across neighborhoods within larger locales. Neighborhood effects for immigrants operate almost entirely through immigrant-peers, not native-peers. And",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J15",
+    "J31",
+    "J61",
+    "R23"
+   ],
+   "topics": [
+    "工资与收入",
+    "移民与流动",
+    "企业与雇佣",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "面板 / 固定效应"
+   ],
+   "data": [],
+   "note": "聚焦移民、企业等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J15/J31/J61",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19064",
+   "title": "Beliefs About Breastfeeding: Informing (Future) Mothers",
+   "authors": [
+    "Pavan, Ronni",
+    "Romiti, Agnese",
+    "Shi, Zhan"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19064",
+   "sortKey": 19064,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19064.html",
+   "pdf": "https://docs.iza.org/dp19064.pdf",
+   "abstract": "Breastfeeding improves child and maternal outcomes, but it may also carry labor-market costs for mothers. This paper examines whether women hold accurate beliefs about benefits and costs of breastfeeding and whether evidence-based information can change these beliefs and breastfeeding intentions. We design and implement a survey experiment with UK women with childbearing intentions. We first elicit their prior belief",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "D83",
+    "I12",
+    "I18",
+    "J13"
+   ],
+   "topics": [
+    "性别与歧视",
+    "家庭与生育"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [
+    "欧洲数据",
+    "调查数据"
+   ],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J13/J22",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19063",
+   "title": "Facts, Role Models, and Frontline Effort: Evidence from Garment Workers in Vietnam",
+   "authors": [
+    "Chen, Yuyu",
+    "Hensel, Lukas",
+    "Yao, Xinjue"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19063",
+   "sortKey": 19063,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19063.html",
+   "pdf": "https://docs.iza.org/dp19063.pdf",
+   "abstract": "Complex and opaque pay systems can weaken the link between incentives and worker behavior. We conduct a field experiment with 1,749 sewing-machine operators in Vietnam, using cross-randomized social-media videos about pay incentives. The information increases worker effort, potentially because of increased occupational self-efficacy. However, information also shifts workers toward less difficult tasks, offsetting the",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "D83",
+    "D91",
+    "J22",
+    "J24"
+   ],
+   "topics": [
+    "AI 与就业"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [
+    "欧洲数据"
+   ],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J22/J24",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19062",
+   "title": "Artificial Intelligence and Support for Labor Market Policies: Evidence from a Survey Experiment",
+   "authors": [
+    "Angei, Fabio",
+    "Balia, Silvia",
+    "Brau, Rinaldo",
+    "Sulis, Giovanni"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19062",
+   "sortKey": 19062,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19062.html",
+   "pdf": "https://docs.iza.org/dp19062.pdf",
+   "abstract": "We study whether alternative narratives about Artificial Intelligence (AI) shape workers' support for strengthening labor market policies and whether these responses differ by workplace AI use. We conduct a four-arm survey experiment on a representative sample of 2,105 Italian employees. Respondents are randomly assigned to a control group or to one of three information treatments framing AI as a technology that may ",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J65",
+    "J08",
+    "O33",
+    "D83"
+   ],
+   "topics": [
+    "AI 与就业",
+    "科技与创新"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [
+    "调查数据"
+   ],
+   "note": "聚焦人工智能等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J65/J08",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19058",
+   "title": "Quick to Quit? An Experimental Study on Employers’ Perceptions of Job-Hoppers to Explain Their Hiring Chances",
+   "authors": [
+    "Dalle, Axana",
+    "Jaques, Senne",
+    "Baert, Stijn"
+   ],
+   "date": "2026-11",
+   "dateNote": "IZA DP 19058",
+   "sortKey": 19058,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19058.html",
+   "pdf": "https://docs.iza.org/dp19058.pdf",
+   "abstract": "Although job-hopping has become more prevalent, its implications for recruitment appear to be less favourable. Drawing on a scenario experiment with professional recruiters, this study examines the threshold at which job-hopping is penalised, the underlying perceptual mechanisms, and the factors that moderate these effects. The results indicate that substantial negative effects emerge from three prior employers withi",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J24",
+    "J62",
+    "M51"
+   ],
+   "topics": [
+    "失业与搜寻",
+    "健康与劳动",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J24/J62",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19056",
+   "title": "How Is AI Affecting College Major and Course Choices? Evidence from Finland",
+   "authors": [
+    "Domnisoru, Ciprian",
+    "Heikkinen, Tuomas"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19056",
+   "sortKey": 19056,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19056.html",
+   "pdf": "https://docs.iza.org/dp19056.pdf",
+   "abstract": "Have concerns about the potential job displacement effects of artificial intelligence affected the education choices of students? We analyze administrative data on the university applications and course choices of Finnish students. We find, after the launch of ChatGPT 3.5 in November 2022, a persistent drop in applications to fields of study classified as more exposed to AI under several different measures. The drop ",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "I21",
+    "J24",
+    "J64",
+    "O33"
+   ],
+   "topics": [
+    "AI 与就业",
+    "教育与技能"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "行政数据"
+   ],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J24/J64",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19055",
+   "title": "Life-Cycle Effects of Public Childcare: Evidence on Children and Their Parents",
+   "authors": [
+    "Silliman, Mikko",
+    "Mäkinen, Juuso"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19055",
+   "sortKey": 19055,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19055.html",
+   "pdf": "https://docs.iza.org/dp19055.pdf",
+   "abstract": "This paper provides large-scale evidence linking the economic effects of childcare programs to skills measured in adulthood. We examine Finland's first national public childcare program, and document that it increased parental labor supply —through retirement— and improved the adult outcomes of children from poor families, while having muted or negative effects on children higher up in the income distribution. Critic",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J08",
+    "I24",
+    "J24"
+   ],
+   "topics": [
+    "工资与收入",
+    "教育与技能",
+    "家庭与生育",
+    "养老金与退休"
+   ],
+   "methods": [
+    "结构模型"
+   ],
+   "data": [],
+   "note": "聚焦托育等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J08/J24",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19053",
+   "title": "fevc: Leave-Out Bias-Corrected Variance Decompositions in Stata",
+   "authors": [
+    "Schmieder, Johannes"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19053",
+   "sortKey": 19053,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19053.html",
+   "pdf": "https://docs.iza.org/dp19053.pdf",
+   "abstract": "Variance decompositions with worker and firm fixed effects measure heterogeneity and sorting, but estimation noise biases plug-in estimates. This article introduces fevc, a Stata command implementing the leave-out bias correction of Kline, Saggio, and Sølvsten (2020). It reports corrected worker and firm variances, their covariance, and the variance of their sum, with choices over deletion units, controls, and popula",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "C13",
+    "C23",
+    "C55",
+    "J31"
+   ],
+   "topics": [
+    "企业与雇佣"
+   ],
+   "methods": [
+    "面板 / 固定效应"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J31/J62",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19052",
+   "title": "Skill Supply, Firm Size, and Economic Development",
+   "authors": [
+    "Gottlieb, Charles",
+    "Poschke, Markus",
+    "Tueting, Michael"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19052",
+   "sortKey": 19052,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19052.html",
+   "pdf": "https://docs.iza.org/dp19052.pdf",
+   "abstract": "Large firms are more productive than small firms, yet in low-income countries they employ only a small share of workers. Using newly harmonized microdata that link workers’ education and wages to the size of their employer for 57 countries, we document four facts: Countries with lower skill endowments have 1) less employment in large firms and 2) a greater skill premium, and 3) large firms are more skill-intensive th",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J24",
+    "L11",
+    "O11",
+    "O14"
+   ],
+   "topics": [
+    "工资与收入",
+    "失业与搜寻",
+    "教育与技能",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦技能、企业等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J24",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19050",
+   "title": "Adaptive Capacities under Pressure: Industrial Transformation and the Changing Institutional Foundations of Mechanical Engineering in Germany and Italy",
+   "authors": [
+    "Eichhorst, Werner",
+    "Scalise, Gemma"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19050",
+   "sortKey": 19050,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19050.html",
+   "pdf": "https://docs.iza.org/dp19050.pdf",
+   "abstract": "This article examines how the transformation of export-oriented manufacturing is reshaping the role of coordinated institutions. Comparing the mechanical engineering sectors of Baden-Württemberg and Lombardy, it investigates how firms develop adaptive capacities in different institutional contexts. It conceptualises adaptive capacities as a multi-level process emerging from the interaction between firm capabilities, ",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J21",
+    "J38",
+    "J50"
+   ],
+   "topics": [
+    "工会与制度",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "欧洲数据"
+   ],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J21/J38/J50",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19049",
+   "title": "GRAPH-EE: Building Employer-Employee Panels from a Knowledge Graph and Company Microdata",
+   "authors": [
+    "Gray, Steve",
+    "Kemeny, Tom",
+    "Nathan, Max",
+    "Ozgen, Ceren",
+    "Pialli, Guido",
+    "Reades, Jon",
+    "Rosso, Anna",
+    "Seré, Mateo"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19049",
+   "sortKey": 19049,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19049.html",
+   "pdf": "https://docs.iza.org/dp19049.pdf",
+   "abstract": "Linked employer-employee datasets are a hugely powerful tool for researchers and policymakers across the social sciences. However, access to such data is typically highly restricted and the quality of data varies substantially across countries. This paper presents GRAPH-EE, a large-scale employer-employee platform for larger companies in the UK. Leveraging a vast knowledge graph of the global public internet linked t",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "C55",
+    "C81",
+    "J10",
+    "J24"
+   ],
+   "topics": [
+    "养老金与退休",
+    "平台与零工",
+    "企业与雇佣",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "面板 / 固定效应"
+   ],
+   "data": [
+    "行政数据",
+    "欧洲数据"
+   ],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J10/J24/J61",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19048",
+   "title": "Lone Motherhood, Childhood Resources, and the Dynamics of Skill Formation",
+   "authors": [
+    "Hansen, Jörgen",
+    "Shaha, Bidhan"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19048",
+   "sortKey": 19048,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19048.html",
+   "pdf": "https://docs.iza.org/dp19048.pdf",
+   "abstract": "Children who experience lone motherhood differ from children who remain with both biological parents before family transitions occur, complicating observed family structure gaps. Using the Children of the NLSY79, we estimate a dynamic model of family arrangements, financial resources, parental investment, and child skills with persistent family heterogeneity. A transition into lone motherhood at age 7 generates a per",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "C33",
+    "C38",
+    "I24",
+    "J12"
+   ],
+   "topics": [
+    "教育与技能",
+    "家庭与生育"
+   ],
+   "methods": [
+    "结构模型",
+    "理论模型"
+   ],
+   "data": [
+    "美国 CPS / PSID"
+   ],
+   "note": "聚焦技能等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J12/J13/J24",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19047",
+   "title": "Biased Beliefs, Job Search, and Welfare: A Structural Analysis of Coaching and Counseling",
+   "authors": [
+    "Cockx, Bart",
+    "Arni, Patrick",
+    "Launov, Andrey"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19047",
+   "sortKey": 19047,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19047.html",
+   "pdf": "https://docs.iza.org/dp19047.pdf",
+   "abstract": "How do unemployed workers form beliefs about their labor-market prospects, and how do these beliefs affect behavior, policy effectiveness, and welfare? We develop and estimate a structural job-search model with quasi-Bayesian updating, combining Swiss panel data on beliefs and job-search behavior with a randomized counseling-and-coaching intervention. Job seekers enter unemployment with overly optimistic beliefs abou",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "C41",
+    "C51",
+    "C93",
+    "D04"
+   ],
+   "topics": [
+    "失业与搜寻",
+    "贫困与社保",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "随机实验 RCT",
+    "面板 / 固定效应"
+   ],
+   "data": [
+    "欧洲数据",
+    "调查数据"
+   ],
+   "note": "聚焦求职、社会救助等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J64/J68",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19046",
+   "title": "State Child Tax Credits and Parental Labor Supply: Evidence from Staggered Adoption",
+   "authors": [
+    "White, Justin",
+    "Xu, Ziyue",
+    "Hamad, Rita",
+    "Parolin, Zachary"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19046",
+   "sortKey": 19046,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19046.html",
+   "pdf": "https://docs.iza.org/dp19046.pdf",
+   "abstract": "States increasingly supplement the federal Child Tax Credit (CTC) with credits that vary in generosity, refundability, and earnings requirements. We examine changes in parental employment, labor force participation, and work hours following state CTC adoption using the CPS ASEC, 2004–2026. Our preferred stacked difference-in-differences design includes 12 adopting states with complete event-time support and compares ",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "H24",
+    "I38",
+    "J22",
+    "H75"
+   ],
+   "topics": [
+    "工资与收入",
+    "失业与搜寻",
+    "家庭与生育",
+    "政治与公共政策"
+   ],
+   "methods": [
+    "DID / 事件研究"
+   ],
+   "data": [
+    "美国 CPS / PSID"
+   ],
+   "note": "聚焦税收等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J22",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19045",
+   "title": "Literacy and Occupation among Free People in the Antebellum United States",
+   "authors": [
+    "Chiswick, Barry",
+    "Robinson, RaeAnn"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19045",
+   "sortKey": 19045,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19045.html",
+   "pdf": "https://docs.iza.org/dp19045.pdf",
+   "abstract": "This paper uses the 1860 U.S. Census 1 percent microdata sample to examine literacy patterns among free adults and their association with labor market outcomes. Applying human capital frameworks to a historical context, we evaluate literacy determinants using logistic regression across demographic traits, including gender, nativity, race, age, and regional proximity to slavery. OLS regression models reveal a robust, ",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "N31",
+    "J15",
+    "J62"
+   ],
+   "topics": [
+    "教育与技能",
+    "性别与歧视"
+   ],
+   "methods": [
+    "理论模型"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J15/J62",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19044",
+   "title": "The Emperor Has No Clothes: A Critique of the Knowledge Spillover “Theory” of Entrepreneurship",
+   "authors": [
+    "Naudé, Wim"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19044",
+   "sortKey": 19044,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19044.html",
+   "pdf": "https://docs.iza.org/dp19044.pdf",
+   "abstract": "The knowledge spillover theory of entrepreneurship (KSTE) claims that new ventures commercialize knowledge that incumbent firms leave unexploited, thereby linking entrepreneurship to economic growth. This paper studies the mathematical basis and empirical tests for the KSTE as provided in Acs et al. (2009). It is shown that the knowledge filter is absent; that entrepreneurial labour is idle; that the aggregation of i",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "L26",
+    "O30",
+    "O40",
+    "D21"
+   ],
+   "topics": [
+    "企业与雇佣"
+   ],
+   "methods": [
+    "理论模型"
+   ],
+   "data": [
+    "美国 CPS / PSID"
+   ],
+   "note": "聚焦创业等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "标题关键词: entrepreneur",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19043",
+   "title": "Saving and Job-Loss Risk: Evidence from Italy",
+   "authors": [
+    "Clark, Andrew",
+    "D'Ambrosio, Conchita",
+    "Lepinteur, Anthony"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19043",
+   "sortKey": 19043,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19043.html",
+   "pdf": "https://docs.iza.org/dp19043.pdf",
+   "abstract": "Job insecurity produces uncertainty for workers, and likely affects their subsequent behaviour. We here ask whether the risk of job loss affects savings decisions. We analyse individual-level data from the Italian Survey on Household Income and Wealth, and consider the 2012 Fornero reform that reduced firing costs in large firms in Italy as a natural experiment. Greater job insecurity increases savings. In line with ",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "D14",
+    "D91",
+    "J63"
+   ],
+   "topics": [
+    "工资与收入",
+    "失业与搜寻",
+    "家庭与生育",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [
+    "调查数据"
+   ],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J63",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19042",
+   "title": "COVID-19, Remote Work and Labor-Market Inequalities in Sub-Saharan Africa: A Systematic Review and Lessons for the Future",
+   "authors": [
+    "Habimana, Olivier",
+    "Muhawenayo, Jacqueline",
+    "Heshmati, Almas"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19042",
+   "sortKey": 19042,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19042.html",
+   "pdf": "https://docs.iza.org/dp19042.pdf",
+   "abstract": "This systematic review examines the relationship between COVID-19, remote work and labor-market inequalities in Sub-Saharan Africa. Using a structured review of empirical studies and reports, the paper synthesizes evidence on unequal access to remote work, labor-market outcomes and their distributional consequences across workers and households. The findings show that the ability to work remotely was highly unevenly ",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "D63",
+    "J21",
+    "O55"
+   ],
+   "topics": [
+    "家庭与生育",
+    "平台与零工"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦远程工作等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J21",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19041",
+   "title": "Digitizing Extension Services: Evidence from a Two-Sided Randomized Experiment in Indonesia",
+   "authors": [
+    "Furlani, Irene",
+    "Grimm, Michael",
+    "Raya, Alia",
+    "Ishadiyanto, Salim",
+    "Widjanarko, Nadila"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19041",
+   "sortKey": 19041,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19041.html",
+   "pdf": "https://docs.iza.org/dp19041.pdf",
+   "abstract": "We conducted a cluster randomized controlled trial to evaluate a platform-based training intervention designed to integrate digital technologies into agricultural extension services and aimed to reduce information delivery costs while improving the efficiency of extension systems. The intervention targeted both extension workers and farmers and combined a digital literacy module with modules on digital agribusiness p",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "C93",
+    "O12",
+    "O13",
+    "O33"
+   ],
+   "topics": [
+    "教育与技能",
+    "平台与零工"
+   ],
+   "methods": [
+    "随机实验 RCT"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "摘要关键词: training/worker/workers",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19040",
+   "title": "Rent Sharing under Innovation Tax Breaks",
+   "authors": [
+    "Dobbelaere, Sabien",
+    "Popovici, Ana"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19040",
+   "sortKey": 19040,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19040.html",
+   "pdf": "https://docs.iza.org/dp19040.pdf",
+   "abstract": "We study whether firms share gains from innovation tax incentives with incumbent workers and whether such rent sharing is associated with increased worker retention. The Dutch innovation box reduces tax rates on profits from in-house innovation. Linking first-time beneficiaries to matched employer-employee data, we combine nearest-neighbour matching with staggered difference-in-differences. Part of the additional aft",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "H25",
+    "J31",
+    "J62",
+    "O31"
+   ],
+   "topics": [
+    "失业与搜寻",
+    "企业与雇佣",
+    "政治与公共政策",
+    "科技与创新"
+   ],
+   "methods": [
+    "DID / 事件研究"
+   ],
+   "data": [],
+   "note": "聚焦税收、创新等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J31/J62",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19037",
+   "title": "The Role of Social Preferences for Life Goals and Career Choices",
+   "authors": [
+    "Senn, Julien",
+    "Epper, Thomas",
+    "Fehr, Ernst"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19037",
+   "sortKey": 19037,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19037.html",
+   "pdf": "https://docs.iza.org/dp19037.pdf",
+   "abstract": "Workers care not only about pay and career opportunities but also about meaningful work and socially responsible employers. This heterogeneity matters for worker-firm matching, recruitment, and compensation, yet its preference-based origins remain poorly understood. Using a two-wave study representative of the Swiss population (N=1,031), we study whether social preferences account for life goals, job preferences, and",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "D01",
+    "D91",
+    "J24"
+   ],
+   "topics": [
+    "工资与收入",
+    "失业与搜寻",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "欧洲数据"
+   ],
+   "note": "聚焦职业生涯等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J24",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19036",
+   "title": "The Role of Employment and Redistribution for Lifetime Income Inequality in Denmark",
+   "authors": [
+    "Maibom, Jonas",
+    "Schack, Trine",
+    "Vejlin, Rune"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19036",
+   "sortKey": 19036,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19036.html",
+   "pdf": "https://docs.iza.org/dp19036.pdf",
+   "abstract": "Using Danish administrative data from 1980–2023, we analyze lifetime income (both earnings and net-income) inequality and its evolution across cohorts. Earnings inequality rises with age from midlife onward and is highest among the low educated and lowest among those with medium education. Differences in employment attachment—such as non-employment and part-time work—account for 30–60 percent of lifetime earnings dis",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "D31",
+    "J31",
+    "J64",
+    "H24"
+   ],
+   "topics": [
+    "工资与收入",
+    "失业与搜寻",
+    "教育与技能"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "行政数据",
+    "欧洲数据"
+   ],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J31/J64",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19035",
+   "title": "Wealth among Siblings in Germany",
+   "authors": [
+    "Lersch, Philipp",
+    "Schnitzlein, Daniel D.",
+    "Pfeffer, Fabian",
+    "Grabka, Markus"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19035",
+   "sortKey": 19035,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19035.html",
+   "pdf": "https://docs.iza.org/dp19035.pdf",
+   "abstract": "This study examines sibling similarity in wealth in Germany and how it is shaped by family socioeconomic status, partnering, and partner wealth homogamy. We use multilevel models, variance decomposition, and a novel decomposition for partnered individuals drawing on high-quality, nationally representative survey data from the German Socio-Economic Panel Study to estimate overall and gender-specific sibling correlatio",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "D31",
+    "J62",
+    "D14",
+    "J16"
+   ],
+   "topics": [
+    "性别与歧视",
+    "家庭与生育"
+   ],
+   "methods": [
+    "面板 / 固定效应"
+   ],
+   "data": [
+    "欧洲数据",
+    "调查数据"
+   ],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J62/J16",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19034",
+   "title": "When the Moon Makes You Drive Like You've Had Too Much Wine: The Lunar Cycle and Fatal Car Crashes",
+   "authors": [
+    "Taylor, Adeline",
+    "Koulouris, Luke",
+    "Flynn, James"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19034",
+   "sortKey": 19034,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19034.html",
+   "pdf": "https://docs.iza.org/dp19034.pdf",
+   "abstract": "We use variation in nighttime light across the lunar cycle as a novel, plausibly exogenous source of variation in sleep to study how sleep loss affects fatal traffic accidents. Linking 1.8 million fatal crashes (FARS, 1975–2023) to the timing of 606 full moons, along with nearly 3 million sleep responses from the BRFSS and the American Time Use Survey, we show that sleep worsens and fatal crashes rise in the days aft",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "I12",
+    "R41",
+    "J22"
+   ],
+   "topics": [
+    "健康与劳动"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "欧洲数据",
+    "调查数据"
+   ],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J22",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19033",
+   "title": "Meetings",
+   "authors": [
+    "Deming, David",
+    "Loken, Katrine",
+    "Willén, Alexander",
+    "Xu, Yaling"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19033",
+   "sortKey": 19033,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19033.html",
+   "pdf": "https://docs.iza.org/dp19033.pdf",
+   "abstract": "Why do we have so many meetings? Few workplace features are so scorned, yet seemingly so necessary. This paper provides the first large-scale economic evidence on workplace meetings using an original survey of more than 9,000 workers linked to matched employer–employee administrative data from Norway. We show that meetings are both common and costly, consuming an average of 12 percent of work hours and 14 percent of ",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J24",
+    "J31",
+    "M54"
+   ],
+   "topics": [
+    "企业与雇佣"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "行政数据",
+    "欧洲数据"
+   ],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J24/J31",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19032",
+   "title": "The Division of Labor: Productivity, Coordination, and Learning",
+   "authors": [
+    "Loken, Katrine",
+    "Silliman, Mikko",
+    "Willén, Alexander",
+    "Xu, Yaling"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19032",
+   "sortKey": 19032,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19032.html",
+   "pdf": "https://docs.iza.org/dp19032.pdf",
+   "abstract": "The division of labor is fundamental to how firms organize production. While economists have long recognized the tradeoff between specialization gains and coordination costs, less attention has been paid to its implications for human capital accumulation. A finer division of labor allows workers to develop greater expertise through repeated performance of narrowly defined tasks, but may also reduce opportunities to l",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J24",
+    "J31",
+    "M53",
+    "M54"
+   ],
+   "topics": [
+    "AI 与就业",
+    "教育与技能",
+    "健康与劳动",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦生产率等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J24/J31",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19031",
+   "title": "Job Displacement and Mental Healthcare: Treatment Responses after Mass Layoffs",
+   "authors": [
+    "Bilgrami, Anam",
+    "Bertoni, Marco",
+    "Yu, Dandan",
+    "Best, Rohan",
+    "Saba, Noura",
+    "Tran, My",
+    "Gu, Yuanyuan"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19031",
+   "sortKey": 19031,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19031.html",
+   "pdf": "https://docs.iza.org/dp19031.pdf",
+   "abstract": "We study how job displacement impacts mental healthcare use in Australia, where a universal public health insurance system subsidises psychological therapy and prescription medications. Using linked administrative data and a difference-in-differences design around mass layoffs, together with complementary national panel survey evidence, we find that displacement generates substantial and persistent earnings losses an",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J63",
+    "I12",
+    "I13",
+    "I18"
+   ],
+   "topics": [
+    "工资与收入",
+    "健康与劳动"
+   ],
+   "methods": [
+    "DID / 事件研究",
+    "面板 / 固定效应"
+   ],
+   "data": [
+    "行政数据",
+    "调查数据"
+   ],
+   "note": "聚焦健康等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J63",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19030",
+   "title": "Gender Norms and Cognitive Health in Later Life: An Analysis of Second-Generation Immigrants",
+   "authors": [
+    "Bonsang, Eric",
+    "Lemoine, Adèle"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19030",
+   "sortKey": 19030,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19030.html",
+   "pdf": "https://docs.iza.org/dp19030.pdf",
+   "abstract": "This paper investigates whether inherited gender norms contribute to gender disparities in cognitive health at older ages. We adopt an epidemiological approach that exploits variation in the cultural background of second-generation immigrants living in the same European countries, thereby disentangling cultural and institutional factors. Combining data from the Survey of Health, Ageing and Retirement in Europe (SHARE",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J16",
+    "I12",
+    "J24",
+    "Z10"
+   ],
+   "topics": [
+    "移民与流动",
+    "性别与歧视",
+    "健康与劳动",
+    "养老金与退休"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "欧洲数据",
+    "调查数据"
+   ],
+   "note": "聚焦移民、性别、健康等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J16/J24",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19028",
+   "title": "Do Criminally Accused Politicians Widen the Gender Gap in Science Choice? Evidence from India",
+   "authors": [
+    "Sahoo, Soham",
+    "Sarkar, Sudipa"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19028",
+   "sortKey": 19028,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19028.html",
+   "pdf": "https://docs.iza.org/dp19028.pdf",
+   "abstract": "Gender gaps in educational participation can mask inequality in what women and men study, with consequences for later education and employment. We study whether criminal political representation contributes to such sorting at India's higher-secondary level, where science is the principal route to tertiary STEM education. Using nationally representative surveys, candidate affidavits, election results, and school-avail",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "I24",
+    "J16",
+    "D72"
+   ],
+   "topics": [
+    "失业与搜寻",
+    "教育与技能",
+    "性别与歧视",
+    "犯罪与司法"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "调查数据"
+   ],
+   "note": "聚焦性别、犯罪等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J16",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19027",
+   "title": "Menopause as a Health Shock",
+   "authors": [
+    "Black, Nicole",
+    "Naghsh Nejad, Maryam",
+    "Yu, Serena"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19027",
+   "sortKey": 19027,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19027.html",
+   "pdf": "https://docs.iza.org/dp19027.pdf",
+   "abstract": "Menopause is a near-universal transition for women, yet causal evidence on its health and healthcare consequences is scarce. Using Australian survey data linked to administrative healthcare records, we exploit variation in the age of natural menopause in a stacked difference-in-differences event study to estimate its effects on non-hospital healthcare use, health outcomes and costs. Service use spikes in the year of ",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "I10",
+    "I12",
+    "I14",
+    "J16"
+   ],
+   "topics": [
+    "性别与歧视",
+    "健康与劳动"
+   ],
+   "methods": [
+    "DID / 事件研究"
+   ],
+   "data": [
+    "行政数据",
+    "调查数据"
+   ],
+   "note": "聚焦健康等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J16",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19026",
+   "title": "Beyond Exposure: AI and Labor Market Reorganization in Türkiye",
+   "authors": [
+    "Nxumalo, Mpumelelo",
+    "Raju, Dhushyanth"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19026",
+   "sortKey": 19026,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19026.html",
+   "pdf": "https://docs.iza.org/dp19026.pdf",
+   "abstract": "Occupational exposure to artificial intelligence (AI) identifies where technology may affect work, not how employment adjusts. Using microdata from Türkiye’s 2024 Household Labor Force Survey, this paper applies the Richmond (2026a) AI Jobs Transition Framework to a nationally representative sample of private sector workers. The framework links AI exposure with demand responsiveness (whether productivity gains expand",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J23",
+    "J24",
+    "J46",
+    "O33"
+   ],
+   "topics": [
+    "AI 与就业",
+    "失业与搜寻",
+    "家庭与生育",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "理论模型"
+   ],
+   "data": [
+    "调查数据"
+   ],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J23/J24/J46",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19024",
+   "title": "To Discriminate, or Not to Discriminate, in Online Job Ads",
+   "authors": [
+    "Pham, Tho",
+    "Schaefer, Daniel",
+    "Singleton, Carl"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19024",
+   "sortKey": 19024,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19024.html",
+   "pdf": "https://docs.iza.org/dp19024.pdf",
+   "abstract": "How do employers use and adjust recruitment signals and wage offers when they target applicants of a particular gender? Using online vacancy data from Vietnam and natural language processing methods, we construct an index measuring the direction and intensity of implicit gendered language in job requirements. We document widespread implicit gendered framing and substantial variation across repeated postings for the s",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J16",
+    "J63",
+    "J71"
+   ],
+   "topics": [
+    "工资与收入",
+    "失业与搜寻",
+    "性别与歧视",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J16/J63/J71",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19023",
+   "title": "The Reproduction of Managerial Styles in an Internal Labor Market",
+   "authors": [
+    "Makino, Yusuke",
+    "Yamaguchi, Shintaro"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19023",
+   "sortKey": 19023,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19023.html",
+   "pdf": "https://docs.iza.org/dp19023.pdf",
+   "abstract": "Why do managerial styles persist even when managers turn over? Using personnel records from a large Japanese manufacturer, we estimate manager fixed effects on subordinates’ overtime hours as a measure of managerial style. Before promotion, some managers worked under supervisors who demanded more overtime from their subordinates. These managers later tend to demand more overtime from their own subordinates, and our e",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "M12",
+    "M14",
+    "M51",
+    "M54"
+   ],
+   "topics": [
+    "劳动市场综合"
+   ],
+   "methods": [
+    "面板 / 固定效应"
+   ],
+   "data": [
+    "欧洲数据"
+   ],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "标题关键词: labor market",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19021",
+   "title": "Modeling and Evaluating the Labor Market and Fiscal Effects of Immigration",
+   "authors": [
+    "Battisti, Michele",
+    "Peri, Giovanni",
+    "Romano, Eleonora"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19021",
+   "sortKey": 19021,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19021.html",
+   "pdf": "https://docs.iza.org/dp19021.pdf",
+   "abstract": "Immigration affects natives through both labor markets and public budgets, yet these channels are usually studied separately. We combine them in a general-equilibrium model with search-and-matching frictions, skill-specific progressive labor taxes, capital taxation and public goods, calibrated to 17 OECD countries over 2015–2019. The welfare effect on natives of a one-percentage-point increase in immigrant inflows va",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "F22",
+    "J61",
+    "J64",
+    "H20"
+   ],
+   "topics": [
+    "失业与搜寻",
+    "移民与流动",
+    "教育与技能",
+    "贫困与社保"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦移民、人口流动等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J61/J64",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19020",
+   "title": "Who Cares at the End of Life? Unmet Care Needs across 32 Countries",
+   "authors": [
+    "Long, Chengxu",
+    "Lin, Zhuoer",
+    "Swearinger, Hazal",
+    "Ailshire, Jennifer",
+    "Qian, Yuting",
+    "Ming, Wai-Kit",
+    "Zhao, Huitong",
+    "Hou, Xiaohui"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19020",
+   "sortKey": 19020,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19020.html",
+   "pdf": "https://docs.iza.org/dp19020.pdf",
+   "abstract": "Rapid population aging and shrinking families are reshaping the demand for end-of-life care, yet cross-national evidence on unmet needs remains scarce. Using harmonized end-of-life survey data (2010–2021) on decedents with activity limitations from the United States, 28 European nations, South Korea, Mexico, and China, we document a striking pattern: the United States, Europe, and South Korea exhibited higher overall",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "I14",
+    "I18",
+    "J14",
+    "D13"
+   ],
+   "topics": [
+    "养老金与退休"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "中国数据",
+    "欧洲数据"
+   ],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J14",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19019",
+   "title": "Understanding Migration Responses to Local Shocks",
+   "authors": [
+    "Borusyak, Kirill",
+    "Dix-Carneiro, Rafael",
+    "Kovak, Brian"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19019",
+   "sortKey": 19019,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19019.html",
+   "pdf": "https://docs.iza.org/dp19019.pdf",
+   "abstract": "A commonly used migration regression relates population changes to local labor demand shocks, often yielding small or statistically insignificant coefficients despite sizable effects on labor market outcomes. We argue that such findings need not imply that mobility is unresponsive to local economic conditions. Rather, conventional migration regressions can be biased, as they do not reflect how workers choose among co",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "R23",
+    "J61",
+    "C21",
+    "F16"
+   ],
+   "topics": [
+    "移民与流动"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦人口流动等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J61",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19018",
+   "title": "Social Pensions and Mortality among Older Adults in Extreme Poverty: Evidence from Peru",
+   "authors": [
+    "Valderrama, Jose",
+    "Olivera, Javier"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19018",
+   "sortKey": 19018,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19018.html",
+   "pdf": "https://docs.iza.org/dp19018.pdf",
+   "abstract": "We examine the effects of Peru's non-contributory pension programme, Pension 65, on mortality among older adults living in extreme poverty. Using baseline survey data linked to administrative mortality records for 2012–2016, we employ a regression discontinuity design exploiting the welfare-index threshold that determines programme eligibility. We find that eligibility reduces four-year mortality by 10.7 percentage p",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "H55",
+    "J14",
+    "I38"
+   ],
+   "topics": [
+    "健康与劳动",
+    "养老金与退休",
+    "贫困与社保"
+   ],
+   "methods": [
+    "断点回归 RDD"
+   ],
+   "data": [
+    "行政数据",
+    "调查数据"
+   ],
+   "note": "聚焦养老金、贫困等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J14",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19017",
+   "title": "Gender Differences in High-Stakes Performance Among Early Adolescents: Evidence from a Middle-School Exit Exam Reform",
+   "authors": [
+    "Loviglio, Annalisa",
+    "Rattini, Veronica",
+    "Stronati, Federico"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19017",
+   "sortKey": 19017,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19017.html",
+   "pdf": "https://docs.iza.org/dp19017.pdf",
+   "abstract": "We study whether high-stakes testing affects the performance of female and male students differently in early adolescence. Existing evidence from high-school, university, and admission settings suggests that female students often perform relatively worse when stakes are high, but evidence from earlier stages of the educational career remains limited. We exploit a 2017 reform of Italy's lower-secondary exit exam that ",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "I21",
+    "I24",
+    "J16"
+   ],
+   "topics": [
+    "教育与技能",
+    "性别与歧视",
+    "企业与雇佣"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦性别等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J16",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19016",
+   "title": "Mind the M’s: A Review of the Implications of Menstruation, Maternity, and Menopause for Work Performance and Attendance",
+   "authors": [
+    "El Haj, Morien",
+    "Decuyper, Jana",
+    "Moens, Eline",
+    "Baert, Stijn",
+    "Verhofstadt, Elsy"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19016",
+   "sortKey": 19016,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19016.html",
+   "pdf": "https://docs.iza.org/dp19016.pdf",
+   "abstract": "Menstruation, maternity, and menopause, collectively referred to as the three M’s, affect many employees as a growing number of women participate in the labour force. However, their implications for these women’s working lives have received limited and fragmented attention in the literature. This study therefore provides the first systematic literature review integrating evidence on the impact of the three M’s on wor",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J16",
+    "J24",
+    "J22",
+    "J28"
+   ],
+   "topics": [
+    "性别与歧视"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J16/J24/J22",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19013",
+   "title": "Like a Good Neighbor: Childhood Neighbors Influence Occupation Choice",
+   "authors": [
+    "Andrews, Michael",
+    "Hill, Ryan",
+    "Price, Joseph",
+    "Wilson, Riley"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19013",
+   "sortKey": 19013,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19013.html",
+   "pdf": "https://docs.iza.org/dp19013.pdf",
+   "abstract": "We study how childhood neighbors influence occupational choices and later-life earnings. Using linked census records for over 10 million children and historic census sheet microgeography, we find that growing up next door to someone in a given occupation increases the probability of being in that occupation as an adult by 10 percent relative to other children on the same street. The transmission effect is higher with",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J24",
+    "J62",
+    "N32"
+   ],
+   "topics": [
+    "工资与收入",
+    "家庭与生育"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J24/J62",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19012",
+   "title": "Immigration, Demand, Supply and Sectoral Heterogeneity in the UK Labor Market",
+   "authors": [
+    "Mountford, Andrew",
+    "Wadsworth, Jonathan"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19012",
+   "sortKey": 19012,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19012.html",
+   "pdf": "https://docs.iza.org/dp19012.pdf",
+   "abstract": "The empirical migration literature has often identified the labor market effects of immigration using variation of immigration concentration across regions or sectors. However, this approach overlooks macroeconomic effects which occur in all regions and sectors. Instead, we estimate the relative contributions of competing macroeconomic and sectoral demand, supply and immigration effects, by applying a VAR approach to",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J2",
+    "J6"
+   ],
+   "topics": [
+    "移民与流动",
+    "宏观经济"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "欧洲数据"
+   ],
+   "note": "聚焦移民、人口流动等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J2/J6",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19011",
+   "title": "The Labour Market Dynamics of Households: Eyes Down for a Full House",
+   "authors": [
+    "Gregg, Paul",
+    "Wadsworth, Jonathan"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19011",
+   "sortKey": 19011,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19011.html",
+   "pdf": "https://docs.iza.org/dp19011.pdf",
+   "abstract": "Little is known about the dynamic factors that shape movements in household labour market stocks. Expanding on the literature used to analyse individual labour market flows, we apply and extend dynamic techniques to the study of changes in household labour market states. The methodology allows us to assess the contribution of different household sub-groups to household dynamics and facilitates an assessment of the ro",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J6"
+   ],
+   "topics": [
+    "家庭与生育"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "劳动经济学相关研究，具体内容与识别策略见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J6",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19009",
+   "title": "Get-What-You-Want: Gender Differences in Self-Set Salaries?",
+   "authors": [
+    "Harbring, Christine",
+    "Simons, Stella"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19009",
+   "sortKey": 19009,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19009.html",
+   "pdf": "https://docs.iza.org/dp19009.pdf",
+   "abstract": "In Germany, the gross hourly income of men was 6% higher than that of women in 2025 when controlling for factors such as profession or qualifications. One possible explanation for the remaining gender pay gap may be gender differences in salary expectations and negotiations. Therefore, we examine whether gender differences exist in employees’ self-set salaries and if so, we explore potential reasons behind them. Iden",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "C91",
+    "M5",
+    "J16",
+    "K38"
+   ],
+   "topics": [
+    "工资与收入",
+    "性别与歧视"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [
+    "欧洲数据"
+   ],
+   "note": "聚焦性别等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J16",
+   "jelSource": "RePEc 原文 JEL"
+  },
+  {
+   "id": "iza19008",
+   "title": "Immigrant Earnings and Labour-Market Positioning in a Transforming Digital Labour Market: Evidence from Canada, 1971–2021",
+   "authors": [
+    "Doganay, Husame",
+    "Fang, Tony",
+    "Liu, Xingfei",
+    "Ranjbar, Saba",
+    "Sweetman, Arthur"
+   ],
+   "date": "2026-10",
+   "dateNote": "IZA DP 19008",
+   "sortKey": 19008,
+   "source": "IZA Discussion Papers",
+   "sourceType": "工作论文",
+   "url": "https://ideas.repec.org/p/iza/izadps/dp19008.html",
+   "pdf": "https://docs.iza.org/dp19008.pdf",
+   "abstract": "Using Canadian Census microdata, 1971–2021, we compare immigrant and native-born earnings across ten arrival cohorts by gender and age at arrival. For two recent cohorts, an earnings-based positioning measure combines industry mean annual earnings with full-time or part-time status; multinomial-logit average marginal effects are estimated. The study also maps 2021 industry employment shares to external digital-intens",
+   "recommended": false,
+   "pickReason": "",
+   "replicable": false,
+   "jel": [
+    "J15",
+    "J24",
+    "J31"
+   ],
+   "topics": [
+    "工资与收入",
+    "失业与搜寻",
+    "移民与流动",
+    "性别与歧视"
+   ],
+   "methods": [
+    "实证分析"
+   ],
+   "data": [],
+   "note": "聚焦移民、收入等劳动经济学议题，具体识别策略与结论见原文。",
+   "dateBasis": "RePEc 月份（IZA 目录未给逐篇日期）",
+   "matchReason": "JEL J15/J24/J31",
+   "jelSource": "RePEc 原文 JEL"
+  }
+ ]
+};
